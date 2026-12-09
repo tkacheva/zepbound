@@ -91,6 +91,11 @@ function toggleMenu(nav, navSections, forceExpanded = null) {
  * @param {Element} block The header block element
  */
 export default async function decorate(block) {
+  if (document.body.classList.contains('demo-replica')) {
+    const { default: decorateDemoChrome } = await import('../../scripts/demo-chrome.js');
+    await decorateDemoChrome(block, 'nav');
+    return;
+  }
   // load nav as fragment
   const navMeta = getMetadata('nav');
   const navPath = navMeta ? new URL(navMeta, window.location).pathname : '/nav';

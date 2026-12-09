@@ -6,6 +6,11 @@ import { loadFragment } from '../fragment/fragment.js';
  * @param {Element} block The footer block element
  */
 export default async function decorate(block) {
+  if (document.body.classList.contains('demo-replica')) {
+    const { default: decorateDemoChrome } = await import('../../scripts/demo-chrome.js');
+    await decorateDemoChrome(block, 'footer');
+    return;
+  }
   // load footer as fragment
   const footerMeta = getMetadata('footer');
   const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';

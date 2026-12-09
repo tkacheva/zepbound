@@ -23,3 +23,6 @@ helix-importer-ui
 
 # Captured source assets: keep local, review font licensing before publishing
 stardust/current/assets/fonts/
+
+# Local DA authoring sources are deployed separately from code.
+/content/

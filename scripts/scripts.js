@@ -153,6 +153,23 @@ export function decorateMain(main) {
   decorateSections(main);
   decorateBlocks(main);
   decorateButtons(main);
+  if (document.body.classList.contains('demo-replica')) {
+    const notice = main.querySelector('.demo-notice');
+    if (notice) {
+      notice.className = 'replica-demo';
+      notice.setAttribute('role', 'note');
+      notice.style.removeProperty('display');
+      const skip = notice.querySelector('a')?.closest('p');
+      if (skip) {
+        const wrapper = document.createElement('div');
+        wrapper.className = 'replica-skip';
+        skip.replaceWith(wrapper);
+        wrapper.append(skip);
+      }
+      document.body.prepend(notice);
+    }
+    main.id = 'replica-main';
+  }
 }
 
 /**
@@ -165,13 +182,20 @@ async function loadEager(doc) {
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    if (document.body.classList.contains('demo-replica')) {
+      const { decorateDemoDefaults } = await import('./demo-layout.js');
+      const { bindDemoInteractions } = await import('./demo-interactions.js');
+      decorateDemoDefaults(main);
+      bindDemoInteractions(document.body);
+    }
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
   }
 
   try {
     /* if desktop (proxy for fast connection) or fonts already loaded, load fonts.css */
-    if (window.innerWidth >= 900 || sessionStorage.getItem('fonts-loaded')) {
+    if (!document.body.classList.contains('demo-replica')
+      && (window.innerWidth >= 900 || sessionStorage.getItem('fonts-loaded'))) {
       loadFonts();
     }
   } catch (e) {
@@ -196,7 +220,7 @@ async function loadLazy(doc) {
   loadFooter(doc.querySelector('body > footer'));
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
-  loadFonts();
+  if (!document.body.classList.contains('demo-replica')) loadFonts();
 }
 
 /**
@@ -204,6 +228,7 @@ async function loadLazy(doc) {
  * without impacting the user experience.
  */
 function loadDelayed() {
+  if (document.body.classList.contains('demo-replica')) return;
   import('./consent-check.js');
   // load anything that can be postponed to the latest here
 }
