@@ -1,0 +1,10 @@
+{"ts":"2026-12-09T03:06:19Z","skill":"stardust:extract","phase":"discovery","event":"start"}
+{"ts":"2026-12-09T03:06:49Z","skill":"stardust:extract","phase":"discovery","event":"end","detail":"Bundled crawler completed discovery and capture: 5/5, chrome"}
+{"ts":"2026-12-09T03:06:49Z","skill":"stardust:extract","phase":"vision-verification","event":"start"}
+{"ts":"2026-12-09T03:08:41Z","skill":"stardust:extract","phase":"vision-verification","event":"blocked","detail":"Late Cassie consent overlay and utility routes identified; recapturing representative pages"}
+{"ts":"2026-12-09T03:08:41Z","skill":"stardust:extract","phase":"per-page-extraction","event":"start"}
+{"ts":"2026-12-09T03:09:50Z","skill":"stardust:extract","phase":"per-page-extraction","event":"end","detail":"5/5 live pages recaptured; 1440 CSS pixels at 2x DPR"}
+{"ts":"2026-12-09T03:09:50Z","skill":"stardust:extract","phase":"vision-verification","event":"start"}
+{"ts":"2026-12-09T03:10:27Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"start"}
+{"ts":"2026-12-09T03:11:36Z","skill":"stardust:extract","phase":"vision-verification","event":"end","detail":"All five recaptured pages inspected, including every lower-page thumbnail segment; consent removed"}
+{"ts":"2026-12-09T03:13:48Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"blocked","detail":"Cloudflare cf-mitigated challenge blocked required cap-probe; documented headed Chrome retry also failed. Captures and 1440/360 census retained; brand extraction and review incomplete."}

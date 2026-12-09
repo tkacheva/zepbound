@@ -1,0 +1,131 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T03:15:00.158Z",
+    "stardustVersion": "1.14.0",
+    "userInput": "$stardust extract zepbound.lilly.com",
+    "readArtifacts": [
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/side-effects.json",
+      "stardust/current/pages/sleep-apnea.json",
+      "stardust/current/pages/support-resources.json",
+      "stardust/current/pages/weight.json",
+      "stardust/current/_computed-styles.json"
+    ],
+    "synthesizedInputs": []
+  },
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 5,
+    "selection": "pages",
+    "max": 5,
+    "concurrency": 4
+  },
+  "consent": {
+    "method": "auto; existing vendor-selector dismissal repeated after final settle",
+    "evidence": "Cassie banner absent in all five recaptured screenshots."
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "runs": [
+    {
+      "at": "2026-12-09T03:06:41.255Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 5,
+        "selection": "discovered",
+        "max": 5,
+        "concurrency": 4
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-09T03:09:40.757Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 5,
+        "selection": "pages",
+        "max": 5,
+        "concurrency": 4
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "recaptured",
+      "notes": "Whole page inspected through generated thumbnails, including all cropped tail segments. Hero and imagery match the record; late consent banner removed."
+    },
+    {
+      "slug": "side-effects",
+      "verdict": "recaptured",
+      "notes": "Whole page inspected through generated thumbnails, including all cropped tail segments. Hero and imagery match the record; late consent banner removed."
+    },
+    {
+      "slug": "sleep-apnea",
+      "verdict": "recaptured",
+      "notes": "Whole page inspected through generated thumbnails, including all cropped tail segments. Hero and imagery match the record; late consent banner removed."
+    },
+    {
+      "slug": "support-resources",
+      "verdict": "recaptured",
+      "notes": "Whole page inspected through generated thumbnails, including all cropped tail segments. Hero and imagery match the record; late consent banner removed."
+    },
+    {
+      "slug": "weight",
+      "verdict": "recaptured",
+      "notes": "Whole page inspected through generated thumbnails, including all cropped tail segments. Hero and imagery match the record; late consent banner removed."
+    }
+  ],
+  "scopeCorrections": {
+    "excludedRoutes": [
+      "/sitemap",
+      "/content/ewi/zepbound-aem/us/en"
+    ],
+    "reason": "Utility page and footer-only route found during initial visual verification.",
+    "replacementRoutes": [
+      "/weight",
+      "/sleep-apnea"
+    ],
+    "totalDiscovered": null,
+    "note": "Bundled crawler retained only the capped roster; full-site discovery count is unknown, not inferred."
+  },
+  "blocker": {
+    "phase": "brand-surface-extraction",
+    "status": "blocked",
+    "errorClass": "BotChallenge",
+    "reason": "Cloudflare cf-mitigated: challenge blocked cap-probe in both standard and headed Chrome modes.",
+    "attempts": [
+      "chrome",
+      "headed Chrome"
+    ],
+    "incompleteArtifacts": [
+      "stardust/replica/sizing.json",
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/design/",
+      "stardust/current/brand-review.html"
+    ],
+    "capturedLimitations": [
+      "No favicon found by the bundled crawler.",
+      "Header and footer use shadow-root web components; serialized light DOM does not include their internals.",
+      "Desktop screenshot capture includes source-site overflow/sticky behavior; no source CSS was modified."
+    ]
+  }
+}

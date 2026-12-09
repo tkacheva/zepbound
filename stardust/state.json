@@ -1,0 +1,143 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T03:15:00.158Z",
+    "stardustVersion": "1.14.0",
+    "userInput": "$stardust extract zepbound.lilly.com",
+    "readArtifacts": [
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/side-effects.json",
+      "stardust/current/pages/sleep-apnea.json",
+      "stardust/current/pages/support-resources.json",
+      "stardust/current/pages/weight.json"
+    ],
+    "synthesizedInputs": []
+  },
+  "site": {
+    "originUrl": "https://zepbound.lilly.com",
+    "deployUrl": null,
+    "extractedAt": null,
+    "capturedAt": "2026-12-09T03:15:00.158Z",
+    "pageCap": 5,
+    "totalDiscovered": null,
+    "crawled": 5,
+    "reviewWidths": [
+      1440,
+      360
+    ],
+    "extraction": {
+      "phase": "brand-surface-extraction",
+      "status": "blocked",
+      "errorClass": "BotChallenge",
+      "reason": "Cloudflare cf-mitigated: challenge blocked cap-probe in both standard and headed Chrome modes.",
+      "attempts": [
+        "chrome",
+        "headed Chrome"
+      ],
+      "incompleteArtifacts": [
+        "stardust/replica/sizing.json",
+        "stardust/current/_brand-extraction.json",
+        "stardust/current/design/",
+        "stardust/current/brand-review.html"
+      ],
+      "capturedLimitations": [
+        "No favicon found by the bundled crawler.",
+        "Header and footer use shadow-root web components; serialized light DOM does not include their internals.",
+        "Desktop screenshot capture includes source-site overflow/sticky behavior; no source CSS was modified."
+      ]
+    }
+  },
+  "direction": null,
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://zepbound.lilly.com/",
+      "title": "Zepbound® (tirzepatide) Injection for Adults with Obesity or OSA",
+      "type": null,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T03:08:54.194Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "side-effects",
+      "url": "https://zepbound.lilly.com/side-effects",
+      "title": "Managing Possible Side Effects | Zepbound® (tirzepatide)",
+      "type": null,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T03:08:56.923Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/side-effects.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "sleep-apnea",
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "title": "Zepbound® (tirzepatide) Injection for Adults with Obstructive Sleep Apnea",
+      "type": null,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T03:09:06.068Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/sleep-apnea.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "support-resources",
+      "url": "https://zepbound.lilly.com/support-resources",
+      "title": "Resources, Support, Tips & Guides | Zepbound® (tirzepatide)",
+      "type": null,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T03:09:40.597Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/support-resources.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "weight",
+      "url": "https://zepbound.lilly.com/weight",
+      "title": "Zepbound® (tirzepatide) for Weight Loss in Adults with Obesity",
+      "type": null,
+      "status": "extracted",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-09T03:09:00.619Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/weight.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ]
+}
