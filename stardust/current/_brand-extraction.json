@@ -1,0 +1,2065 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T03:34:40.320Z",
+    "stardustVersion": "1.14.0",
+    "userInput": "Reuse saved captures; redo only width caps and brand evidence with --headed.",
+    "readArtifacts": [
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/side-effects.json",
+      "stardust/current/pages/sleep-apnea.json",
+      "stardust/current/pages/support-resources.json",
+      "stardust/current/pages/weight.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_brand-evidence.json",
+      "stardust/replica/sizing.json"
+    ],
+    "synthesizedInputs": [
+      "role assignment, modular-scale audit, repeated-component aggregation and descriptive tone inference from cited evidence"
+    ],
+    "notes": [
+      "Original page JSON, HTML, screenshots and two-width computed census were reused without modification.",
+      "Width caps and missing brand evidence were measured with visible headed Chrome.",
+      "Palette limited to eight measured colors; the full histogram remains in _computed-styles.json. Corporate footer colors are visible in screenshots and shadow CSS, not counted by the light-DOM census.",
+      "The favicon is unavailable: no icon links; fallback fetch failed. No replacement was fabricated.",
+      "Font files are reference captures only; licensingFlag private requires permission verification before redistribution.",
+      "The shadow-DOM header/footer inventory was captured on home only; cross-page recurrence is established by identical saved host markup, not by inspecting every shadow root."
+    ]
+  },
+  "site": {
+    "name": "Zepbound",
+    "tagline": "Learn more about Zepbound® (tirzepatide) injection, a weight loss medication for adults with obesity and also for moderate-to-severe obstructive sleep apnea in adults with obesity.",
+    "originUrl": "https://zepbound.lilly.com/"
+  },
+  "origins": [
+    {
+      "origin": "https://zepbound.lilly.com",
+      "role": "primary",
+      "pagesCaptured": 5,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "document unex-header::shadow img",
+    "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1bd255d2-645e-4c47-8d86-b08c2228dbd8",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "bytes": 19251,
+    "intrinsicWidth": 155,
+    "intrinsicHeight": 47,
+    "renderedWidth": 148.9140625,
+    "renderedHeight": 40,
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "variants": [
+      {
+        "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:102c45fa-aa6c-4513-9c1c-e6c681a460d7",
+        "localPath": "stardust/current/assets/logo-variant-1.svg",
+        "format": "svg",
+        "bytes": 8963,
+        "label": "Visit Lilly.com lly-logo Visit Lilly.com https://lilly.com/?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect",
+        "sourceSelector": "document unex-header::shadow img"
+      },
+      {
+        "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1bd255d2-645e-4c47-8d86-b08c2228dbd8",
+        "localPath": "stardust/current/assets/logo.svg",
+        "format": "svg",
+        "bytes": 19251,
+        "label": "Visit zepbound lly-logo branded-logo",
+        "sourceSelector": "document unex-header::shadow img"
+      },
+      {
+        "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:40412c8f-3316-4b39-8a76-f50161c415cb",
+        "localPath": "stardust/current/assets/logo-variant-3.svg",
+        "format": "svg",
+        "bytes": 176690,
+        "label": "Footer Logo footer__lilly-logo-image Footer Logo /",
+        "sourceSelector": "document unex-footer::shadow img"
+      }
+    ]
+  },
+  "favicon": {
+    "available": false,
+    "evidence": {
+      "url": "https://zepbound.lilly.com/favicon.ico",
+      "status": null,
+      "error": "Failed to fetch"
+    }
+  },
+  "palette": [
+    {
+      "role": "text-primary",
+      "value": "#0d2943",
+      "occurrences": 426,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div > div > h2 > strong:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#important",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div:nth-of-type(2) > div > div > div > div > div > p > strong",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "#medicare > div:nth-of-type(2) > div > div > div > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#getting-to-know-zepbound > strong",
+          "prop": "text"
+        }
+      ],
+      "sourceSelectors": [
+        "div:nth-of-type(2) > div:nth-of-type(2) > div > div > div > div > h2 > strong:nth-of-type(2)",
+        "#important",
+        "div:nth-of-type(2) > div > div > div > div > div > p > strong",
+        "#medicare > div:nth-of-type(2) > div > div > div > p",
+        "#getting-to-know-zepbound > strong"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#267e10",
+      "occurrences": 377,
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "#tab-0",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "#medicare > div:nth-of-type(4) > div > div > div > a",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+          "prop": "button-background"
+        }
+      ],
+      "sourceSelectors": [
+        "#tab-0",
+        "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "#medicare > div:nth-of-type(4) > div > div > div > a"
+      ]
+    },
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 267,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "#support-resources > strong",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "#weight-management > strong",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(1) > div > div > div > div > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+          "prop": "button-text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1 > strong",
+          "prop": "text"
+        }
+      ],
+      "sourceSelectors": [
+        "#support-resources > strong",
+        "#weight-management > strong",
+        "div > div > div:nth-of-type(1) > div > div > div > div > p",
+        "div > div:nth-of-type(1) > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+        "div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1 > strong"
+      ]
+    },
+    {
+      "role": "secondary",
+      "value": "#79de00",
+      "occurrences": 132,
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "button-background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "button-border"
+        }
+      ],
+      "sourceSelectors": [
+        "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+        "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#a8b2bd",
+      "occurrences": 40,
+      "usedAs": [
+        "border",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "button-border"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "prop": "button-border"
+        }
+      ],
+      "sourceSelectors": [
+        "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(4) > div:nth-of-type(3) > a:nth-of-type(1)"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#e4f8cd",
+      "occurrences": 14,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "#medicare",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "main > div:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#highlights",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#Helpfultips",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "main > div:nth-of-type(2)",
+          "prop": "background"
+        }
+      ],
+      "sourceSelectors": [
+        "#medicare",
+        "main > div:nth-of-type(2)",
+        "#highlights",
+        "#Helpfultips"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#001b33",
+      "occurrences": 70,
+      "usedAs": [
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "button-text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "prop": "button-text"
+        },
+        {
+          "url": "https://zepbound.lilly.com/weight",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "prop": "button-text"
+        }
+      ],
+      "sourceSelectors": [
+        "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+        "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)"
+      ]
+    },
+    {
+      "role": "hero-surface",
+      "value": "#263f5a",
+      "occurrences": 9,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "main > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "main > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "main > div:nth-of-type(7)",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/support-resources",
+          "selector": "main > div:nth-of-type(14)",
+          "prop": "background"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "main > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        }
+      ],
+      "sourceSelectors": [
+        "main > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div",
+        "main > div:nth-of-type(7)",
+        "main > div:nth-of-type(14)"
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Ringside",
+      "stack": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif",
+      "weights": [
+        400,
+        900
+      ],
+      "sizes": [
+        "60px",
+        "48px",
+        "40px",
+        "36px",
+        "32px",
+        "28px",
+        "24px",
+        "20px",
+        "18px",
+        "14px",
+        "12px"
+      ],
+      "lineHeights": [
+        1.1,
+        1.22,
+        1.21,
+        1.11,
+        1.3333,
+        1.19,
+        1.08,
+        1.3,
+        1.29,
+        1.33
+      ],
+      "letterSpacing": [
+        "-1px",
+        "-0.72px",
+        "-0.56px",
+        "-0.36px",
+        "-1.5px",
+        "-0.96px",
+        "-0.64px",
+        "-0.48px",
+        "-0.4px",
+        "-0.24px",
+        "-0.28px",
+        "-1.44px",
+        "-2.4px"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#getting-to-know-zepbound",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#what-is-zepbound",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#could-it-be-right-for-me",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#how-much-does-it-cost",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#how-do-i-get-it",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "main > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(2) > h2",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#ways-to-save-on-zepbound",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "main > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > h2",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "main > div:nth-of-type(10) > div > div:nth-of-type(1) > h2",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#getting-to-know-zepbound",
+          "prop": "font-family"
+        }
+      ],
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "60px",
+          "fontWeight": "400",
+          "count": 5,
+          "score": 134.16,
+          "lineHeight": "66px",
+          "letterSpacing": "-1.5px",
+          "fontFamily": "\"Ringside Extra Wide\", sans-serif"
+        },
+        "h2": {
+          "fontSize": "60px",
+          "fontWeight": "900",
+          "count": 2,
+          "score": 190.92,
+          "lineHeight": "66px",
+          "letterSpacing": "-2.4px",
+          "fontFamily": "\"Ringside Extra Wide\", \"Ringside Extra Wide Fallback\", \"Ringside Extra Wide Android Fallback\", sans-serif"
+        },
+        "h3": {
+          "fontSize": "24px",
+          "fontWeight": "400",
+          "count": 10,
+          "score": 75.89,
+          "lineHeight": "31.92px",
+          "letterSpacing": "-0.48px",
+          "fontFamily": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif"
+        },
+        "h6": {
+          "fontSize": "32px",
+          "fontWeight": "400",
+          "count": 4,
+          "score": 64,
+          "lineHeight": "38.08px",
+          "letterSpacing": "-0.64px",
+          "fontFamily": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif"
+        }
+      }
+    },
+    "displayFamily": {
+      "name": "Ringside Extra Wide",
+      "stack": "\"Ringside Extra Wide\", sans-serif",
+      "weights": [
+        400,
+        900
+      ],
+      "sizes": [
+        "60px",
+        "40px",
+        "36px",
+        "14px",
+        "12px"
+      ],
+      "lineHeights": [
+        1.1,
+        1.29,
+        1.22
+      ],
+      "letterSpacing": [
+        "-1px",
+        "-1.5px",
+        "-0.24px",
+        "-0.28px",
+        "-1.44px",
+        "-2.4px"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div > h1",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#managing-possible-side-effects",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#important",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#most-common-side-effects",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#managing-possible-side-effects",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#important",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "#most-common-side-effects",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "#obstructive-sleep-apnea",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "#zepbound-tips-facts-and-inspiration",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "#obstructive-sleep-apnea",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/sleep-apnea",
+          "selector": "#zepbound-tips-facts-and-inspiration",
+          "prop": "font-family"
+        }
+      ]
+    },
+    "bodyFamily": {
+      "name": "Ringside",
+      "stack": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif",
+      "weights": [
+        400,
+        900
+      ],
+      "sizes": [
+        "20px",
+        "18px",
+        "16px",
+        "24px",
+        "36px",
+        "14px",
+        "32px",
+        "48px",
+        "12px",
+        "60px",
+        "28px",
+        "40px"
+      ],
+      "lineHeights": [
+        1.3,
+        1.5,
+        1.56,
+        1.33,
+        1.19,
+        1.22,
+        1.21,
+        1.05,
+        1.43,
+        1.1,
+        1.5556,
+        1.29
+      ],
+      "letterSpacing": [
+        "normal",
+        "-0.64px",
+        "-0.72px",
+        "-0.56px",
+        "-0.96px",
+        "-0.4px",
+        "-1.44px",
+        "-0.6px",
+        "-2.4px"
+      ],
+      "sources": [
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > p",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#accordion1",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > p:nth-of-type(1)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > ul > li:nth-of-type(1)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > ul > li:nth-of-type(2)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > p:nth-of-type(2)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > p:nth-of-type(3)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > p:nth-of-type(4)",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#accordion2",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#accordion3",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#accordion4",
+          "prop": "font-family"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div:nth-of-type(3) > p:nth-of-type(1)",
+          "prop": "font-family"
+        }
+      ]
+    },
+    "monoFamily": null,
+    "levels": {
+      "h1": {
+        "fontSize": "60px",
+        "fontWeight": "400",
+        "count": 5,
+        "score": 134.16,
+        "lineHeight": "66px",
+        "letterSpacing": "-1.5px",
+        "fontFamily": "\"Ringside Extra Wide\", sans-serif"
+      },
+      "h2": {
+        "fontSize": "60px",
+        "fontWeight": "900",
+        "count": 2,
+        "score": 190.92,
+        "lineHeight": "66px",
+        "letterSpacing": "-2.4px",
+        "fontFamily": "\"Ringside Extra Wide\", \"Ringside Extra Wide Fallback\", \"Ringside Extra Wide Android Fallback\", sans-serif"
+      },
+      "h3": {
+        "fontSize": "24px",
+        "fontWeight": "400",
+        "count": 10,
+        "score": 75.89,
+        "lineHeight": "31.92px",
+        "letterSpacing": "-0.48px",
+        "fontFamily": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif"
+      },
+      "h6": {
+        "fontSize": "32px",
+        "fontWeight": "400",
+        "count": 4,
+        "score": 64,
+        "lineHeight": "38.08px",
+        "letterSpacing": "-0.64px",
+        "fontFamily": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif"
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.25,
+        1.2,
+        1.1111111111111112,
+        1.125,
+        1.1428571428571428,
+        1.1666666666666667,
+        1.2,
+        1.1111111111111112,
+        1.2857142857142858,
+        1.1666666666666667
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://zepbound.lilly.com/eds/lds/assets/fonts/ringside/sans/900/latin.woff2",
+        "localPath": "stardust/current/assets/fonts/latin-c0cb200a.woff2",
+        "bytes": 29272,
+        "family": "Ringside",
+        "weight": "700 900",
+        "style": "normal",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: normal; font-weight: 700 900; src: local(\"Ringside\"), local(\"Ringside-Black\"), url(\"../assets/fonts/ringside/sans/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://zepbound.lilly.com/eds/lds/assets/fonts/ringside/sans/400/latin.woff2",
+        "localPath": "stardust/current/assets/fonts/latin-3341cc31.woff2",
+        "bytes": 40256,
+        "family": "Ringside",
+        "weight": "100 600",
+        "style": "normal",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: normal; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-Book\"), url(\"../assets/fonts/ringside/sans/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://zepbound.lilly.com/eds/lds/assets/fonts/ringside/sans/400/latin_italic.woff2",
+        "localPath": "stardust/current/assets/fonts/latin_italic-7aa89609.woff2",
+        "bytes": 45044,
+        "family": "Ringside",
+        "weight": "100 600",
+        "style": "italic",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: italic; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-BookItal\"), url(\"../assets/fonts/ringside/sans/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://zepbound.lilly.com/eds/lds/assets/fonts/ringside/sans-extra-wide/900/latin.woff2",
+        "localPath": "stardust/current/assets/fonts/latin-345d6cee.woff2",
+        "bytes": 29772,
+        "family": "Ringside Extra Wide",
+        "weight": "700 900",
+        "style": "normal",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: normal; font-weight: 700 900; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Black\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://zepbound.lilly.com/eds/lds/assets/fonts/ringside/sans-extra-wide/400/latin.woff2",
+        "localPath": "stardust/current/assets/fonts/latin-23e94512.woff2",
+        "bytes": 39104,
+        "family": "Ringside Extra Wide",
+        "weight": "100 600",
+        "style": "normal",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: normal; font-weight: 100 600; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Book\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "licensingFlag": "private"
+      }
+    ],
+    "declaredFontFaces": [
+      {
+        "family": "Ringside",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-Book\"), url(\"../assets/fonts/ringside/sans/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: normal; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-Book\"), url(\"../assets/fonts/ringside/sans/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-BookItal\"), url(\"../assets/fonts/ringside/sans/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: italic; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-BookItal\"), url(\"../assets/fonts/ringside/sans/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-Black\"), url(\"../assets/fonts/ringside/sans/900/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: normal; font-weight: 700 900; src: local(\"Ringside\"), local(\"Ringside-Black\"), url(\"../assets/fonts/ringside/sans/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-BlackItal\"), url(\"../assets/fonts/ringside/sans/900/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: Ringside; font-style: italic; font-weight: 700 900; src: local(\"Ringside\"), local(\"Ringside-BlackItal\"), url(\"../assets/fonts/ringside/sans/900/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Book\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: normal; font-weight: 100 600; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Book\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BookItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: italic; font-weight: 100 600; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BookItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Black\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: normal; font-weight: 700 900; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Black\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BlackItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Extra Wide\"; font-style: italic; font-weight: 700 900; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BlackItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"ITCGaramondStd-BkNarrow\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"ITC Garamond Narrow\"; font-style: normal; font-weight: 100 900; src: local(\"ITCGaramondStd-BkNarrow\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow",
+        "weight": "100 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"ITCGaramondStd-BkNarrowIta\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"ITC Garamond Narrow\"; font-style: italic; font-weight: 100 900; src: local(\"ITCGaramondStd-BkNarrowIta\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Arial\"), local(\"ArialMT\"), local(\"Arial Regular\"), local(\"Arial-Regular\")",
+        "sourceCssRule": "@font-face { ascent-override: 93.6893%; descent-override: 23.301%; font-display: swap; font-family: \"Ringside Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 0%; size-adjust: 103%; src: local(\"Arial\"), local(\"ArialMT\"), local(\"Arial Regular\"), local(\"Arial-Regular\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Arial Italic\"), local(\"Arial-ItalicMT\"), local(\"Arial-Italic\"), local(\"Arial Italic MT\"), local(\"Arial Oblique\"), local(\"Arial-Oblique\")",
+        "sourceCssRule": "@font-face { ascent-override: 94.6078%; descent-override: 23.5294%; font-display: swap; font-family: \"Ringside Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 0%; size-adjust: 102%; src: local(\"Arial Italic\"), local(\"Arial-ItalicMT\"), local(\"Arial-Italic\"), local(\"Arial Italic MT\"), local(\"Arial Oblique\"), local(\"Arial-Oblique\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Fallback",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Arial Bold\"), local(\"Arial-BoldMT\"), local(\"Arial-Bold\"), local(\"Arial Bold MT\"), local(\"Arial Black\"), local(\"Arial-Black\")",
+        "sourceCssRule": "@font-face { ascent-override: 95.5446%; descent-override: 23.7624%; font-display: swap; font-family: \"Ringside Fallback\"; font-style: normal; font-weight: 700 900; line-gap-override: 0%; size-adjust: 101%; src: local(\"Arial Bold\"), local(\"Arial-BoldMT\"), local(\"Arial-Bold\"), local(\"Arial Bold MT\"), local(\"Arial Black\"), local(\"Arial-Black\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Fallback",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Arial Bold Italic\"), local(\"Arial-BoldItalicMT\"), local(\"Arial-BoldItalic\"), local(\"Arial Bold Italic MT\"), local(\"Arial Bold Oblique\"), local(\"Arial-BoldOblique\")",
+        "sourceCssRule": "@font-face { ascent-override: 96.5%; descent-override: 24%; font-display: swap; font-family: \"Ringside Fallback\"; font-style: italic; font-weight: 700 900; line-gap-override: 0%; size-adjust: 100%; src: local(\"Arial Bold Italic\"), local(\"Arial-BoldItalicMT\"), local(\"Arial-BoldItalic\"), local(\"Arial Bold Italic MT\"), local(\"Arial Bold Oblique\"), local(\"Arial-BoldOblique\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Android Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Roboto\"), local(\"Roboto-Regular\")",
+        "sourceCssRule": "@font-face { ascent-override: 93.6893%; descent-override: 23.301%; font-display: swap; font-family: \"Ringside Android Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 0%; size-adjust: 103%; src: local(\"Roboto\"), local(\"Roboto-Regular\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Android Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Roboto Italic\"), local(\"Roboto-Italic\")",
+        "sourceCssRule": "@font-face { ascent-override: 91.9048%; descent-override: 22.8571%; font-display: swap; font-family: \"Ringside Android Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 0%; size-adjust: 105%; src: local(\"Roboto Italic\"), local(\"Roboto-Italic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Android Fallback",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Roboto Black\"), local(\"Roboto-Black\")",
+        "sourceCssRule": "@font-face { ascent-override: 90.1869%; descent-override: 22.4299%; font-display: swap; font-family: \"Ringside Android Fallback\"; font-style: normal; font-weight: 700 900; line-gap-override: 0%; size-adjust: 107%; src: local(\"Roboto Black\"), local(\"Roboto-Black\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Android Fallback",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\")",
+        "sourceCssRule": "@font-face { ascent-override: 89.3519%; descent-override: 22.2222%; font-display: swap; font-family: \"Ringside Android Fallback\"; font-style: italic; font-weight: 700 900; line-gap-override: 0%; size-adjust: 108%; src: local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Arial\"), local(\"ArialMT\"), local(\"Arial Regular\"), local(\"Arial-Regular\")",
+        "sourceCssRule": "@font-face { ascent-override: 75.3906%; descent-override: 18.75%; font-display: swap; font-family: \"Ringside Extra Wide Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 0%; size-adjust: 128%; src: local(\"Arial\"), local(\"ArialMT\"), local(\"Arial Regular\"), local(\"Arial-Regular\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Arial Italic\"), local(\"Arial-ItalicMT\"), local(\"Arial-Italic\"), local(\"Arial Italic MT\"), local(\"Arial Oblique\"), local(\"Arial-Oblique\")",
+        "sourceCssRule": "@font-face { ascent-override: 76.5873%; descent-override: 19.0476%; font-display: swap; font-family: \"Ringside Extra Wide Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 0%; size-adjust: 126%; src: local(\"Arial Italic\"), local(\"Arial-ItalicMT\"), local(\"Arial-Italic\"), local(\"Arial Italic MT\"), local(\"Arial Oblique\"), local(\"Arial-Oblique\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Fallback",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Arial Bold\"), local(\"Arial-BoldMT\"), local(\"Arial-Bold\"), local(\"Arial Bold MT\"), local(\"Arial Black\"), local(\"Arial-Black\")",
+        "sourceCssRule": "@font-face { ascent-override: 79.0984%; descent-override: 19.6721%; font-display: swap; font-family: \"Ringside Extra Wide Fallback\"; font-style: normal; font-weight: 700 900; line-gap-override: 0%; size-adjust: 122%; src: local(\"Arial Bold\"), local(\"Arial-BoldMT\"), local(\"Arial-Bold\"), local(\"Arial Bold MT\"), local(\"Arial Black\"), local(\"Arial-Black\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Fallback",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Arial Bold Italic\"), local(\"Arial-BoldItalicMT\"), local(\"Arial-BoldItalic\"), local(\"Arial Bold Italic MT\"), local(\"Arial Bold Oblique\"), local(\"Arial-BoldOblique\")",
+        "sourceCssRule": "@font-face { ascent-override: 80.4167%; descent-override: 20%; font-display: swap; font-family: \"Ringside Extra Wide Fallback\"; font-style: italic; font-weight: 700 900; line-gap-override: 0%; size-adjust: 120%; src: local(\"Arial Bold Italic\"), local(\"Arial-BoldItalicMT\"), local(\"Arial-BoldItalic\"), local(\"Arial Bold Italic MT\"), local(\"Arial Bold Oblique\"), local(\"Arial-BoldOblique\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Android Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Roboto\"), local(\"Roboto-Regular\")",
+        "sourceCssRule": "@font-face { ascent-override: 75.9843%; descent-override: 18.8976%; font-display: swap; font-family: \"Ringside Extra Wide Android Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 0%; size-adjust: 127%; src: local(\"Roboto\"), local(\"Roboto-Regular\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Android Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Roboto Italic\"), local(\"Roboto-Italic\")",
+        "sourceCssRule": "@font-face { ascent-override: 75.3906%; descent-override: 18.75%; font-display: swap; font-family: \"Ringside Extra Wide Android Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 0%; size-adjust: 128%; src: local(\"Roboto Italic\"), local(\"Roboto-Italic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Android Fallback",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Roboto Black\"), local(\"Roboto-Black\")",
+        "sourceCssRule": "@font-face { ascent-override: 74.8062%; descent-override: 18.6047%; font-display: swap; font-family: \"Ringside Extra Wide Android Fallback\"; font-style: normal; font-weight: 700 900; line-gap-override: 0%; size-adjust: 129%; src: local(\"Roboto Black\"), local(\"Roboto-Black\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Extra Wide Android Fallback",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\")",
+        "sourceCssRule": "@font-face { ascent-override: 74.2308%; descent-override: 18.4615%; font-display: swap; font-family: \"Ringside Extra Wide Android Fallback\"; font-style: italic; font-weight: 700 900; line-gap-override: 0%; size-adjust: 130%; src: local(\"Roboto Black Italic\"), local(\"Roboto-BlackItalic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Times New Roman\"), local(\"TimesNewRoman\"), local(\"Times New Roman Regular\"), local(\"TimesNewRomanPSMT\"), local(\"Times\"), local(\"Times-Roman\")",
+        "sourceCssRule": "@font-face { ascent-override: 78.9888%; descent-override: 33.3708%; font-display: swap; font-family: \"ITC Garamond Narrow Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 22.4719%; size-adjust: 89%; src: local(\"Times New Roman\"), local(\"TimesNewRoman\"), local(\"Times New Roman Regular\"), local(\"TimesNewRomanPSMT\"), local(\"Times\"), local(\"Times-Roman\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Times New Roman Italic\"), local(\"TimesNewRoman-Italic\"), local(\"Times New Roman ItalicMT\"), local(\"TimesNewRomanPS-ItalicMT\"), local(\"TimesNewRomanPS-Italic\"), local(\"TimesNewRomanPSMT-Italic\"), local(\"TimesNewRomanPSMT-ItalicMT\"), local(\"TimesNewRomanPSMT Italic\"), local(\"TimesNewRomanPSMT ItalicMT\"), local(\"Times Italic\"), local(\"Times-Italic\")",
+        "sourceCssRule": "@font-face { ascent-override: 77.2527%; descent-override: 32.6374%; font-display: swap; font-family: \"ITC Garamond Narrow Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 21.978%; size-adjust: 91%; src: local(\"Times New Roman Italic\"), local(\"TimesNewRoman-Italic\"), local(\"Times New Roman ItalicMT\"), local(\"TimesNewRomanPS-ItalicMT\"), local(\"TimesNewRomanPS-Italic\"), local(\"TimesNewRomanPSMT-Italic\"), local(\"TimesNewRomanPSMT-ItalicMT\"), local(\"TimesNewRomanPSMT Italic\"), local(\"TimesNewRomanPSMT ItalicMT\"), local(\"Times Italic\"), local(\"Times-Italic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow Android Fallback",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Roboto Serif\"), local(\"RobotoSerif\"), local(\"Roboto Serif Regular\"), local(\"RobotoSerif-Regular\")",
+        "sourceCssRule": "@font-face { ascent-override: 99.0141%; descent-override: 41.831%; font-display: swap; font-family: \"ITC Garamond Narrow Android Fallback\"; font-style: normal; font-weight: 100 600; line-gap-override: 28.169%; size-adjust: 71%; src: local(\"Roboto Serif\"), local(\"RobotoSerif\"), local(\"Roboto Serif Regular\"), local(\"RobotoSerif-Regular\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "ITC Garamond Narrow Android Fallback",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Roboto Serif Italic\"), local(\"RobotoSerif Italic\"), local(\"RobotoSerif-Italic\")",
+        "sourceCssRule": "@font-face { ascent-override: 95%; descent-override: 40.1351%; font-display: swap; font-family: \"ITC Garamond Narrow Android Fallback\"; font-style: italic; font-weight: 100 600; line-gap-override: 27.027%; size-adjust: 74%; src: local(\"Roboto Serif Italic\"), local(\"RobotoSerif Italic\"), local(\"RobotoSerif-Italic\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans Extra Wide",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Book\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans Extra Wide\"; font-style: normal; font-weight: 100 600; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Book\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans Extra Wide",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BookItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans Extra Wide\"; font-style: italic; font-weight: 100 600; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BookItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans Extra Wide",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Black\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans Extra Wide\"; font-style: normal; font-weight: 700 900; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-Black\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans Extra Wide",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BlackItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans Extra Wide\"; font-style: italic; font-weight: 700 900; src: local(\"Ringside Extra Wide\"), local(\"RingsideExtraWide-BlackItal\"), url(\"../assets/fonts/ringside/sans-extra-wide/900/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans",
+        "weight": "100 600",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-Book\"), url(\"../assets/fonts/ringside/sans/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans\"; font-style: normal; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-Book\"), url(\"../assets/fonts/ringside/sans/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans",
+        "weight": "100 600",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-BookItal\"), url(\"../assets/fonts/ringside/sans/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans\"; font-style: italic; font-weight: 100 600; src: local(\"Ringside\"), local(\"Ringside-BookItal\"), url(\"../assets/fonts/ringside/sans/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans",
+        "weight": "700 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-Black\"), url(\"../assets/fonts/ringside/sans/900/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans\"; font-style: normal; font-weight: 700 900; src: local(\"Ringside\"), local(\"Ringside-Black\"), url(\"../assets/fonts/ringside/sans/900/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Ringside Sans",
+        "weight": "700 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"Ringside\"), local(\"Ringside-BlackItal\"), url(\"../assets/fonts/ringside/sans/900/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Ringside Sans\"; font-style: italic; font-weight: 700 900; src: local(\"Ringside\"), local(\"Ringside-BlackItal\"), url(\"../assets/fonts/ringside/sans/900/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Garamond Narrow Condensed",
+        "weight": "100 900",
+        "style": "normal",
+        "display": "swap",
+        "src": "local(\"ITC Garamond Std\"), local(\"ITCGaramondStd-BkNarrow\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Garamond Narrow Condensed\"; font-style: normal; font-weight: 100 900; src: local(\"ITC Garamond Std\"), local(\"ITCGaramondStd-BkNarrow\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      },
+      {
+        "family": "Garamond Narrow Condensed",
+        "weight": "100 900",
+        "style": "italic",
+        "display": "swap",
+        "src": "local(\"ITC Garamond Std\"), local(\"ITCGaramondStd-BkNarrowIta\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin_italic.woff2\") format(\"woff2\")",
+        "sourceCssRule": "@font-face { font-display: swap; font-family: \"Garamond Narrow Condensed\"; font-style: italic; font-weight: 100 900; src: local(\"ITC Garamond Std\"), local(\"ITCGaramondStd-BkNarrowIta\"), url(\"../assets/fonts/garamond/serif-narrow/400/latin_italic.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+        "stylesheet": "https://zepbound.lilly.com/eds/lds/assets/lds.css"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      12,
+      16,
+      20,
+      24,
+      40,
+      64
+    ],
+    "sectionPadding": "64px",
+    "containerMaxWidth": "1440px",
+    "gridGap": "2rem",
+    "sources": [
+      "stardust/current/_computed-styles.json#pages",
+      "stardust/replica/sizing.json"
+    ],
+    "inference": "baseUnit is the greatest common divisor of observed positive integer paddings; scale contains observed values only."
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "32px",
+      "secondary": "24px",
+      "pill": "50%",
+      "primarySources": [
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > div > a:nth-of-type(1)"
+        },
+        {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "#content-0 > div > a:nth-of-type(2)"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)"
+        },
+        {
+          "url": "https://zepbound.lilly.com/side-effects",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(2)"
+        }
+      ],
+      "occurrences": {
+        "32px": 130,
+        "24px": 44,
+        "16px 16px 0px 0px": 10,
+        "48px": 8,
+        "50%": 8,
+        "40px": 7,
+        "20px": 6,
+        "24px 24px 0px 0px": 3,
+        "48px 48px 0px 0px": 3
+      }
+    },
+    "shadows": [],
+    "gradients": [
+      {
+        "value": "linear-gradient(90deg, rgb(0, 0, 0), rgb(0, 0, 0) 75%, rgba(0, 0, 0, 0.1))",
+        "count": 2,
+        "area": 1620000,
+        "sources": [
+          {
+            "url": "https://zepbound.lilly.com/sleep-apnea",
+            "selector": "main > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2)"
+          }
+        ],
+        "uses": "image scrim"
+      },
+      {
+        "value": "linear-gradient(90deg, rgb(0, 0, 0), rgb(0, 0, 0) 75%, rgba(0, 0, 0, 0.2))",
+        "count": 2,
+        "area": 1418400,
+        "sources": [
+          {
+            "url": "https://zepbound.lilly.com/weight",
+            "selector": "main > div:nth-of-type(13) > div:nth-of-type(1) > div > div > div > div:nth-of-type(2)"
+          }
+        ],
+        "uses": "image scrim"
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "stardust/current/pages/*.html: .brand-card and .hero"
+      },
+      {
+        "name": "accordion",
+        "evidence": "stardust/current/pages/*.html: .accordion"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "stardust/current/pages/*.html: .promo-banner"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "stardust/current/_brand-evidence.json#chrome: unex-footer shadow root"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "rgb(38, 126, 16)",
+        "color": "rgb(255, 255, 255)",
+        "borderRadius": "32px",
+        "padding": "12px 24px",
+        "fontWeight": 400,
+        "border": "1px solid rgb(38, 126, 16)",
+        "shadow": "none",
+        "hover": {
+          "backgroundColor": "rgb(29, 104, 12)",
+          "color": "rgb(255, 255, 255)",
+          "borderColor": "rgb(29, 104, 12)",
+          "boxShadow": "none",
+          "changed": true
+        },
+        "source": {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div:nth-of-type(4) > div > a",
+          "prop": "button"
+        }
+      },
+      "secondary": {
+        "background": "rgb(121, 222, 0)",
+        "color": "rgb(0, 27, 51)",
+        "borderRadius": "32px",
+        "padding": "12px 24px",
+        "fontWeight": 400,
+        "border": "1px solid rgb(121, 222, 0)",
+        "shadow": "none",
+        "hover": {
+          "backgroundColor": "rgb(183, 244, 133)",
+          "color": "rgb(0, 27, 51)",
+          "borderColor": "rgb(183, 244, 133)",
+          "boxShadow": "none",
+          "changed": true
+        },
+        "source": {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "div > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a",
+          "prop": "button"
+        }
+      },
+      "ghost": {
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(38, 126, 16)",
+        "borderRadius": "32px",
+        "padding": "12px 24px",
+        "fontWeight": 400,
+        "border": "1px solid rgb(38, 126, 16)",
+        "shadow": "none",
+        "hover": {
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(38, 126, 16)",
+          "borderColor": "rgb(29, 104, 12)",
+          "boxShadow": "none",
+          "changed": true
+        },
+        "source": {
+          "url": "https://zepbound.lilly.com/",
+          "selector": "main > div:nth-of-type(6) > div > div > div > div > a",
+          "prop": "button"
+        }
+      }
+    },
+    "dualCTAPattern": "solid and outlined pill links observed"
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 5,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Skip To Main Content",
+        "Learn more",
+        "Visit Lilly.com",
+        "Consumers",
+        "Healthcare Providers",
+        "Employers",
+        "Contact Lilly",
+        "Visit zepbound"
+      ],
+      "domFingerprintHash": "sha256:ffdbaf592f0019e30f1aa7596aa122d027f815650cffc9af3c2a7b0b5fb5aa3e",
+      "exampleSlug": "index",
+      "exampleSelector": "header > .header > unex-header",
+      "examplePages": [
+        "index",
+        "side-effects",
+        "sleep-apnea",
+        "support-resources",
+        "weight"
+      ],
+      "exampleBlock": "<div class=\"header block\" data-block-name=\"header\" data-block-status=\"loaded\"><unex-header type=\"zepbound\" locale=\"\" variation=\"consumers\" usesemanticlandmark=\"false\"></unex-header></div>",
+      "shadowEvidence": "stardust/current/_brand-evidence.json#chrome"
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 5,
+      "headingSequence": [
+        "Conditions",
+        "Care",
+        "LillyDirect®",
+        "Science",
+        "Medicines",
+        "About us",
+        "News and stories",
+        "For providers"
+      ],
+      "ctaLabels": [
+        "Footer Logo",
+        "Alzheimer’s disease",
+        "Autoimmune",
+        "Cancer",
+        "Dermatology",
+        "Diabetes",
+        "Lipoprotein(a)",
+        "Migraine",
+        "Obesity",
+        "Sleep apnea",
+        "Telehealth",
+        "In-person care",
+        "Health checks",
+        "Available medicines",
+        "Prescription support",
+        "LillyDirect FAQs",
+        "For providers",
+        "Provider FAQs",
+        "Clinical trials",
+        "Research & development",
+        "Clinical development pipeline",
+        "Partners",
+        "Subsidiaries",
+        "Our medicines",
+        "Safety",
+        "Report a Lilly product concern",
+        "Access & affordability resources",
+        "Our history",
+        "Leadership",
+        "Careers",
+        "Suppliers",
+        "Contact us",
+        "Press releases",
+        "Stories",
+        "Media",
+        "Investors",
+        "LillyDirect® for providers",
+        "LillyDirect® provider FAQs",
+        "Healthcare provider hub",
+        "Your privacy choices",
+        "Cookie settings",
+        "Instagram",
+        "X Link Text",
+        "Facebook",
+        "LinkedIn",
+        "Youtube",
+        "Terms of use",
+        "Privacy statement",
+        "Communication preferences",
+        "Consumer health privacy notice",
+        "Accessibility statement",
+        "Sitemap",
+        "©Lilly USA, LLC 2026. All rights reserved"
+      ],
+      "domFingerprintHash": "sha256:a53d3e8c6e1ea85b16c00ae9e04c66d1d3900f8b6e3f7ebd0f6180111983fe14",
+      "exampleSlug": "index",
+      "exampleSelector": "footer > .footer > unex-footer",
+      "examplePages": [
+        "index",
+        "side-effects",
+        "sleep-apnea",
+        "support-resources",
+        "weight"
+      ],
+      "exampleBlock": "<div class=\"footer block\" data-block-name=\"footer\" data-block-status=\"loaded\"><unex-footer type=\"lilly\" mmn=\"\" mmndate=\"\" locale=\"\" variation=\"footer-dtc\" usesemanticlandmark=\"false\"></unex-footer></div>",
+      "shadowEvidence": "stardust/current/_brand-evidence.json#chrome"
+    },
+    {
+      "name": "shared-background",
+      "kind": "background-motif",
+      "occurrences": 3,
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1b627545-35e3-431f-af17-dc983b33d9e5/as/green_gradient_bg.avif?assetname=green_gradient_bg.jpg&originalImageWidth=1600&originalImageHeight=457&width=2000&format=avif",
+      "examplePages": [
+        "index",
+        "support-resources",
+        "weight"
+      ],
+      "exampleSlug": "index",
+      "evidence": "stardust/current/pages/*.json#media.cssBackgrounds"
+    },
+    {
+      "name": "shared-background",
+      "kind": "background-motif",
+      "occurrences": 2,
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c074367d-5755-4f96-8c37-32833b6cad24/as/ZEP_Savings_CTA_desktop.avif?assetname=ZEP_Savings_CTA_desktop.png&width=2000&format=avif",
+      "examplePages": [
+        "side-effects",
+        "sleep-apnea"
+      ],
+      "exampleSlug": "side-effects",
+      "evidence": "stardust/current/pages/*.json#media.cssBackgrounds"
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Start your journey with Zepbound®(tirzepatide) injection",
+    "heroSubcopy": "Discover once-weekly Zepbound injection.2.5 mg is starting dose and is not an approved maintenance dose.",
+    "firstParagraph": "Discover once-weekly Zepbound injection.2.5 mg is starting dose and is not an approved maintenance dose.",
+    "heroImage": {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aa9e9e3e-67cd-426b-93c4-860713cae569/as/ZEP_landing_hero_desktop.avif?assetname=ZEP_landing_hero_desktop.png&width=2048&format=webply",
+      "alt": "Zepbound KwikPen, Zepbound Vial and Zepbound Pen",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 900
+      },
+      "source": "img",
+      "domPath": "main picture img",
+      "localPath": "stardust/current/assets/media/f16ab9d98447.png"
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "Find my next step",
+    "ctaSamples": [
+      "Check your coverage",
+      "Explore ways to save",
+      "Weight Management",
+      "Obstructive Sleep Apnea",
+      "Install app (iOS)",
+      "Install app (Android)",
+      "© Lilly USA, LLC 2026. All rights reserved.",
+      "www.fda.gov/medwatch"
+    ],
+    "navItems": [
+      "Skip To Main Content",
+      "Learn more",
+      "Visit Lilly.com",
+      "Consumers",
+      "Healthcare Providers",
+      "Employers",
+      "Contact Lilly",
+      "Visit zepbound"
+    ],
+    "footerHeadings": [
+      "Conditions",
+      "Care",
+      "LillyDirect®",
+      "Science",
+      "Medicines",
+      "About us",
+      "News and stories",
+      "For providers"
+    ],
+    "tone": {
+      "guess": "professional-warm",
+      "evidence": "Second-person journey/support language in saved hero and support-resource headings; mandatory clinical warnings remain prominent."
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Check your coverage",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ]
+      },
+      {
+        "label": "Explore ways to save",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ]
+      },
+      {
+        "label": "Weight Management",
+        "total": 4,
+        "pageCount": 2,
+        "pages": [
+          "index",
+          "support-resources"
+        ]
+      },
+      {
+        "label": "Obstructive Sleep Apnea",
+        "total": 4,
+        "pageCount": 2,
+        "pages": [
+          "index",
+          "support-resources"
+        ]
+      },
+      {
+        "label": "Install app (iOS)",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "index",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ]
+      },
+      {
+        "label": "Install app (Android)",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "index",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ]
+      },
+      {
+        "label": "© Lilly USA, LLC 2026. All rights reserved.",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources"
+        ]
+      },
+      {
+        "label": "www.fda.gov/medwatch",
+        "total": 4,
+        "pageCount": 4,
+        "pages": [
+          "index",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ]
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "SAFETY SUMMARY WITH WARNINGS FOR ZEPBOUND® (tirzepatide)",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2
+      },
+      {
+        "text": "INDICATIONS",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2
+      },
+      {
+        "text": "Ways to save on Zepbound",
+        "total": 3,
+        "pageCount": 3,
+        "pages": [
+          "index",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 51,
+      "headingsUppercasePercent": 17.647058823529413,
+      "distinctHeadings": 40,
+      "distinctCtaLabels": 64
+    }
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "SAFETY SUMMARY WITH WARNINGS FOR ZEPBOUND® (tirzepatide)",
+    "cluster": [
+      {
+        "text": "SAFETY SUMMARY WITH WARNINGS FOR ZEPBOUND® (tirzepatide)",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2,
+        "overlap": 5
+      },
+      {
+        "text": "INDICATIONS",
+        "total": 5,
+        "pageCount": 5,
+        "pages": [
+          "index",
+          "side-effects",
+          "sleep-apnea",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2,
+        "overlap": 5
+      },
+      {
+        "text": "Ways to save on Zepbound",
+        "total": 3,
+        "pageCount": 3,
+        "pages": [
+          "index",
+          "support-resources",
+          "weight"
+        ],
+        "level": 2,
+        "overlap": 3
+      }
+    ],
+    "pages": [
+      "index",
+      "side-effects",
+      "sleep-apnea",
+      "support-resources",
+      "weight"
+    ],
+    "pageCount": 5,
+    "totalPages": 5
+  },
+  "register": "brand",
+  "mediaFiles": [
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1bd255d2-645e-4c47-8d86-b08c2228dbd8",
+      "localPath": "stardust/current/assets/logo.svg",
+      "format": "svg",
+      "bytes": 19251
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:102c45fa-aa6c-4513-9c1c-e6c681a460d7",
+      "localPath": "stardust/current/assets/logo-variant-1.svg",
+      "format": "svg",
+      "bytes": 8963
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:40412c8f-3316-4b39-8a76-f50161c415cb",
+      "localPath": "stardust/current/assets/logo-variant-3.svg",
+      "format": "svg",
+      "bytes": 176690
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aa9e9e3e-67cd-426b-93c4-860713cae569/as/ZEP_landing_hero_desktop.avif?assetname=ZEP_landing_hero_desktop.png&width=2048&format=webply",
+      "localPath": "stardust/current/assets/media/f16ab9d98447.png",
+      "format": "png",
+      "bytes": 368839
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7112dc89-8927-43b4-ba88-5521f70b90ae/renditions/original/as/PersonArmsSpread.svg?assetname=PersonArmsSpread.svg&originalImageWidth=40&originalImageHeight=40",
+      "localPath": "stardust/current/assets/media/6433ab9da6e8.svg",
+      "format": "svg",
+      "bytes": 7682
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0ece73b5-5dfd-4803-8a5c-4e4375f16dae/renditions/original/as/MoonStars.svg?assetname=MoonStars.svg&originalImageWidth=40&originalImageHeight=40",
+      "localPath": "stardust/current/assets/media/2efc56429bc5.svg",
+      "format": "svg",
+      "bytes": 7908
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:faa1bee4-6655-4b6e-ab55-1a5648eaed4a/as/PMC-AV-104245_v2.avif?assetname=PMC-AV-104245_v2.png&originalImageWidth=1600&originalImageHeight=1600&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/5b54552661e7.png",
+      "format": "png",
+      "bytes": 528930
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c2729144-29e5-4505-bae8-f091613ba91b/as/LILL_A927666_RGB.avif?assetname=LILL_A927666_RGB.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/36e3a587c3f8.jpg",
+      "format": "jpg",
+      "bytes": 76170
+    },
+    {
+      "url": "https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg",
+      "localPath": "stardust/current/assets/media/e164c481ec80.svg",
+      "format": "svg",
+      "bytes": 330
+    },
+    {
+      "url": "https://zepbound.lilly.com/eds/assets/icons/green-plus.svg",
+      "localPath": "stardust/current/assets/media/4a3f9232c0c9.svg",
+      "format": "svg",
+      "bytes": 1768
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8f615915-856e-458f-98e7-f342793e2289/as/LILL_A928255_RGB.avif?assetname=LILL_A928255_RGB.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/4c9aca34227e.jpg",
+      "format": "jpg",
+      "bytes": 143868
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1b627545-35e3-431f-af17-dc983b33d9e5/as/green_gradient_bg.avif?assetname=green_gradient_bg.jpg&originalImageWidth=1600&originalImageHeight=457&width=2000&format=avif",
+      "localPath": "stardust/current/assets/media/50fe10c15818.jpg",
+      "format": "jpg",
+      "bytes": 12131
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a09f7ab1-95ca-4570-bd66-85595b1b8c13/renditions/original/as/ShieldWarning.svg?assetname=ShieldWarning.svg",
+      "localPath": "stardust/current/assets/media/8bd8cfa46005.svg",
+      "format": "svg",
+      "bytes": 7495
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:54d9959a-6a81-49f5-8ebc-6a1c5ca034a4/as/Desktopv2_0004_side-effects.avif?assetname=Desktopv2_0004_side-effects.png&width=2048&format=webply",
+      "localPath": "stardust/current/assets/media/c5f0a685a93c.jpg",
+      "format": "jpg",
+      "bytes": 195635
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c4e76802-602d-4b15-9908-dac6c481fdd2/as/Homepage_Hero_Desktop_RT.avif?assetname=Homepage_Hero_Desktop_RT.png&width=2048&format=webply",
+      "localPath": "stardust/current/assets/media/cfd3d27866a3.jpg",
+      "format": "jpg",
+      "bytes": 179587
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0c738a62-fb21-419e-b54f-a3192fbfaca5/as/Homepage_Callout_RealShaq_Desktop_RT.avif?assetname=Homepage_Callout_RealShaq_Desktop_RT.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/aefcee297702.jpg",
+      "format": "jpg",
+      "bytes": 52448
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:24b431a1-d6fa-46fb-b520-82aca28e045e/as/Homepage_Callout_RealShaq_Mobile_RT.avif?assetname=Homepage_Callout_RealShaq_Mobile_RT.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/e219d361ebf7.jpg",
+      "format": "jpg",
+      "bytes": 28044
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:e2868182-3fa2-457e-8e27-1eed8f3b93be/as/PMC-AV-108848.avif?assetname=PMC-AV-108848.jpg&originalImageWidth=10502&originalImageHeight=7005&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/6f636f7a3a13.jpg",
+      "format": "jpg",
+      "bytes": 145569
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:258885a0-d875-4400-9380-0895c50d1688/renditions/original/as/HandHeart.svg?assetname=HandHeart.svg",
+      "localPath": "stardust/current/assets/media/2dacf5fa5f65.svg",
+      "format": "svg",
+      "bytes": 9705
+    },
+    {
+      "url": "https://zepbound.lilly.com/eds/assets/icons/arrow-right.svg",
+      "localPath": "stardust/current/assets/media/bb389d481b41.svg",
+      "format": "svg",
+      "bytes": 397
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:365e254a-bbe0-42d1-9925-748a1c9ac27a/as/GettyImages-2170544597.avif?assetname=GettyImages-2170544597.jpg&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/90797be5a28e.jpg",
+      "format": "jpg",
+      "bytes": 48065
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:32744f62-5f5e-4578-ba9d-dea233291238/as/Homepage_Callout_ShaqStory_Desktop_RT.avif?assetname=Homepage_Callout_ShaqStory_Desktop_RT.png",
+      "localPath": "stardust/current/assets/media/38d32bd3b926.jpg",
+      "format": "jpg",
+      "bytes": 133260
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c074367d-5755-4f96-8c37-32833b6cad24/as/ZEP_Savings_CTA_desktop.avif?assetname=ZEP_Savings_CTA_desktop.png&width=2000&format=avif",
+      "localPath": "stardust/current/assets/media/41014da65b89.png",
+      "format": "png",
+      "bytes": 252314
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9fb612da-3a6d-428d-9c1d-0a83154efc58/as/OSA_WT_Global_CTA_Desktop.avif?assetname=OSA_WT_Global_CTA_Desktop.jpg",
+      "localPath": "stardust/current/assets/media/b8811a48979a.jpg",
+      "format": "jpg",
+      "bytes": 166236
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7e027f8a-c552-41ab-830a-a9f048bb2e03/renditions/original/as/DeviceMobile_Green_BG.svg?assetname=DeviceMobile_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/ef57e4535f8d.svg",
+      "format": "svg",
+      "bytes": 7415
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:38ef296a-57fb-4356-8ade-0d929c4b8423/renditions/original/as/ListNumbers_Green_BG.svg?assetname=ListNumbers_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/c516abeafa47.svg",
+      "format": "svg",
+      "bytes": 7839
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c4cde385-bc97-4a62-8ffa-d8429c02f11b/as/Desktopv2_0003_Support-and-resources.avif?assetname=Desktopv2_0003_Support-and-resources.png&width=2048&format=webply",
+      "localPath": "stardust/current/assets/media/f2a62e1a15c7.jpg",
+      "format": "jpg",
+      "bytes": 228010
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:dc1ea7f3-088a-4551-9745-22168a461c51/renditions/original/as/PersonArmsSpread_Green_BG.svg?assetname=PersonArmsSpread_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/229f905c82f4.svg",
+      "format": "svg",
+      "bytes": 7856
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c69682b8-1b32-4749-b2d7-72a97c871d38/renditions/original/as/FileText_Green_BG.svg?assetname=FileText_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/94e3f1d94529.svg",
+      "format": "svg",
+      "bytes": 7637
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ec98bd09-7a21-4260-82d0-c1cddf02bb12/renditions/original/as/ChatText_Green_BG.svg?assetname=ChatText_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/11d50bda65f0.svg",
+      "format": "svg",
+      "bytes": 7710
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0b1a17ce-4f02-483e-b466-4be954a7f5b6/renditions/original/as/Info_Green_BG.svg?assetname=Info_Green_BG.svg",
+      "localPath": "stardust/current/assets/media/fa45fa8e6704.svg",
+      "format": "svg",
+      "bytes": 7597
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2f614e93-5de9-48a9-b2ef-e54f83e8a423/as/logo_oac.avif?assetname=logo_oac.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/aca1e1b288a9.png",
+      "format": "png",
+      "bytes": 11984
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:25b944a1-1746-4fcc-ba01-6a076c519b96/as/ADA_logo_desktop.avif?assetname=ADA_logo_desktop.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/f40e19fdad8b.png",
+      "format": "png",
+      "bytes": 14353
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4ce07537-cce6-413c-b8de-2879bef9cf22/as/OMA_logo_desktop.avif?assetname=OMA_logo_desktop.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/bbb52c3a5bf3.png",
+      "format": "png",
+      "bytes": 16537
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:17898dc1-f16d-496b-af08-fae3092f833a/as/projectsleep_logo.avif?assetname=projectsleep_logo.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/cfb39560df62.png",
+      "format": "png",
+      "bytes": 21370
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:6ce33d21-13a1-42f1-9c59-12e4a2d77aab/as/asap_logo.avif?assetname=asap_logo.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/b39155f2fde3.png",
+      "format": "png",
+      "bytes": 29112
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:4ba211a3-1d5d-4176-916e-4796f1d05375/as/america_academy_of_sleep.avif?assetname=america_academy_of_sleep.png&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/fe08ffab8a65.png",
+      "format": "png",
+      "bytes": 15836
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59bf67e8-1dac-4f6a-8fd9-3a26e714b652/as/WM-Homepage-Image-Mobile-v1.avif?assetname=WM-Homepage+Image+Mobile+v1.png&width=750&format=webply",
+      "localPath": "stardust/current/assets/media/cc38630c9751.jpg",
+      "format": "jpg",
+      "bytes": 90830
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7112dc89-8927-43b4-ba88-5521f70b90ae/renditions/original/as/PersonArmsSpread.svg?assetname=PersonArmsSpread.svg",
+      "localPath": "stardust/current/assets/media/81682897cc66.svg",
+      "format": "svg",
+      "bytes": 7682
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9e179caa-0780-4717-99e3-bcd0697dcc8d/as/WM-Homepage-Image-v1.avif?assetname=WM-Homepage+Image+v1.png&width=2048&format=webply",
+      "localPath": "stardust/current/assets/media/346a4d621bf6.jpg",
+      "format": "jpg",
+      "bytes": 300154
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aea83f73-b386-4371-9f9c-dcb9d0ceeeac/renditions/original/as/ChatsCircle.svg?assetname=ChatsCircle.svg",
+      "localPath": "stardust/current/assets/media/3c424ede73a0.svg",
+      "format": "svg",
+      "bytes": 9613
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8f615915-856e-458f-98e7-f342793e2289/as/LILL_A928255_RGB.avif?assetname=LILL_A928255_RGB.png&originalImageWidth=2560&originalImageHeight=1440&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/aefe803c406e.jpg",
+      "format": "jpg",
+      "bytes": 143868
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c2729144-29e5-4505-bae8-f091613ba91b/as/LILL_A927666_RGB.avif?assetname=LILL_A927666_RGB.png&originalImageWidth=2560&originalImageHeight=1707&width=1200&format=webply",
+      "localPath": "stardust/current/assets/media/bca14bb33c03.jpg",
+      "format": "jpg",
+      "bytes": 76170
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:41863a4c-9e20-4459-ba1c-ea56e5fa7b85/as/LILL_A928258_RGB.avif?assetname=LILL_A928258_RGB.png",
+      "localPath": "stardust/current/assets/media/2aed4c32ccac.jpg",
+      "format": "jpg",
+      "bytes": 267810
+    },
+    {
+      "url": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7dbf1eb4-a04e-48e3-8e74-6ee3ad6d7e25/as/ZEP_S5_CTA_desktop.avif?assetname=ZEP_S5_CTA_desktop.png&width=2000&format=avif",
+      "localPath": "stardust/current/assets/media/a1ce2b0ccdfb.png",
+      "format": "png",
+      "bytes": 360343
+    }
+  ]
+}

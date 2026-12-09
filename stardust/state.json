@@ -1,22 +1,28 @@
 {
   "_provenance": {
     "writtenBy": "stardust:extract",
-    "writtenAt": "2026-12-09T03:15:00.158Z",
+    "writtenAt": "2026-12-09T03:42:07.090Z",
     "stardustVersion": "1.14.0",
-    "userInput": "$stardust extract zepbound.lilly.com",
+    "userInput": "Reuse the saved captures and only redo the width caps and brand evidence, with --headed.",
     "readArtifacts": [
       "stardust/current/pages/index.json",
       "stardust/current/pages/side-effects.json",
       "stardust/current/pages/sleep-apnea.json",
       "stardust/current/pages/support-resources.json",
-      "stardust/current/pages/weight.json"
+      "stardust/current/pages/weight.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_brand-evidence.json",
+      "stardust/current/_brand-extraction.json",
+      "stardust/replica/sizing.json",
+      "stardust/current/design/",
+      "stardust/validation/brand-review/checks.json"
     ],
     "synthesizedInputs": []
   },
   "site": {
     "originUrl": "https://zepbound.lilly.com",
     "deployUrl": null,
-    "extractedAt": null,
+    "extractedAt": "2026-12-09T03:42:07.090Z",
     "capturedAt": "2026-12-09T03:15:00.158Z",
     "pageCap": 5,
     "totalDiscovered": null,
@@ -26,24 +32,23 @@
       360
     ],
     "extraction": {
-      "phase": "brand-surface-extraction",
-      "status": "blocked",
-      "errorClass": "BotChallenge",
-      "reason": "Cloudflare cf-mitigated: challenge blocked cap-probe in both standard and headed Chrome modes.",
-      "attempts": [
-        "chrome",
-        "headed Chrome"
-      ],
-      "incompleteArtifacts": [
-        "stardust/replica/sizing.json",
-        "stardust/current/_brand-extraction.json",
-        "stardust/current/design/",
-        "stardust/current/brand-review.html"
-      ],
-      "capturedLimitations": [
-        "No favicon found by the bundled crawler.",
-        "Header and footer use shadow-root web components; serialized light DOM does not include their internals.",
-        "Desktop screenshot capture includes source-site overflow/sticky behavior; no source CSS was modified."
+      "phase": "state-and-report",
+      "status": "complete",
+      "sourceCapturesReused": true,
+      "originalPageCapturesUnchanged": true,
+      "styleCensusReused": true,
+      "liveMode": "headed-visible",
+      "measuredContentMaxWidth": "1440px",
+      "capProbeWidth": 2560,
+      "brandExtractionPath": "stardust/current/_brand-extraction.json",
+      "designPath": "stardust/current/design",
+      "brandReviewPath": "stardust/current/brand-review.html",
+      "limitations": [
+        "No favicon verified; no icon links found and the fallback fetch was unavailable.",
+        "Fonts are reference captures with private licensing flags; reuse permission is not established.",
+        "Header/footer shadow internals were captured on the homepage only; repeated host markup was verified across saved pages.",
+        "The optional @google/design.md Stitch linter is not installed; design-validate passed with its documented warning.",
+        "Five-page sample only; full-site discovered count remains unknown."
       ]
     }
   },

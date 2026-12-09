@@ -1,0 +1,78 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-09T03:39:20.126Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/side-effects.json",
+      "stardust/current/pages/sleep-apnea.json",
+      "stardust/current/pages/support-resources.json",
+      "stardust/current/pages/weight.json"
+    ],
+    "synthesizedInputs": [
+      "mechanical tensions"
+    ]
+  },
+  "detectorsRun": [
+    "T-scale",
+    "T-radius-vocab",
+    "T-cta-vocab",
+    "T-link-content-free",
+    "T-logo-variants",
+    "T-color-imbalance",
+    "T-no-tokens",
+    "T-tokens-unused",
+    "T-img-alt-generic",
+    "T-embed-dominance",
+    "T-img-alt-empty",
+    "T-nav-conflict",
+    "T-temporal-mark"
+  ],
+  "tensions": [
+    {
+      "id": "T-scale",
+      "title": "Ad-hoc type scale",
+      "body": "The observed heading sizes do not follow a single modular ratio. Any later direction must explicitly preserve or change that variance.",
+      "source": "_brand-extraction.json#type.scaleAudit"
+    },
+    {
+      "id": "T-logo-variants",
+      "title": "Only one Zepbound logo treatment captured",
+      "body": "One branded Zepbound SVG and two corporate Lilly marks were captured. Alternate Zepbound color treatments were not confirmed.",
+      "source": "_brand-extraction.json#logo"
+    },
+    {
+      "id": "T-color-imbalance",
+      "title": "Context-limited palette colors",
+      "body": "#e4f8cd: background; #263f5a: background",
+      "source": "_brand-extraction.json#palette"
+    },
+    {
+      "id": "T-img-alt-empty",
+      "title": "Empty image alternatives need contextual review",
+      "body": "68% have empty alt text. Decorative icons may correctly use empty alt; meaningful imagery requires an appropriate alternative.",
+      "source": "pages/*.json#media.imgs"
+    },
+    {
+      "id": "T-favicon-unavailable",
+      "title": "No favicon verified",
+      "body": "No icon links were found; the fallback request was unavailable. No replacement icon was invented.",
+      "source": "_brand-evidence.json#faviconFallback"
+    },
+    {
+      "id": "T-repeated-safety",
+      "title": "Repeated does not mean promotional",
+      "body": "The mechanical overlap detector includes safety and indications headings. It is not a recommendation to change or remove regulatory content.",
+      "source": "_brand-extraction.json#crossPromo"
+    }
+  ],
+  "measuredPageWidths": {
+    "pages": 5,
+    "widths": [
+      360,
+      1440
+    ],
+    "measurements": 10
+  }
+}

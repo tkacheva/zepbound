@@ -1,7 +1,7 @@
 {
   "_provenance": {
     "writtenBy": "stardust:extract",
-    "writtenAt": "2026-12-09T03:15:00.158Z",
+    "writtenAt": "2026-12-09T03:42:07.090Z",
     "stardustVersion": "1.14.0",
     "userInput": "$stardust extract zepbound.lilly.com",
     "readArtifacts": [
@@ -10,16 +10,22 @@
       "stardust/current/pages/sleep-apnea.json",
       "stardust/current/pages/support-resources.json",
       "stardust/current/pages/weight.json",
-      "stardust/current/_computed-styles.json"
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_brand-evidence.json",
+      "stardust/current/_brand-extraction.json",
+      "stardust/replica/sizing.json",
+      "stardust/current/design/",
+      "stardust/validation/brand-review/checks.json"
     ],
     "synthesizedInputs": []
   },
   "discovery": {
-    "fetchTechnique": "chrome",
+    "fetchTechnique": "headed Chrome (visible window; supplemental brand-evidence and cap retry)",
     "count": 5,
     "selection": "pages",
     "max": 5,
-    "concurrency": 4
+    "concurrency": 4,
+    "originalCaptureFetchTechnique": "chrome"
   },
   "consent": {
     "method": "auto; existing vendor-selector dismissal repeated after final settle",
@@ -107,25 +113,58 @@
     "totalDiscovered": null,
     "note": "Bundled crawler retained only the capped roster; full-site discovery count is unknown, not inferred."
   },
-  "blocker": {
-    "phase": "brand-surface-extraction",
-    "status": "blocked",
-    "errorClass": "BotChallenge",
-    "reason": "Cloudflare cf-mitigated: challenge blocked cap-probe in both standard and headed Chrome modes.",
-    "attempts": [
-      "chrome",
-      "headed Chrome"
-    ],
-    "incompleteArtifacts": [
-      "stardust/replica/sizing.json",
-      "stardust/current/_brand-extraction.json",
-      "stardust/current/design/",
-      "stardust/current/brand-review.html"
-    ],
-    "capturedLimitations": [
-      "No favicon found by the bundled crawler.",
-      "Header and footer use shadow-root web components; serialized light DOM does not include their internals.",
-      "Desktop screenshot capture includes source-site overflow/sticky behavior; no source CSS was modified."
+  "blocker": null,
+  "resolvedBlockers": [
+    {
+      "phase": "brand-surface-extraction",
+      "status": "blocked",
+      "errorClass": "BotChallenge",
+      "reason": "Cloudflare cf-mitigated: challenge blocked cap-probe in both standard and headed Chrome modes.",
+      "attempts": [
+        "chrome",
+        "headed Chrome"
+      ],
+      "incompleteArtifacts": [
+        "stardust/replica/sizing.json",
+        "stardust/current/_brand-extraction.json",
+        "stardust/current/design/",
+        "stardust/current/brand-review.html"
+      ],
+      "capturedLimitations": [
+        "No favicon found by the bundled crawler.",
+        "Header and footer use shadow-root web components; serialized light DOM does not include their internals.",
+        "Desktop screenshot capture includes source-site overflow/sticky behavior; no source CSS was modified."
+      ],
+      "resolvedAt": "2026-12-09T03:42:07.090Z",
+      "resolution": "Visible headed Chrome succeeded; cap model and missing brand evidence saved."
+    }
+  ],
+  "brandCompletion": {
+    "phase": "state-and-report",
+    "status": "complete",
+    "sourceCapturesReused": true,
+    "originalPageCapturesUnchanged": true,
+    "styleCensusReused": true,
+    "liveMode": "headed-visible",
+    "measuredContentMaxWidth": "1440px",
+    "capProbeWidth": 2560,
+    "brandExtractionPath": "stardust/current/_brand-extraction.json",
+    "designPath": "stardust/current/design",
+    "brandReviewPath": "stardust/current/brand-review.html",
+    "limitations": [
+      "No favicon verified; no icon links found and the fallback fetch was unavailable.",
+      "Fonts are reference captures with private licensing flags; reuse permission is not established.",
+      "Header/footer shadow internals were captured on the homepage only; repeated host markup was verified across saved pages.",
+      "The optional @google/design.md Stitch linter is not installed; design-validate passed with its documented warning.",
+      "Five-page sample only; full-site discovered count remains unknown."
     ]
-  }
+  },
+  "siblingCandidates": [
+    {
+      "origin": "https://lilly.com",
+      "confidence": "high",
+      "evidence": "Homepage shadow-header corporate link and shared Lilly footer links.",
+      "decision": "not-included-user-scoped-retry-to-saved-five-pages"
+    }
+  ]
 }

@@ -95,7 +95,7 @@ export function tokensFromBrand(brand) {
     if (fam) put('font', key, { $type: 'fontFamily', $value: fam, $extensions: { [EXT]: { raw: true } } });
   }
   const typo = (fam, level) => {
-    const v = { fontFamily: fam === 'body' ? '{font.body}' : '{font.heading}' };
+    const v = { fontFamily: level.fontFamily || (fam === 'body' ? '{font.body}' : '{font.heading}') };
     const size = lengthToken(level.fontSize ?? level.size); if (size) v.fontSize = size.$value;
     const weight = Number(level.fontWeight ?? level.weight); if (Number.isFinite(weight) && weight > 0) v.fontWeight = weight;
     const lh = Number(level.lineHeight); const lhLen = lengthToken(level.lineHeight);

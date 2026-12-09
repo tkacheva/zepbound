@@ -1,0 +1,964 @@
+{
+  "skills": {
+    "aa-conversion-funnel-analysis": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "4ae0743dd8bb21d69e37236470015f98351c78aef5a74647139cc657fe79b8d6",
+      "skillPath": "plugins/adobe-analytics/skills/aa-conversion-funnel-analysis/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aa-executive-briefing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7d52b5a506bd235eaa3971fb05a8895b26ccb9b7836c32e0b38d8f64acca2c66",
+      "skillPath": "plugins/adobe-analytics/skills/aa-executive-briefing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aa-kpi-pulse": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "ff17f5a98b127e4de5173f214b5133ac327a271f056541b9e91b8e79203480c8",
+      "skillPath": "plugins/adobe-analytics/skills/aa-kpi-pulse/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aa-segment-performance-comparator": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c10d628db86b33a84041989fa661bf1daf64d94f8befd474e5990028361f18bc",
+      "skillPath": "plugins/adobe-analytics/skills/aa-segment-performance-comparator/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aa-top-movers-watchlist": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "65e724cefdbf413214dc03f89e60b2df4a6be17bd328c6c814c9d81fc9204ebd",
+      "skillPath": "plugins/adobe-analytics/skills/aa-top-movers-watchlist/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "accessibility-fix": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a3770b15fc37e8586d9fe3583363240dc2e5c2b672344e07a339944fd3dbe575",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/accessibility-fix/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-6-5-lts-dispatcher": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "96f49d75399715dcc5dd53484b33fcfca0040e2748bab3d3638a0c1cc942c087",
+      "skillPath": "plugins/aem/6.5-lts/skills/aem-6-5-lts-dispatcher/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-block-library": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3230869b8e657bb6299b074defab1d47c229014ae956b4dc02179750acc7f0d2",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/aem-block-library/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-cli": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "145d3ef536ddf96ac73fddb9f26547721b3eafa43dba0d66ee648f1836084999",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/aem-cli/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-cloud-service-dispatcher": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "19840e4bb642028573a1f60965f2f70c6b722dcd5dacdf6f45e734acb2a97121",
+      "skillPath": "plugins/aem/cloud-service/skills/aem-cloud-service-dispatcher/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-layout-view": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "1421e0a62d62ccd85d133e3b103755343e4d2a673863e8c6e7ea0ad07aa40de4",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/aem-layout-view/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-rde": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "456f9b6a3c420cee6a6bf0630cbd1431406cfa6922bb861b329326d95b5f5978",
+      "skillPath": "plugins/aem/cloud-service/skills/aem-rde/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-replication": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "426305fe134ded771c1eebf0a3021718fcdf6ba3119ec629ad18fc9f37f8c8a2",
+      "skillPath": "plugins/aem/6.5-lts/skills/aem-replication/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "aem-workflow": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "b1c383aa39eaadc0acdeef9216382b071f2e473894a55a234ece88ea018be370",
+      "skillPath": "plugins/aem/cloud-service/skills/aem-workflow/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "app-builder-create-app": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "31690a6e1112a7aa17cc389393cc20126b7c74e3f5ffdcde05b7fc3c5d1f4b35",
+      "skillPath": "plugins/adobe-for-developers/skills/app-builder-create-app/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "app-builder-deploy": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c2e2b6a66e670703fbe8104312c3a7b46a3f055758fe05bf1b10b1467829f64b",
+      "skillPath": "plugins/adobe-for-developers/skills/app-builder-deploy/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "app-builder-setup": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7d96545ff74c11f8c19c912cebe5dedbd466765e70e0cbb4a8fc4bbb9acfbf0a",
+      "skillPath": "plugins/adobe-for-developers/skills/app-builder-setup/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "app-builder-troubleshoot": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3f50bd9e13e2c81e24987567693b020f632c61bbb63da15c997a08c69eff2b25",
+      "skillPath": "plugins/adobe-for-developers/skills/app-builder-troubleshoot/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-action-scaffolder": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a9b0345c04675b666e2eef3d025e7d30298137a3339c4634f32a46500814e5cd",
+      "skillPath": "plugins/app-builder/skills/appbuilder-action-scaffolder/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-cicd-pipeline": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "8229bed75fcc045c2eb48fe8266afb8b765f82b4fa36b5ccaa757d9fa0f863b2",
+      "skillPath": "plugins/app-builder/skills/appbuilder-cicd-pipeline/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-e2e-testing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "02ae8bf6706757185cd4715d38d5b955eb327f4bde699886274cfe4ebab4fb60",
+      "skillPath": "plugins/app-builder/skills/appbuilder-e2e-testing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-project-init": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "8056d65a68660ee1ef6993e6c69576f56e3b52ab657e706aa5398f74bd8a24c0",
+      "skillPath": "plugins/app-builder/skills/appbuilder-project-init/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-testing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "fe874709c654e85c52b9e9b0eedc35fffebac1204ecbe0cf3947d3c21f4e7b1c",
+      "skillPath": "plugins/app-builder/skills/appbuilder-testing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-ui-scaffolder": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "19e30177d06e2132f351478ec448292dafb1e3302b0853de7b557c3391f53a88",
+      "skillPath": "plugins/app-builder/skills/appbuilder-ui-scaffolder/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "appbuilder-workfront": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a041de0065ee858c5cb6466a014fbca7ed1d0c1b3745f4e0e43971d8139968de",
+      "skillPath": "plugins/app-builder/skills/appbuilder-workfront/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "audit": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "bc0944d6f45d98bd407ddbf201c2a5ad39d33909fa68cd71884f362181ae840e",
+      "skillPath": "plugins/stardust/skills/audit/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "auth": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "16fb585a1789d842957e41f28c110d3b4cd6304a915f076d09f1139798448912",
+      "skillPath": "plugins/aem/project-management/skills/auth/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "authoring-analysis": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "ed03fa99581909c787d57750a39b03f35437e3e9014f7941c6da061eacd2095e",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/authoring-analysis/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "block-collection-and-party": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "386f087f50909210914d068d535bc790d2f588ad7e4dac0f1257fb8f8dcd7c27",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/block-collection-and-party/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "brand-setup": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d3985a44c177fe3eb2e3d221c334ce09d7b4c241e078f79632be1ba2a5bfa04c",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/brand-setup/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "browser-probe": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "39459dc0db5425a65a6d18619a5365e7342e6fcfc67ea17a2739ea4827110d8e",
+      "skillPath": "plugins/web/skills/browser-probe/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "building-blocks": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3aa757c0ef6370595985cf4df3e87a4e9cafa37dcfb19926f82c985a3553443c",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/building-blocks/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "bulk-metadata": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "5e47ba18286b9c84d185c9761125a607ef220937c0bb7b3fa282729387a782b1",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/bulk-metadata/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "catalog-site": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "4a16f3099a6f6c59b41db12be414a90f775f2178f301b370a3fe600a171638da",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/catalog-site/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cdp-connect": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "40cb094b5e9dad736290bb002a8b41673ceecc506f11af5fa05946c078078a62",
+      "skillPath": "plugins/web/skills/cdp-connect/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cdp-ext-pilot": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "16ccae56e0bc2b44d491ec9d6e5fe3391900f3690755c90c819cc90f20c7f647",
+      "skillPath": "plugins/web/skills/cdp-ext-pilot/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-dimension-analysis": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "4402e6672f9d0e30e141a85fc0d6fdd972a10b1bf13ad66ddf1cf1a2a26a4704",
+      "skillPath": "plugins/adobe-cja/skills/cja-dimension-analysis/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-executive-briefing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7cfe376620782ee58931741c4c031b8c5465a40231aa1b1e4b20801cfc3d789a",
+      "skillPath": "plugins/adobe-cja/skills/cja-executive-briefing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-funnel-health-check": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3698b5a655e4407f648890388cae272369209c6fc13626ce571270e1c10463dc",
+      "skillPath": "plugins/adobe-cja/skills/cja-funnel-health-check/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-kpi-pulse": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "902e6468b8a5a18223edfc4fdda21a63e737bf94ffe7e263c65a140ffe9c6af2",
+      "skillPath": "plugins/adobe-cja/skills/cja-kpi-pulse/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-segment-performance-comparator": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "189ebc9d6cb8795e707df465d542f5662bc27fabf2cb477714d290111134f2c5",
+      "skillPath": "plugins/adobe-cja/skills/cja-segment-performance-comparator/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cja-top-movers-watchlist": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f4171edab199bfb71ae2720f7028657fba5bb55f7bce358d8fa09ae435feab81",
+      "skillPath": "plugins/adobe-cja/skills/cja-top-movers-watchlist/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "code-assessment": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "4fb40d8da44a6171941cedf6f52bb906e7eba1707bfbf531df5f44aa2a518a13",
+      "skillPath": "plugins/aem/cloud-service/skills/code-assessment/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "code-review": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f8b01bafc26c73ac10f85818b3f56ab739cca499a06d52cf3b5ba009e1a129d8",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/code-review/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-admin-ui": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "933ff97796114b69dda6611d72448f791a1c0e05179632e0f71148afc5a76445",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-admin-ui/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-api-mesh": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "cace18d4401ee4835ebe18dd3307a43c040a40fb9e1840a868611faa01f3b5a7",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-api-mesh/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-business-config": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "efb08406d66edcef005dd17f7778ebc433ff58396cb815a6e6ac1bfce39709fc",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-business-config/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-eventing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "1333fd15624ff09d11e11d6784a9067834d689985a44702b685be43aac14e98d",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-eventing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-init": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f62bec3a606d0810823e70211413dae5efad0504253e5ed2d0b0b67d876d79ff",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-init/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-migrate": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f31f1bf3a8f5365398b5a6ddf7506f66532aa6f47e1128aab7a515907215b6bd",
+      "skillPath": "plugins/commerce/app-migration/skills/commerce-app-migrate/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-review": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "bcbbc150b419fb3bea650265324d310732c4ffee0f8db09908a8e38b20731e98",
+      "skillPath": "plugins/commerce/app-review/skills/commerce-app-review/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-storage": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "044bd66248615636adeb57626a36bcf1549395547eeb6562423de620fa11272d",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-storage/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "commerce-app-webhooks": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "35789e65d2f4e347c89c21637a0de57ec106af7faa81ac1ae8ac8f16c37adca6",
+      "skillPath": "plugins/commerce/app-management/skills/commerce-app-webhooks/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "content-audit": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "cc9ce910432dca16b5f68e1da5d41bb0dcd3c099ff22bdb94ae4af1905af47f5",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/content-audit/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "content-diff": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d1edcebbf196421befb5d1d32f0a3b76f28a40df0c20fa94eec1fd9ae1deb413",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/content-diff/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "content-distribution": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "5797209ebe9825d08c47f71bb421ed9b70e2c605e4907f75bb7b0ca58e8f0bd4",
+      "skillPath": "plugins/aem/cloud-service/skills/content-distribution/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "content-driven-development": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "88d028865479194ca7c154f2b6378d925552944d25d1ef3f70ce6b6aaae4894a",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/content-driven-development/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "content-modeling": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "5826359bf6be6ac227f58d5934d7b9ae3de11608f1080b7c9c899098a607e9d9",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/content-modeling/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "create-component": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "da05460c70cd9125d3a7b6263d63e7e5277fb4baea7a4bb6c350e5fc681dc136",
+      "skillPath": "plugins/aem/cloud-service/skills/create-component/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "create-custom-component": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "1bb755046cb86198fc027c08251e69991d4f33a85cfc7f5eb9eaf73c76bf9d5c",
+      "skillPath": "plugins/aem/forms/edge-delivery-services/skills/create-custom-component/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "create-site": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "80a03aaf2a2b616ff61c6c19359e9b1411d68049408549ae98d4a344e0d5afce",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/create-site/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "cwv-optimizer": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "eb51d42f7f0f548b6b0295eae1448f3d62249857ad9713c000946cfe9f0f5c75",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/cwv-optimizer/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "da-auth": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "700cce5535ef7b85f3aaf8a774fb16c5e313e3b04c676a578e67778991e5f784",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/da-auth/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "da-content": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "b2e01e6613e383f18ff1df80b88ed43dbd458bd53b0edae3a98223329be896c7",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/da-content/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "deploy": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f4409936a9cd874960e6b80900307b368101a3852c91e421f008fbc6208f4de0",
+      "skillPath": "plugins/stardust/skills/deploy/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "dev-console-context": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3279e0c82e81677a474ea59bd2165859c83e472c9f9b36f662ee7dfef987d7f5",
+      "skillPath": "plugins/adobe-for-developers/skills/dev-console-context/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "dev-console-create-project": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "95deb1d7bdd1767ded358269ad83994037d6a1b5e78ac6c9367c3bd1b7800d5c",
+      "skillPath": "plugins/adobe-for-developers/skills/dev-console-create-project/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "dev-console-subscribe-api": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "13fa20c707e227b17d2ab68bba309efe0eb65c0729e894ed3d30ce1721b8f83d",
+      "skillPath": "plugins/adobe-for-developers/skills/dev-console-subscribe-api/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "dev-console-unsubscribe-api": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "9cabfe8dc1e26e30658997b6807ec3d83ea77ebfeaceb73348831470423b6385",
+      "skillPath": "plugins/adobe-for-developers/skills/dev-console-unsubscribe-api/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "diff": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3b13400ba1cfa737066764e58b8fbe8723ca321e6dd2b9b549a048862cb1e842",
+      "skillPath": "plugins/stardust/skills/diff/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "direct": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "48c2fe43b3a68e160239e687733dbd8c7856fbf38e101bf4408ca6b4cc88b2b5",
+      "skillPath": "plugins/stardust/skills/direct/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "domain-mask": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c65b5cb88532a70174d0bd8f50cc58e8bfb562b6cc04a6f952b423bc2ceef614",
+      "skillPath": "plugins/web/skills/domain-mask/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "dynamics": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "b629fdbf163905849e429ace6c0bd34358dcb8fdc52b5e8e42f8a7137e0f2413",
+      "skillPath": "plugins/stardust/skills/dynamics/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "ensure-agents-md": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7fd6f573123f83bd34519fca8b9c4b09d08be1eeaba02b258c972f9d953c904b",
+      "skillPath": "plugins/aem/6.5-lts/skills/ensure-agents-md/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "ensure-agents-md-cloud-service": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "bbca7ed16e535b660a995d9a6f10564f1807c25be90f1818ba25bfbc11cf2d93",
+      "skillPath": "plugins/aem/cloud-service/skills/ensure-agents-md-cloud-service/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "extract": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7a021001666cafd57afdf23e91e7ba99076da16b51c1d196299f820a1fcb7bf5",
+      "skillPath": "plugins/stardust/skills/extract/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "figma-to-content": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a94bc4734421de324b7536bef122484fa7e4392aa3055d0e8672bd1aabd01159",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/figma-to-content/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "find-test-content": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d749ef162cf99e6d319a1291707b4f40d7704b968f5bc535bf4c1fe63ecc4baf",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/find-test-content/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "generate-import-html": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "ad070db2f278010ec284e0795485399b670b593680613b54a41edfdaa472005f",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/generate-import-html/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "geo-rewrite": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "9bfca9416aeb5d717b20523e897ba7a4e0b10a884270981a72cf86268c473742",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/geo-rewrite/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "handover": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d069a48c16022cb95103c8d0be3bf914cc3daebf01c452ee6a07aa8a5451b515",
+      "skillPath": "plugins/aem/project-management/skills/handover/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "handover-admin": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d9f2491a9828bdf472714d9a406fe59c68521f5fb4b70cfd3deeb7e87e2e417c",
+      "skillPath": "plugins/aem/project-management/skills/handover-admin/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "handover-author": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "35cfe8d53f8ecf051ecb541b0221dbf44540fa36acffc0ee97b74c0056f9c6b6",
+      "skillPath": "plugins/aem/project-management/skills/handover-author/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "handover-developer": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d4c281048c0916d8757cedb76abc96f390d71e50d99382427ed9b62f52ce2974",
+      "skillPath": "plugins/aem/project-management/skills/handover-developer/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "heading-optimizer": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "8edd154168f227e31cba5020feb80e2f9576e01cdcf807c0c50304a05cc6e86b",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/heading-optimizer/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "identify-page-structure": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "302e01d3b1d4d9782484ee882259984fb4eb0505db6593df871093c6205bd89e",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/identify-page-structure/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "image-seo": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "21183b1cd79caca5be74f1eb571f6063e901b26934a230bc01c71532cc07d018",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/image-seo/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "internal-linking": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "9acd51c4a289b6fa75e3155f2ed943d618e8e69c0e1c4719f183ffbfe53c2056",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/internal-linking/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "io-events-filtering": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "e385844c63504cea2bf74862039d9cee53bfa56d8f7d483516b7edfcd3c6e52e",
+      "skillPath": "plugins/adobe-for-developers/skills/io-events-filtering/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "io-events-registration": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7903ff4cd4fbd0e50e7d30f02418a9bf13cc6b6044685679bab246d80494570b",
+      "skillPath": "plugins/adobe-for-developers/skills/io-events-registration/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "link-rot-scanner": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "62e533aa628d5cc9efa45b06a2da53799cd0c3d41fba4e95e589f86728ef3949",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/link-rot-scanner/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "migrate": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "94b057c91fa400b9cd99cacbc5efa632f34024a1232532ef83bb37a9df2a682c",
+      "skillPath": "plugins/stardust/skills/migrate/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "migrate-header": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "416403ed1446fd1f7587791905318af81499df70de216a430a145e747a088dbe",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/migrate-header/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "migration": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "201b48dcb4e2ebecf8b56c652dac82c4bceb205dbaa6aed58db776348b932364",
+      "skillPath": "plugins/aem/cloud-service/skills/migration/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "ops": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "cf4a683a338bd4faec1bcecff6d46b2b5eb37007279ae0da9d00a734394acfa8",
+      "skillPath": "plugins/aem/project-management/skills/ops/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "optel-interpreter": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "4359710de48e713cf968e4b996b598baa446db9bd3084f331a3ba503336b3240",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/optel-interpreter/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-cache": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a79288174043a4c991d24ad3b2bbb7076a244becb7ae356472617b74e817e89b",
+      "skillPath": "plugins/web/skills/page-cache/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-collect": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "1dfc6ad87028cacea453a733737c12e17afcd64189d92bc20a1c1030564af9df",
+      "skillPath": "plugins/web/skills/page-collect/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-decomposition": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "79e165d5df73f634da83017cf4a94594d383a03fe2abe02c8542634f3ffcdf6f",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/page-decomposition/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-import": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "78a0075000f71667a6ad8f240a5924e8711569efa46a7860e403e2cf7effff11",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/page-import/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-langs": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a5f747639ebd851b22fd292029d3e86df706cdd5900d9ec6fd1741d32ca06017",
+      "skillPath": "plugins/web/skills/page-langs/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-prep": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "e173802af76e8c05f16ea394bb2ef40be876a7d207d4db14b56b89f1b066e5de",
+      "skillPath": "plugins/web/skills/page-prep/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-reduce": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "148fdea70bc1b38df465e0b0341ba147d170e17071b5f1a9609d6cf8e79b78a8",
+      "skillPath": "plugins/web/skills/page-reduce/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "page-tree": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "99e5670a93981791f14cd6113834a83d373af6df691b48c114a87336aba096b1",
+      "skillPath": "plugins/web/skills/page-tree/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "performance-budget": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7d5f53097044f0be983acce792ca9944b351b5ab2dc8f2be964ae832ec6de79b",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/performance-budget/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "personalize": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "94d995a49593fff0ff75798383803c4ae3ae32416f547073fe0e8a8eca68abb0",
+      "skillPath": "plugins/aem/edge-delivery-services-personalization/skills/personalize/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "prepare-migration": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "3687fd4f30e5bdc6467f7e8638cf646272cb3ee8c05f6cb3fec484b2e26b8831",
+      "skillPath": "plugins/stardust/skills/prepare-migration/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "preview-import": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "372791bb8c17b2f12a12a86d47299a840aa1f4d9b9aba5ce5cd5987c00dd102e",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/preview-import/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "product-page-seo": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7e93f048e60d409dc258bbdd4e55f20eec440f90d26713bce24a31e78364e917",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/product-page-seo/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "prototype": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f09fca765b0a8e820ba6de77e6d13cecac0b0e567b52e9cfe4cba543bced3c8e",
+      "skillPath": "plugins/stardust/skills/prototype/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "qa": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "efa69d98e7937559e251a3bee81237975d8ff6e7b20ac373bc3d403c6ce8bbaa",
+      "skillPath": "plugins/stardust/skills/qa/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "query-index-optimizer": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "61ee2de339bd24749ae501ba33faf2bf8380a8f8c1f2b8b40ed6a85ad0a58654",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/query-index-optimizer/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "replica": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "8d384d053a6f7d788dd60ce7e86890c1190918aa77ce53c44673ff30beb8f895",
+      "skillPath": "plugins/stardust/skills/replica/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "reskin": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "1faafb6429b9bb0acd09e8d74f433ed3f99b700a762929731fd51a8aff75b3c6",
+      "skillPath": "plugins/stardust/skills/reskin/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "rollout": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "bd870e4a1b5a0fc0c061da64b5e52f37d7fc7329940d592717ba55d3bab94e01",
+      "skillPath": "plugins/stardust/skills/rollout/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "run-workflow": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a53b779b71e055a1c041c1bb3e39ea698831be70072e9a0874350a920cfc6f75",
+      "skillPath": "plugins/creative-cloud/run-workflow/skills/run-workflow/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "scrape-webpage": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c88b0bfbc268146e7f3be862fbcd198339f6adf3a76023f0e58f3645ed0f7b97",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/scrape-webpage/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "search-adobe-developer-docs": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "38ea192615e22a9472efcf4b8f1cf8af19d263b57772f2184dc2f83774d0c302",
+      "skillPath": "plugins/adobe-for-developers/skills/search-adobe-developer-docs/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "semrush": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "edba68400ac0b996e99d04885ada1e107aa3cf5697c040f413955ad3b46b52b9",
+      "skillPath": "plugins/semrush/skills/semrush/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "site-scan": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c8a4f37021d89249d82dbbde99d6e8c0d85ef0c7b30f90ee6be82cdcbea26095",
+      "skillPath": "plugins/web/skills/site-scan/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "sitemap-audit": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "adad12e51a38069fba6c5e97900b7aa52177d2a8a1f573259d9df8dc89b847fe",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/sitemap-audit/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "slicc-handoff": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "9632511b442c906dac48654d6098cf089ace0f6f6fc41407c23c40b52636ff4c",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/slicc-handoff/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "snowflake": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "5322d80ab7a5bb762d8d997f33f9726cd0fe519e6b9abd7d3cecdc03377a3bac",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/snowflake/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "spec": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "85d80feac2e4093b6a0462aa00dd8dd2b68365f2484b1eb385813eabeb2419aa",
+      "skillPath": "plugins/stardust/skills/spec/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "stardust": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "58ee96ba78e2b30219f847451d6f2345ee44cc3de26882cddb2e703894af4291",
+      "skillPath": "plugins/stardust/skills/stardust/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "structured-data": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f930ae27286eec8cbc35a4779ac678c60327260584026dcf0433b1e57f5686fe",
+      "skillPath": "plugins/aem/edge-delivery-services-content-ops/skills/structured-data/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "style-form": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "a122b5d1b6bc6709dc54b10f82be09d04a9f175fff25b5e38071ba830f13e0a4",
+      "skillPath": "plugins/aem/forms/edge-delivery-services/skills/style-form/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "testing-blocks": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "60e44f5190292fc7f06f49992a524fc54f9977f9e00eddf7263181fc4b345f3e",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/testing-blocks/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "tuning-oak-query-indexes": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "7ceb0d5e9d36ab4ccfce1dae805cd277fc8702c2fd1bc34061570375b9d00f45",
+      "skillPath": "plugins/aem/6.5-lts/skills/tuning-oak-query-indexes/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "ue-component-model": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "110c8e2617d47232e673c3bab45254c65992b49b1c29e3cc2dd38dd904f1ae4a",
+      "skillPath": "plugins/aem/edge-delivery-services/skills/ue-component-model/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "uplift": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "f9d67f6c09dc2c028a9880ccf3e9d4d7026334fb8252b719db0eb0d23c7c0d7f",
+      "skillPath": "plugins/stardust/skills/uplift/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "wf-planning-fusion-optimizer": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "da1e32c2f39f1a03efbc2d18ebed042b1a955ec8fd2f6ee401d1cc3329614806",
+      "skillPath": "plugins/workfront/skills/wf-planning-fusion-optimizer/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "whitepaper": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "9ad542a03227e0110455350fd51bdd34218de58c4b63f53ce83d427ecadebaef",
+      "skillPath": "plugins/aem/project-management/skills/whitepaper/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "workfront-actions": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "be9e0c14d5c36accf9c922b9812f68e6a08a2daf18e44d8dff10d3df686c431b",
+      "skillPath": "plugins/app-builder/skills/workfront-actions/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "workfront-local-testing": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "d570be264554ec7318416522aaff2bf8596eb06be7dd8d2d806098153f8aa1af",
+      "skillPath": "plugins/app-builder/skills/workfront-local-testing/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "workfront-planning-advisory": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "ce6d53dc7c85e98134985961868c7e0a8f1bace2eadf145b15cfb5853b2e84d6",
+      "skillPath": "plugins/workfront/skills/workfront-planning-advisory/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    },
+    "workfront-ui-extension": {
+      "commit": "3ec2811fd6c14b4841343a33959000dd1b3f8892",
+      "computedHash": "c1f917fa8ac2a047057243348dc702b38612b5bae434daa347252c991bf78729",
+      "skillPath": "plugins/app-builder/skills/workfront-ui-extension/SKILL.md",
+      "source": "adobe/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

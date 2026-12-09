@@ -46,6 +46,19 @@ check('values: colours (hex typed, functional raw), lengths (px/rem typed, em ra
   assert.equal(alt.color.background.$value.hex, '#27463a'); assert.equal(alt.font.heading.$value, 'Sofia');
   assert.deepEqual(alt.typography.h1.$value, { fontFamily: '{font.heading}', fontSize: { value: 56, unit: 'px' }, fontWeight: 700 }); assert.equal(alt.radius.primary.$value.value, 4);
 });
+check('per-level captured font families survive seeding while unspecified levels keep the heading alias', () => {
+  const { tree } = tokensFromBrand({
+    type: {
+      headingFamily: 'Ringside',
+      levels: {
+        h1: { fontFamily: '"Ringside Extra Wide", sans-serif', fontSize: '60px' },
+        h3: { fontSize: '24px' },
+      },
+    },
+  });
+  assert.equal(tree.typography.h1.$value.fontFamily, '"Ringside Extra Wide", sans-serif');
+  assert.equal(tree.typography.h3.$value.fontFamily, '{font.heading}');
+});
 check('tokens from the brand surface: roles kept, duplicates numbered, left-out values listed, generator and front matter accept them', () => {
   const { tree, skipped } = tokensFromBrand(BRAND);
   assert.deepEqual(Object.keys(tree.color), ['background', 'text-primary', 'primary', 'accent', 'accent-2']);

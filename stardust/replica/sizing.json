@@ -1,0 +1,735 @@
+{
+  "containerMaxWidth": "1440px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1440,
+      "via": "max-width",
+      "selector": "#highlights > div.accordion-wrapper > div.accordion.title-fs-48px",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1334,
+      "via": "fixed",
+      "selector": "main > div.isi-wrapper > div.isi-box-container.collapsedContainer > div.isi-box-wrapper",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1312,
+      "via": "fixed",
+      "selector": "#weightmanagement",
+      "pages": [
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1200,
+      "via": "fixed",
+      "selector": "div.hero.large > div.container.light > div.lds-layout-container > div.col-11.title",
+      "pages": [
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1088,
+      "via": "fixed",
+      "selector": "#highlights > div.accordion-wrapper > div.accordion.title-fs-48px > div.col-12",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1062,
+      "via": "fixed",
+      "selector": "#content-0 > ul.lds-ringside-body-large > li.lds-ringside-body-large",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1038,
+      "via": "fixed",
+      "selector": "div.promo-banner-container.pb-align-left > div.pb-title.lds-ringside-heading-1 > h2 > strong",
+      "pages": [
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1000,
+      "via": "fixed",
+      "selector": "div.promo-banner-container.pb-align-left > div.pb-title.lds-ringside-heading-2 > p > strong",
+      "pages": [
+        "https://zepbound.lilly.com/sleep-apnea"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 978,
+      "via": "fixed",
+      "selector": "div.promo-banner-container.pb-align-center > div.pb-title.lds-ringside-heading-1 > p > strong",
+      "pages": [
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 952,
+      "via": "fixed",
+      "selector": "div.promo-banner-container.pb-align-left > div.pb-title.lds-ringside-heading-1 > h2 > strong",
+      "pages": [
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 921,
+      "via": "fixed",
+      "selector": "div.promo-banner-container.pb-align-left > div.pb-title.pb-titleStyle-ringside > h2 > strong",
+      "pages": [
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 876,
+      "via": "fixed",
+      "selector": "div.promo-banner.textalign-left > div.promo-banner-wrapper.col-12 > div.promo-banner-container.pb-align-left > div.pb-title.lds-ringside-heading-2",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 753,
+      "via": "fixed",
+      "selector": "#what-is-zepbound-tirzepatide > strong.lds-garamond-heading-2",
+      "pages": [
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 725,
+      "via": "fixed",
+      "selector": "div.promo-banner.textalign-left > div.promo-banner-wrapper.col-12 > div.promo-banner-container.pb-align-left > div.pb-description.lds-ringside-body-large",
+      "pages": [
+        "https://zepbound.lilly.com/side-effects"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 686,
+      "via": "max-width",
+      "selector": "div.brand-wrapper.col-12 > div.brand-card__wrapper > div.cards-wrapper > div.brand-card.brand-card__primary",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 665,
+      "via": "fixed",
+      "selector": "div.bullet-list-container.col-12 > div.list-container > div.list-item > div.list-description",
+      "pages": [
+        "https://zepbound.lilly.com/side-effects"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 643,
+      "via": "max-width",
+      "selector": "#accordion-f7c13e18-5d-headline-1",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 610,
+      "via": "fixed",
+      "selector": "#accordion1 > div.items > div.accordion-comp-header > span.accordion-headline.lds-ringside-heading-6",
+      "pages": [
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 579,
+      "via": "fixed",
+      "selector": "#getting-to-know-zepbound > strong.lds-ringside-heading-2",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 552,
+      "via": "fixed",
+      "selector": "div.text-component.alignment-left > div.text-component-content-wrapper > div.text-desc > ul.lds-ringside-body-medium",
+      "pages": [
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 528,
+      "via": "fixed",
+      "selector": "div.lds-layout-container > div.col-12 > div.lds-layout-container.disable-layout-margins > div.column",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 504,
+      "via": "fixed",
+      "selector": "div.text-component.alignment-left > div.text-component-content-wrapper > div.text-desc > ul.lds-ringside-body-large",
+      "pages": [
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 481,
+      "via": "fixed",
+      "selector": "div.promo-banner.textalign-left > div.promo-banner-wrapper.col-12 > div.promo-banner-container.pb-align-left > div.pb-title.lds-ringside-heading-4",
+      "pages": [
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 450,
+      "via": "fixed",
+      "selector": "div.bullet-list-container.col-12 > div.list-container > div.list-item > div.list-description",
+      "pages": [
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 420,
+      "via": "fixed",
+      "selector": "div > div.lds-ringside-heading-1 > h1.lds-ringside-heading-1 > strong.lds-ringside-heading-1",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 375,
+      "via": "fixed",
+      "selector": "div.lds-ringside-heading-1 > h1.lds-ringside-heading-1 > strong.lds-ringside-heading-1 > u.lds-ringside-heading-1.title-highlighted__text",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 332,
+      "via": "fixed",
+      "selector": "div > div.lds-ringside-heading-1 > h1.lds-ringside-heading-1 > em.lds-ringside-heading-1.small-text-italic",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 303,
+      "via": "fixed",
+      "selector": "#content-0 > div.accordion-cta-container > a.cta-button-primary-dark.cta-icon-right",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 268,
+      "via": "fixed",
+      "selector": "#content-0 > div.accordion-cta-container > a.cta-button-primary-dark.cta-icon-right",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 246,
+      "via": "fixed",
+      "selector": "#content-0 > p.lds-ringside-body-large > strong.lds-ringside-body-large",
+      "pages": [
+        "https://zepbound.lilly.com/",
+        "https://zepbound.lilly.com/side-effects",
+        "https://zepbound.lilly.com/sleep-apnea",
+        "https://zepbound.lilly.com/support-resources",
+        "https://zepbound.lilly.com/weight"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 0,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 686
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 1,
+      "selector": "#highlights",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 2,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 3,
+      "selector": "body.appear > main > div.section.two-col-50-50",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 4,
+      "selector": "#checkyourcoverage",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 5,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 6,
+      "selector": "#find-care",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 7,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 8,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": null
+    },
+    {
+      "url": "https://zepbound.lilly.com/",
+      "section": 9,
+      "selector": "body.appear > main > div.isi-wrapper",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 0,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 686
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 1,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 2,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": null
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 3,
+      "selector": "#Commonsideeffects",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 4,
+      "selector": "body.appear > main > div.section.two-col-50-50",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 5,
+      "selector": "#Sideeffectsovertime",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 6,
+      "selector": "#Helpfultips",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 7,
+      "selector": "#checkyourcoverage",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 8,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/side-effects",
+      "section": 9,
+      "selector": "body.appear > main > div.isi-wrapper",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 0,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 686
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 1,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 2,
+      "selector": "body.appear > main > div.section.two-col-60-40",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 3,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 4,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 5,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 6,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 7,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 8,
+      "selector": "#checkyourcoverage",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 9,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 10,
+      "selector": "#find_care",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 11,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/sleep-apnea",
+      "section": 12,
+      "selector": "body.appear > main > div.isi-wrapper",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 0,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 686
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 1,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 2,
+      "selector": "body.appear > main > div.section.background-neutral",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 3,
+      "selector": "#weightmanagement",
+      "px": 1312
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 4,
+      "selector": "#weightmanagement",
+      "px": 1312
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 5,
+      "selector": "#weightmanagement",
+      "px": 1312
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 6,
+      "selector": "#weightmanagement",
+      "px": 1312
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 7,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 8,
+      "selector": "#advocacysupport",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 9,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 10,
+      "selector": "#weightmanagement-1",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 11,
+      "selector": "#checkyourcoverage",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 12,
+      "selector": "#read-guide",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 13,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": null
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 14,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 15,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": null
+    },
+    {
+      "url": "https://zepbound.lilly.com/support-resources",
+      "section": 16,
+      "selector": "body.appear > main > div.isi-wrapper",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 0,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 686
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 1,
+      "selector": "#medicare",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 2,
+      "selector": "#checkyourcoveragepersonalized",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 3,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 4,
+      "selector": "#what-is-zepbound",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 5,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 6,
+      "selector": "body.appear > main > div.section.two-col-50-50",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 7,
+      "selector": "#what-is-obesity",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 8,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 9,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 10,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 11,
+      "selector": "#find_care",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 12,
+      "selector": "body.appear > main > div.section.section-block___viewblock",
+      "px": 1440
+    },
+    {
+      "url": "https://zepbound.lilly.com/weight",
+      "section": 13,
+      "selector": "body.appear > main > div.isi-wrapper",
+      "px": 1440
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-09T03:28:06.307Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://zepbound.lilly.com/",
+      "https://zepbound.lilly.com/side-effects",
+      "https://zepbound.lilly.com/sleep-apnea",
+      "https://zepbound.lilly.com/support-resources",
+      "https://zepbound.lilly.com/weight"
+    ]
+  }
+}

@@ -102,3 +102,71 @@ Chronological extraction log. No redesign or migration has been performed.
 **Next:** Source access is required before completing extraction.
 
 ---
+
+## 2026-12-09 - Brand-surface-extraction - visible headed retry succeeded
+
+**Prompt:** Reuse the saved captures; redo only width caps and missing brand evidence in headed mode.
+
+**Decisions:** Do not recrawl pages or repeat the ten-measurement style census. Use the shipped cap probe with `--headed` and `STARDUST_HEADED_WINDOW=1`. Restrict supplementary live work to the homepage's shadow-root chrome and brand assets through the shared browser helper.
+
+**Artifacts touched:** `stardust/replica/sizing.json`, `stardust/current/_brand-evidence.json`, `stardust/current/_brand-extraction.json`, and `stardust/current/assets/`.
+
+**Findings worth flagging:** All five width-cap measurements succeeded. The shared content cap is 1440px at a derived 2560px probe width; the outer shell remains fluid. Captured three logo assets, five loaded font files, 45 reference images, and header/footer shadow evidence. No icon links were found; the fallback favicon request failed and no replacement was invented. Font files retain private licensing flags requiring reuse permission checks.
+
+**Open questions:** none.
+
+**Next:** Complete the offline current-design seed and review; no additional source crawl is needed.
+
+---
+
+## 2026-12-09 - Seed - current design context validated
+
+**Prompt:** Complete the extraction from reused captures and fresh brand evidence.
+
+**Decisions:** Preserve measured per-level font families instead of replacing all headings with the global family. This narrowly scoped seeder correction is documented in `stardust/direction.md` and covered by a regression test. No production block or site code was changed.
+
+**Artifacts touched:** `stardust/current/design/`, `stardust/scripts/stardust/design-seed.mjs`, `stardust/scripts/stardust/test/design-seed.test.mjs`, and `stardust/direction.md`.
+
+**Validation:**
+- `node --test stardust/scripts/stardust/test/design-seed.test.mjs` - passed.
+- `node stardust/scripts/stardust/design-validate.mjs stardust/current/design` - passed, 0 errors; optional Stitch linter unavailable.
+
+**Open questions:** none.
+
+**Next:** Finish the descriptive demo review.
+
+---
+
+## 2026-12-09 - Brand-review - responsive demo review passed
+
+**Prompt:** Verify the completed extraction without replacing the saved source captures.
+
+**Decisions:** Generate a demo-labeled descriptive review with embedded captured fonts, source citations, all applicable mechanical tension detectors, and no external scripts. Regulatory heading overlap is labeled as a mechanical result, not a promotional recommendation. Fix review-relative screenshot paths after the first validation reported missing images.
+
+**Artifacts touched:** `stardust/current/brand-review.html`, `stardust/current/_brand-review-checks.json`, and `stardust/validation/brand-review/`.
+
+**Validation:** `node stardust/.work/extract/validate-review.mjs` passed at 1440x900, 768x1024, 390x844, and 360x844: no horizontal overflow, broken images, console errors, exceptions, unnamed links, or missing image alternatives. Body and navigation contrast passed; section-link interaction checks passed. Desktop and full mobile review thumbnails were visually inspected. This is a basic accessibility pass, not a full WCAG audit.
+
+**Open questions:** none.
+
+**Next:** Update the checkpoint to complete; retain all source limitations explicitly.
+
+---
+
+## 2026-12-09 - State-and-report - five-page extraction complete
+
+**Prompt:** Complete the scoped headed evidence retry using the saved captures.
+
+**Decisions:** Mark the five-page extraction complete after successful review and design validation. Clear the active Cloudflare blocker and preserve it under `_crawl-log.json#resolvedBlockers`. Keep the original page provenance, unknown full-site discovery count, and unset migration flow. Corporate sibling links remain out of scope.
+
+**Artifacts touched:** `stardust/state.json`, `stardust/current/_crawl-log.json`, `stardust/status.jsonl`, and this journal.
+
+**Validation:** `node stardust/.work/extract/finish.mjs` passed: all referenced logo, font, and media files exist; all four review viewport checks passed; design validation reported 0 errors and the documented optional Stitch-linter warning. `git diff --exit-code HEAD -- stardust/current/pages stardust/current/_computed-styles.json` passed, confirming the tracked saved page captures and census are unchanged. `git diff --check` passed.
+
+**Findings worth flagging:** Favicon availability and font reuse permission remain explicit limitations. The review is a descriptive demo, not an official site or medical advice. No commit, push, source-content publication, or replica deployment was performed during this retry.
+
+**Open questions:** none.
+
+**Next:** User review of `stardust/current/brand-review.html`; no further live capture is required for this scoped extraction.
+
+---
