@@ -1,8 +1,51 @@
-<!-- stardust:provenance writtenBy="stardust:extract" userInput="$stardust extract zepbound.lilly.com" synthesizedInputs="capture corrections, not visual direction" readArtifacts=".agents/skills/extract/SKILL.md; stardust/current/_crawl-log.json" -->
-# Extraction notes
+---
+_provenance:
+  writtenBy: stardust:replica
+  writtenAt: 2026-12-09T14:41:03Z
+  againstInput: https://zepbound.lilly.com/
+  readArtifacts:
+    - stardust/current/design/
+    - stardust/replica/saved-inputs.json
+    - stardust/replica/sizing.json
+---
 
-This is a descriptive extraction only. No redesign or migration flow has been selected.
-The requested review widths are 1440 and 360 CSS pixels.
+# Direction - preserve mode (same-design migration)
+
+Mode: PRESERVE. The target spec is the captured current state, promoted
+verbatim from `stardust/current/design/` to `design/`. The bounded entry reuses
+an existing descriptive design context; it does not synthesize a replacement,
+run a recrawl, or invoke direct or prepare-migration.
+
+Permitted deltas: ONLY the four user-approved entries in
+`stardust/replica/inconsistency-register.md`: substitute proprietary fonts,
+the visible demo notice, signup submission disabled with a demo notice, and
+inferred mobile header/footer reconstruction under R-04.
+Fidelity: IA verbatim, design verbatim, content verbatim outside these
+registered differences.
+
+Scope: `index,side-effects,sleep-apnea,support-resources,weight`; dynamics on.
+Gate breakpoints: 1440 and 360 CSS pixels; retain source responsive behavior.
+No target-breakpoint remapping is requested.
+
+Live access: approved read-only source measurements and fidelity gates for
+these five URLs only. Use `--headed`, `STARDUST_HEADED_WINDOW=1`, and
+`STARDUST_STEALTH=0`. Do not supply a custom user agent or hide automation.
+No source or DA writes, pushing, or publication are authorized.
+
+Offline continuation supersedes the earlier source-access permission: make no
+new source requests. Use the saved census, source specs, content, and assets.
+All five pages at both widths remain ungated wherever the source-fidelity
+check would require a source request. Local render and interaction checks
+are not source parity measurements.
+
+Delivery target: DA org/site `tkacheva/zepbound`, preview only, after a separate
+deployment approval. Never publish live. DA authentication requires user input
+when no valid credential is available; never guess a token.
+
+## Preserved extraction notes
+
+The original descriptive extraction used review widths 1440 and 360 CSS
+pixels. Its implementation notes follow without changing the saved evidence.
 
 ## Named deviation: capture-settle correction
 

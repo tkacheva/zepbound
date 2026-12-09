@@ -1,0 +1,983 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-09T14:43:36.667Z",
+  "input": "stardust/current/_dynamics.json",
+  "target": null,
+  "migrated": null,
+  "knowledge": null,
+  "chrome": null
+ },
+ "rows": [
+  {
+   "id": "a-unknown-third-party-host-publish-p153303-e1585425-adobeaem",
+   "class": "A",
+   "feature": "unknown third-party host publish-p153303-e1585425.adobeaemcloud.com",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "publish-p153303-e1585425.adobeaemcloud.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [],
+   "pattern": "read-settings",
+   "disposition": "static-snapshot",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "— (keys name endpoints, ids, vendors)"
+  },
+  {
+   "id": "a-unknown-third-party-host-llycw-com",
+   "class": "A",
+   "feature": "unknown third-party host llycw.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "llycw.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-api-llycw-com",
+   "class": "A",
+   "feature": "unknown third-party host api.llycw.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "api.llycw.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-tempoinsights-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.tempoinsights.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.tempoinsights.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-campcaresportal-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.campcaresportal.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.campcaresportal.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-voucheraccess-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.voucheraccess.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.voucheraccess.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncologypipeline-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncologypipeline.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyoncologypipeline.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillypatientesign-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillypatientesign.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillypatientesign.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-startlilly-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.startlilly.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.startlilly.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncology-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncology.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyoncology.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lilly360-com-br",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lilly360.com.br",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lilly360.com.br"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lilly360-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lilly360.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lilly360.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-verzenio-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.verzenio.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.verzenio.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillytempo-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillytempo.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillytempo.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyloxooncologypipeline",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyloxooncologypipeline.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyloxooncologypipeline.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-syrenis-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.syrenis.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.syrenis.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncologysupport-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncologysupport.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyoncologysupport.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-reinforcinghope-info",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.reinforcinghope.info",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.reinforcinghope.info"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lrlscience-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lrlscience.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lrlscience.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-tap-lilly",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.tap.lilly",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.tap.lilly"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-customerprogramportal-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.customerprogramportal.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.customerprogramportal.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-facultyresources-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.facultyresources.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.facultyresources.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-rum-ingest-us1-signalfx-com",
+   "class": "A",
+   "feature": "unknown third-party host rum-ingest.us1.signalfx.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-first-party-api-get-home-index",
+   "class": "A",
+   "feature": "first-party API GET /Home/Index",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "GET /Home/Index?accessKey,cookieCollectionId,domain,expiryDays,userProfile → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyclinic-com-sg",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyclinic.com.sg",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyclinic.com.sg"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-vervetrials-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.vervetrials.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.vervetrials.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyrsvp-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyrsvp.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyrsvp.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyinvestigatorresearch",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyinvestigatorresearch.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillyinvestigatorresearch.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-protomer-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.protomer.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.protomer.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-centralizedpaymentservice",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.centralizedpaymentservices.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.centralizedpaymentservices.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-emgality-patient-jp",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.emgality-patient.jp",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.emgality-patient.jp"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-dialogforum-demenz-de",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.dialogforum-demenz.de",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.dialogforum-demenz.de"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-akouosresonate-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.akouosresonate.com",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.akouosresonate.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-reyvow-patient-jp",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.reyvow-patient.jp",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.reyvow-patient.jp"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-kaeyou-dm-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.kaeyou-dm.com",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.kaeyou-dm.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-talkabouttrials-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.talkabouttrials.com",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.talkabouttrials.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-vsclinicaltrial-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.vsclinicaltrial.com",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.vsclinicaltrial.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-true-lilly",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.true.lilly",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.true.lilly"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillycares-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillycares.com",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.lillycares.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-otofclinicaltrial-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.otofclinicaltrial.com",
+   "pages": 2,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "ids-use.otofclinicaltrial.com"
+   ],
+   "pattern": "inspect",
+   "disposition": "static-snapshot",
+   "target": null,
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "detect",
+   "decision": "inspect the XHR, add a vendor row"
+  },
+  {
+   "id": "d-first-party-data-file-get-eds-site-config-configuration-js",
+   "class": "D",
+   "feature": "first-party data file GET /eds/site-config/configuration.json",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "GET /eds/site-config/configuration.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)"
+  },
+  {
+   "id": "d-first-party-data-file-get-uuid-widgetprofile-widgetprofile",
+   "class": "D",
+   "feature": "first-party data file GET /{uuid}/widgetProfile/widgetProfile_8.json",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "GET /{uuid}/widgetProfile/widgetProfile_8.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)"
+  },
+  {
+   "id": "d-first-party-data-file-get-eds-blocks-zepbound-guided-quiz-",
+   "class": "D",
+   "feature": "first-party data file GET /eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json",
+   "pages": 1,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "GET /eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json → 200"
+   ],
+   "pattern": "sheet-sync",
+   "disposition": "data-fed",
+   "target": "content",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "data",
+   "decision": "none (sync from the source origin)"
+  },
+  {
+   "id": "f-form-crmsignupform-no-action-js-wired-17-fields",
+   "class": "F",
+   "feature": "form \"crmSignUpForm\" → no action (JS-wired) (17 fields)",
+   "pages": 3,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "text:first-name,text:last-name,email:email,email:confirm-email,tel:phone,radio:zepboundPrescription,radio:zepboundPrescription,radio:zepboundPrescription,radio:zepInsurance,radio:zepInsurance,radio:zepInsurance,radio:zepInsurance"
+   ],
+   "pattern": "client-compute",
+   "disposition": "client-only",
+   "target": "widget",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "client tools",
+   "decision": "none"
+  },
+  {
+   "id": "i18n-locale-variants-us-en-gb-en-us-us-en-us",
+   "class": "I18N",
+   "feature": "locale variants us,en-gb,en-us,us,en-us",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+    "https://www.roczen.com/en-gb/privacy-policy",
+    "https://www.microsoft.com/en-us/privacy/privacystatement"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "i18n-locale-variants-us",
+   "class": "I18N",
+   "feature": "locale variants us",
+   "pages": 1,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "https://apps.apple.com/us/app/lilly-health/id6744534749"
+   ],
+   "pattern": "locale-tree",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "locale wave",
+   "decision": "scope of the locale trees"
+  },
+  {
+   "id": "m-modal-trigger-data-modal-bound-target-outside-dom-at-captu",
+   "class": "M",
+   "feature": "modal trigger data-modal-bound → target outside DOM at capture",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "https://zepbound.lilly.com/#"
+   ],
+   "pattern": "modal-loader",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none"
+  },
+  {
+   "id": "m-modal-trigger-cassie-overlay-back-button-chrome-only-butto",
+   "class": "M",
+   "feature": "modal trigger cassie-overlay-back-button (chrome only) → button:content",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [],
+   "pattern": "chrome-interaction",
+   "disposition": "rebuild-native",
+   "target": "runtime",
+   "reproducibility": "self",
+   "status": "pending",
+   "phase": "interactive",
+   "decision": "none (the header contract is the spec)"
+  },
+  {
+   "id": "t-unknown-third-party-host-delivery-p137454-e1438138-adobeae",
+   "class": "T",
+   "feature": "unknown third-party host delivery-p137454-e1438138.adobeaemcloud.com",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "delivery-p137454-e1438138.adobeaemcloud.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-signalfx-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.signalfx.com",
+   "pages": 4,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "cdn.signalfx.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids"
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "1×1"
+   ],
+   "pattern": "embed-passthrough",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-human-capture",
+   "status": "pending",
+   "phase": "embeds",
+   "decision": "resolve the runtime src from a rendered capture"
+  },
+  {
+   "id": "x-auth-identity-provider",
+   "class": "X",
+   "feature": "auth: identity provider",
+   "pages": 5,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "cdn.auth0.com"
+   ],
+   "pattern": "decided-out",
+   "disposition": "decided-out",
+   "target": null,
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "register",
+   "decision": "auth / commerce on the new host?"
+  }
+ ]
+}

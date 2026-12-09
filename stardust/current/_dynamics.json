@@ -1,0 +1,2858 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-09T14:41:43.529Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://zepbound.lilly.com/",
+   "https://zepbound.lilly.com/side-effects",
+   "https://zepbound.lilly.com/sleep-apnea",
+   "https://zepbound.lilly.com/support-resources",
+   "https://zepbound.lilly.com/weight"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://zepbound.lilly.com/",
+   "status": 200,
+   "host": "zepbound.lilly.com",
+   "title": "Zepbound® (tirzepatide) Injection for Adults with Obesity or OSA",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Find my next step",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "Do you have insurance?",
+     "textLen": 162,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://apps.apple.com/us/app/lilly-health/id6744534749"
+    ]
+   },
+   "cms": {
+    "adobeDataLayer": []
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "default-accordion col-12",
+     "cards": 4,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 3746,
+   "domAddedAfterLoad": 28,
+   "hosts": {
+    "zepbound.lilly.com": 114,
+    "delivery-p137454-e1438138.adobeaemcloud.com": 20,
+    "federated-components.unex.lilly.com": 16,
+    "cdn.auth0.com": 1,
+    "publish-p153303-e1585425.adobeaemcloud.com": 4,
+    "cdn.jsdelivr.net": 1
+   },
+   "thirdPartyHosts": [
+    "delivery-p137454-e1438138.adobeaemcloud.com",
+    "cdn.auth0.com",
+    "publish-p153303-e1585425.adobeaemcloud.com",
+    "cdn.jsdelivr.net"
+   ],
+   "scripts": [
+    "https://zepbound.lilly.com/eds/scripts/scripts.js",
+    "https://zepbound.lilly.com/eds/utils/deviceUtils.js",
+    "https://zepbound.lilly.com/eds/scripts/aem.js",
+    "https://zepbound.lilly.com/eds/utils/pageLoadAnalytics.js",
+    "https://zepbound.lilly.com/eds/scripts/delayed.js",
+    "https://zepbound.lilly.com/eds/scripts/auth.js",
+    "https://zepbound.lilly.com/eds/utils/css-sanitizer.js",
+    "https://zepbound.lilly.com/eds/utils/common.js",
+    "https://zepbound.lilly.com/eds/utils/isi.js",
+    "https://zepbound.lilly.com/eds/utils/rte.js",
+    "https://zepbound.lilly.com/eds/utils/isi-utils.js",
+    "https://zepbound.lilly.com/eds/utils/federated-components/Interstitial.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674c5c7afa33ac4",
+    "https://zepbound.lilly.com/platform-blocks/brand-card/brand-card.min.js",
+    "https://zepbound.lilly.com/eds/scripts/cookie.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card.js",
+    "https://federated-components.unex.lilly.com/loader-bootstrap.js",
+    "https://federated-components.unex.lilly.com/unex-header-loader.js",
+    "https://federated-components.unex.lilly.com/unex-footer-loader.js",
+    "https://federated-components.unex.lilly.com/unex-interstitials-loader.js",
+    "https://federated-components.unex.lilly.com/env-config.js",
+    "https://federated-components.unex.lilly.com/component-loader.js",
+    "https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js",
+    "https://federated-components.unex.lilly.com/remoteEntry.js",
+    "https://federated-components.unex.lilly.com/InterstitialsWebComponent.js",
+    "https://federated-components.unex.lilly.com/511.js",
+    "https://federated-components.unex.lilly.com/HeaderWebComponent.js",
+    "https://federated-components.unex.lilly.com/369.js",
+    "https://federated-components.unex.lilly.com/react-vendor.js",
+    "https://federated-components.unex.lilly.com/333.js",
+    "https://federated-components.unex.lilly.com/654.js",
+    "https://federated-components.unex.lilly.com/FooterWebComponent.js",
+    "https://zepbound.lilly.com/eds/blocks/footer/footer.js",
+    "https://zepbound.lilly.com/eds/blocks/header/header.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-config.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-utils.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/2ce35964cc79/main.js?ray=a674c5c7afa33ac4",
+    "https://zepbound.lilly.com/eds/scripts/dompurify.min.js",
+    "https://zepbound.lilly.com/platform-blocks/footer/footer.min.js",
+    "https://zepbound.lilly.com/eds/utils/class-parser.js",
+    "https://zepbound.lilly.com/eds/utils/cta.js",
+    "https://zepbound.lilly.com/platform-blocks/header/header.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider.js",
+    "https://zepbound.lilly.com/platform-blocks/spacer-and-divider/spacer-and-divider.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider-config.js",
+    "https://zepbound.lilly.com/eds/blocks/accordion/accordion.js",
+    "https://zepbound.lilly.com/eds/blocks/accordion/accordion-config.js",
+    "https://zepbound.lilly.com/platform-blocks/accordion/accordion.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner.js",
+    "https://zepbound.lilly.com/platform-blocks/promo-banner/promo-banner.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner-config.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component-config.js",
+    "https://zepbound.lilly.com/platform-blocks/utils/dom-utils.min.js",
+    "https://zepbound.lilly.com/platform-blocks/text-component/text-component.min.js",
+    "https://zepbound.lilly.com/eds/utils/base-config.js",
+    "https://zepbound.lilly.com/eds/blocks/column-break/column-break.js",
+    "https://federated-components.unex.lilly.com/vendors.js",
+    "https://zepbound.lilly.com/platform-blocks/column-break/column-break.min.js",
+    "https://zepbound.lilly.com/eds/blocks/image-block/image-block.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/site-config/configuration.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/site-config/configuration.json"
+    },
+    {
+     "method": "POST",
+     "host": "zepbound.lilly.com",
+     "path": "/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/{hash}",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c5c7afa33ac4"
+    },
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/assets/icons/accordion-arrow.svg",
+     "query": [],
+     "status": 200,
+     "contentType": "image/svg+xml",
+     "example": "https://zepbound.lilly.com/eds/assets/icons/accordion-arrow.svg"
+    },
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json"
+    },
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/assets/icons/black-arrow.svg",
+     "query": [],
+     "status": 200,
+     "contentType": "image/svg+xml",
+     "example": "https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getIsiByTypes;locale=en_us;isiTypes=zepbound:consume",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getAlertBannersForPageV2;pageName=home;type=zepbound",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getHeaderFragmentV2;type=zepbound;variation=consumer",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getFooterByLocaleAndVariationV2;variation=footer-dtc",
+    "GET cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-right.svg"
+   ],
+   "postBodies": [
+    {
+     "url": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c5c7afa33ac4",
+     "body": "hh3KcTGN3f7FMr9JW2YxEfK7-53yZKAIhwrJz6NQ0On8n+Um9cQ$c58pazDv3IUC+pzEkVcqrZr+swdFxDcvL3s94EB8BiP9UTxPQDCAEqf5PjsZkA8GwFt4pToY2y1PiW6neUFRCbK570hxm+M3zjK6ZKavCUNVRraOtM-k+WkHMHXUjoXjA+Cp7kr3Q9s5hnupgRvqUMDytAszamc2k4rrN$JY6tPf2g+TE0YHv7-W4B+xkPO8PbXbwHwwuTNqna28Px$N5wuHQENrKk24AxbHEF3gimidLMcuHsanXHvOctGZNGYg926yigWaO8XU7iZMwr6sNZVR-ZEcYU8ZMGTUMLG-fGtU4AZCQ6XnNohNAVTugzhnQEXG1XCyFwN5-f07y7ksDrvMI00g"
+    }
+   ],
+   "textAtLoad": 7710,
+   "mainEmptyAtLoad": false
+  },
+  "/side-effects": {
+   "url": "https://zepbound.lilly.com/side-effects",
+   "status": 200,
+   "host": "zepbound.lilly.com",
+   "title": "Managing Possible Side Effects | Zepbound® (tirzepatide)",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 237,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Processed Data Categories",
+     "textLen": 222257,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+     "https://www.roczen.com/en-gb/privacy-policy",
+     "https://www.microsoft.com/en-us/privacy/privacystatement",
+     "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+     "https://www.microsoft.com/en-us/privacy/privacystatement"
+    ]
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 29,
+   "inlineFetch": false,
+   "mainText": 2603,
+   "domAddedAfterLoad": 107,
+   "hosts": {
+    "zepbound.lilly.com": 85,
+    "delivery-p137454-e1438138.adobeaemcloud.com": 24,
+    "federated-components.unex.lilly.com": 16,
+    "llycw.com": 2,
+    "cdn.auth0.com": 1,
+    "publish-p153303-e1585425.adobeaemcloud.com": 4,
+    "api.llycw.com": 1,
+    "cscript-cdn-use.lilly.com": 7,
+    "ids-use.lilly.com": 2,
+    "ids-use.tempoinsights.com": 1,
+    "ids-use.campcaresportal.com": 1,
+    "ids-use.voucheraccess.com": 1,
+    "ids-use.lillyoncologypipeline.com": 1,
+    "ids-use.lillypatientesign.com": 1,
+    "ids-use.startlilly.com": 1,
+    "ids-use.lillyoncology.com": 1,
+    "ids-use.lilly360.com.br": 1,
+    "ids-use.lilly360.com": 1,
+    "ids-use.lillyclinic.com.sg": 1,
+    "ids-use.reyvow-patient.jp": 1,
+    "ids-use.verzenio.com": 1,
+    "ids-use.lillytempo.com": 1,
+    "ids-use.lillyloxooncologypipeline.com": 1,
+    "ids-use.syrenis.com": 1,
+    "ids-use.lillyoncologysupport.com": 1,
+    "ids-use.vervetrials.com": 1,
+    "ids-use.reinforcinghope.info": 1,
+    "ids-use.lillyrsvp.com": 1,
+    "ids-use.lrlscience.com": 1,
+    "ids-use.lillyinvestigatorresearch.com": 1,
+    "ids-use.tap.lilly": 1,
+    "ids-use.protomer.com": 1,
+    "ids-use.kaeyou-dm.com": 1,
+    "ids-use.centralizedpaymentservices.com": 1,
+    "ids-use.customerprogramportal.com": 1,
+    "ids-use.facultyresources.com": 1,
+    "ids-use.emgality-patient.jp": 1,
+    "cdn.jsdelivr.net": 1,
+    "assets.adobedtm.com": 8,
+    "cdn.signalfx.com": 2,
+    "rum-ingest.us1.signalfx.com": 4,
+    "fdl.lilly.com": 1
+   },
+   "thirdPartyHosts": [
+    "delivery-p137454-e1438138.adobeaemcloud.com",
+    "llycw.com",
+    "cdn.auth0.com",
+    "publish-p153303-e1585425.adobeaemcloud.com",
+    "api.llycw.com",
+    "ids-use.tempoinsights.com",
+    "ids-use.campcaresportal.com",
+    "ids-use.voucheraccess.com",
+    "ids-use.lillyoncologypipeline.com",
+    "ids-use.lillypatientesign.com",
+    "ids-use.startlilly.com",
+    "ids-use.lillyoncology.com",
+    "ids-use.lilly360.com.br",
+    "ids-use.lilly360.com",
+    "ids-use.lillyclinic.com.sg",
+    "ids-use.reyvow-patient.jp",
+    "ids-use.verzenio.com",
+    "ids-use.lillytempo.com",
+    "ids-use.lillyloxooncologypipeline.com",
+    "ids-use.syrenis.com",
+    "ids-use.lillyoncologysupport.com",
+    "ids-use.vervetrials.com",
+    "ids-use.reinforcinghope.info",
+    "ids-use.lillyrsvp.com",
+    "ids-use.lrlscience.com",
+    "ids-use.lillyinvestigatorresearch.com",
+    "ids-use.tap.lilly",
+    "ids-use.protomer.com",
+    "ids-use.kaeyou-dm.com",
+    "ids-use.centralizedpaymentservices.com",
+    "ids-use.customerprogramportal.com",
+    "ids-use.facultyresources.com",
+    "ids-use.emgality-patient.jp",
+    "cdn.jsdelivr.net",
+    "assets.adobedtm.com",
+    "cdn.signalfx.com",
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "scripts": [
+    "https://zepbound.lilly.com/eds/scripts/scripts.js",
+    "https://zepbound.lilly.com/eds/scripts/aem.js",
+    "https://zepbound.lilly.com/eds/utils/deviceUtils.js",
+    "https://zepbound.lilly.com/eds/utils/common.js",
+    "https://zepbound.lilly.com/eds/utils/css-sanitizer.js",
+    "https://zepbound.lilly.com/eds/scripts/delayed.js",
+    "https://zepbound.lilly.com/eds/scripts/auth.js",
+    "https://zepbound.lilly.com/eds/utils/rte.js",
+    "https://zepbound.lilly.com/eds/utils/pageLoadAnalytics.js",
+    "https://zepbound.lilly.com/eds/utils/isi.js",
+    "https://zepbound.lilly.com/eds/utils/federated-components/Interstitial.js",
+    "https://zepbound.lilly.com/eds/utils/isi-utils.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674c64cee4463ba",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card.js",
+    "https://zepbound.lilly.com/platform-blocks/brand-card/brand-card.min.js",
+    "https://zepbound.lilly.com/eds/scripts/cookie.js",
+    "https://federated-components.unex.lilly.com/loader-bootstrap.js",
+    "https://federated-components.unex.lilly.com/unex-footer-loader.js",
+    "https://federated-components.unex.lilly.com/unex-interstitials-loader.js",
+    "https://federated-components.unex.lilly.com/unex-header-loader.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-config.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-utils.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/2ce35964cc79/main.js?ray=a674c64cee4463ba",
+    "https://zepbound.lilly.com/eds/blocks/footer/footer.js",
+    "https://federated-components.unex.lilly.com/env-config.js",
+    "https://federated-components.unex.lilly.com/component-loader.js",
+    "https://llycw.com/public/syrenis-cookie-management.js",
+    "https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js",
+    "https://federated-components.unex.lilly.com/remoteEntry.js",
+    "https://cscript-cdn-use.lilly.com/loader.js?1796827328899",
+    "https://cscript-cdn-use.lilly.com/versions/4/widget.js",
+    "https://federated-components.unex.lilly.com/react-vendor.js",
+    "https://federated-components.unex.lilly.com/333.js",
+    "https://federated-components.unex.lilly.com/511.js",
+    "https://federated-components.unex.lilly.com/HeaderWebComponent.js",
+    "https://federated-components.unex.lilly.com/369.js",
+    "https://federated-components.unex.lilly.com/FooterWebComponent.js",
+    "https://federated-components.unex.lilly.com/654.js",
+    "https://federated-components.unex.lilly.com/InterstitialsWebComponent.js",
+    "https://zepbound.lilly.com/eds/utils/class-parser.js",
+    "https://zepbound.lilly.com/eds/utils/cta.js",
+    "https://zepbound.lilly.com/platform-blocks/footer/footer.min.js",
+    "https://zepbound.lilly.com/eds/blocks/header/header.js",
+    "https://zepbound.lilly.com/eds/scripts/dompurify.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner.js",
+    "https://zepbound.lilly.com/platform-blocks/header/header.min.js",
+    "https://federated-components.unex.lilly.com/vendors.js",
+    "https://zepbound.lilly.com/platform-blocks/promo-banner/promo-banner.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner-config.js",
+    "https://cscript-cdn-use.lilly.com/templates/Service/template.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider-config.js",
+    "https://zepbound.lilly.com/platform-blocks/spacer-and-divider/spacer-and-divider.min.js",
+    "https://zepbound.lilly.com/eds/blocks/overlapping-block/overlapping-block.js",
+    "https://zepbound.lilly.com/platform-blocks/overlapping-block/overlapping-block.min.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/launch-d1646507335a.min.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component-config.js",
+    "https://zepbound.lilly.com/platform-blocks/text-component/text-component.min.js",
+    "https://zepbound.lilly.com/platform-blocks/utils/dom-utils.min.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/site-config/configuration.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/site-config/configuration.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/widgetProfile/widgetProfile_8.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/widgetProfile/widgetProfile_8.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/V2/8_en-US.json",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/V2/8_en-US.json"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/Index",
+     "query": [
+      "accessKey",
+      "cookieCollectionId",
+      "domain",
+      "expiryDays",
+      "userProfile"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ids-use.lilly.com/Home/Index"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/CreateIdentifier",
+     "query": [
+      "accessKey",
+      "cassieGuid",
+      "expiryDays"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://ids-use.lilly.com/Home/CreateIdentifier"
+    },
+    {
+     "method": "POST",
+     "host": "zepbound.lilly.com",
+     "path": "/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/{hash}",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c64cee4463ba"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/templates/Service/index.min.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://cscript-cdn-use.lilly.com/templates/Service/index.min.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getIsiByTypes;locale=en_us;isiTypes=zepbound:consume",
+    "GET api.llycw.com/locate",
+    "GET ids-use.tempoinsights.com/Home/CreateIdentifier",
+    "GET ids-use.campcaresportal.com/Home/CreateIdentifier",
+    "GET ids-use.voucheraccess.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.lillypatientesign.com/Home/CreateIdentifier",
+    "GET ids-use.startlilly.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncology.com/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com.br/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com/Home/CreateIdentifier",
+    "GET ids-use.lillyclinic.com.sg/Home/CreateIdentifier",
+    "GET ids-use.reyvow-patient.jp/Home/CreateIdentifier",
+    "GET ids-use.verzenio.com/Home/CreateIdentifier",
+    "GET ids-use.lillytempo.com/Home/CreateIdentifier",
+    "GET ids-use.lillyloxooncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.syrenis.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologysupport.com/Home/CreateIdentifier",
+    "GET ids-use.vervetrials.com/Home/CreateIdentifier",
+    "GET ids-use.reinforcinghope.info/Home/CreateIdentifier",
+    "GET ids-use.lillyrsvp.com/Home/CreateIdentifier",
+    "GET ids-use.lrlscience.com/Home/CreateIdentifier",
+    "GET ids-use.lillyinvestigatorresearch.com/Home/CreateIdentifier",
+    "GET ids-use.tap.lilly/Home/CreateIdentifier",
+    "GET ids-use.protomer.com/Home/CreateIdentifier",
+    "GET ids-use.kaeyou-dm.com/Home/CreateIdentifier",
+    "GET ids-use.centralizedpaymentservices.com/Home/CreateIdentifier",
+    "GET ids-use.customerprogramportal.com/Home/CreateIdentifier",
+    "GET ids-use.facultyresources.com/Home/CreateIdentifier",
+    "GET ids-use.emgality-patient.jp/Home/CreateIdentifier",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getHeaderFragmentV2;type=zepbound;variation=consumer",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getAlertBannersForPageV2;pageName=side-effects;type=",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getFooterByLocaleAndVariationV2;variation=footer-dtc",
+    "GET cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-right.svg",
+    "POST rum-ingest.us1.signalfx.com/v1/rum",
+    "POST rum-ingest.us1.signalfx.com/v1/rumreplay"
+   ],
+   "postBodies": [
+    {
+     "url": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c64cee4463ba",
+     "body": "hh3KcTGN3f7FMr9JW2YxEfKtE53yZKAIhwrJz6NQ0On8n+Um9cQ$c58pazDv3IUC+pzEkVcqrZr+swdFxDcvL3s94EB8BiP9UTxPQDCAEqf5PjsZkA8GwFt4pToY2y1PiW6neUFRCbK570hxm+M3zjK6ZKavCUNVRraOtM-k+WkHMHXUjoXjA+Cp7kr3Q9s5hnupgRvqUMDytAszamc2k4rrN$JY6tPf2g+TE0YHv7-W4B+xkPO8PbXbwHwwuTNqna28Px$N5wuHQENrKk24AxbHEF3gimidLMcuHsanXHvOctGZNGYg926yigWaO8XU7iZMwr6sNZVR-ZEcYU8ZMGTUMLG-fGtU4AZCQ6XnNohNAVTugzhnQEXG1XCyFwN5-f07y7ksDrvMI00g"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"1ae8386cd80312577acb28dc21518ccf\",\"parentId\":\"7fdc55bbab45fed0\",\"name\":\"documentFetch\",\"id\":\"77655911be6d60f2\",\"timestamp\":1796827327190900,\"duration\":692500,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/side-effects\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"a8a3e97725f77c3912acec97fe329f79\",\"browser.instance.visibility_state\":\"visible\",\"http.u"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"1ae8386cd80312577acb28dc21518ccf\",\"parentId\":\"7fdc55bbab45fed0\",\"name\":\"resourceFetch\",\"id\":\"bd92e91a45f3a81c\",\"timestamp\":1796827328719000,\"duration\":1629000,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/side-effects\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"a8a3e97725f77c3912acec97fe329f79\",\"browser.instance.visibility_state\":\"visible\",\"http."
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"1ae8386cd80312577acb28dc21518ccf\",\"parentId\":\"7fdc55bbab45fed0\",\"name\":\"resourceFetch\",\"id\":\"7791047b652c407c\",\"timestamp\":1796827331666700,\"duration\":93000,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/side-effects\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"a8a3e97725f77c3912acec97fe329f79\",\"browser.instance.visibility_state\":\"visible\",\"http.ur"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rumreplay?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 2921,
+   "mainEmptyAtLoad": false
+  },
+  "/sleep-apnea": {
+   "url": "https://zepbound.lilly.com/sleep-apnea",
+   "status": 200,
+   "host": "zepbound.lilly.com",
+   "title": "Zepbound® (tirzepatide) Injection for Adults with Obstructive Sleep Apnea",
+   "forms": [
+    {
+     "name": "crmSignUpForm",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 17,
+     "signature": [
+      "text:first-name",
+      "text:last-name",
+      "email:email",
+      "email:confirm-email",
+      "tel:phone",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Sign Up",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 237,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Processed Data Categories",
+     "textLen": 222257,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+     "https://www.roczen.com/en-gb/privacy-policy",
+     "https://www.microsoft.com/en-us/privacy/privacystatement",
+     "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+     "https://www.microsoft.com/en-us/privacy/privacystatement"
+    ]
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 33,
+   "inlineFetch": false,
+   "mainText": 4019,
+   "domAddedAfterLoad": 40,
+   "hosts": {
+    "zepbound.lilly.com": 105,
+    "delivery-p137454-e1438138.adobeaemcloud.com": 29,
+    "publish-p153303-e1585425.adobeaemcloud.com": 4,
+    "llycw.com": 2,
+    "api.llycw.com": 1,
+    "cscript-cdn-use.lilly.com": 7,
+    "federated-components.unex.lilly.com": 16,
+    "cdn.auth0.com": 1,
+    "ids-use.lilly.com": 2,
+    "ids-use.lillyoncologypipeline.com": 1,
+    "ids-use.tempoinsights.com": 1,
+    "ids-use.voucheraccess.com": 1,
+    "ids-use.lillypatientesign.com": 1,
+    "ids-use.lillyoncology.com": 1,
+    "ids-use.lilly360.com": 1,
+    "ids-use.startlilly.com": 1,
+    "ids-use.campcaresportal.com": 1,
+    "ids-use.lilly360.com.br": 1,
+    "ids-use.lillytempo.com": 1,
+    "ids-use.lillyoncologysupport.com": 1,
+    "ids-use.lillyloxooncologypipeline.com": 1,
+    "ids-use.talkabouttrials.com": 1,
+    "ids-use.vsclinicaltrial.com": 1,
+    "ids-use.true.lilly": 1,
+    "ids-use.syrenis.com": 1,
+    "ids-use.verzenio.com": 1,
+    "ids-use.centralizedpaymentservices.com": 1,
+    "ids-use.tap.lilly": 1,
+    "ids-use.reinforcinghope.info": 1,
+    "ids-use.dialogforum-demenz.de": 1,
+    "ids-use.facultyresources.com": 1,
+    "ids-use.emgality-patient.jp": 1,
+    "ids-use.lillycares.com": 1,
+    "ids-use.lrlscience.com": 1,
+    "ids-use.vervetrials.com": 1,
+    "ids-use.akouosresonate.com": 1,
+    "assets.adobedtm.com": 8,
+    "cdn.signalfx.com": 2,
+    "ids-use.customerprogramportal.com": 1,
+    "fdl.lilly.com": 1,
+    "cdn.jsdelivr.net": 1,
+    "rum-ingest.us1.signalfx.com": 5
+   },
+   "thirdPartyHosts": [
+    "delivery-p137454-e1438138.adobeaemcloud.com",
+    "publish-p153303-e1585425.adobeaemcloud.com",
+    "llycw.com",
+    "api.llycw.com",
+    "cdn.auth0.com",
+    "ids-use.lillyoncologypipeline.com",
+    "ids-use.tempoinsights.com",
+    "ids-use.voucheraccess.com",
+    "ids-use.lillypatientesign.com",
+    "ids-use.lillyoncology.com",
+    "ids-use.lilly360.com",
+    "ids-use.startlilly.com",
+    "ids-use.campcaresportal.com",
+    "ids-use.lilly360.com.br",
+    "ids-use.lillytempo.com",
+    "ids-use.lillyoncologysupport.com",
+    "ids-use.lillyloxooncologypipeline.com",
+    "ids-use.talkabouttrials.com",
+    "ids-use.vsclinicaltrial.com",
+    "ids-use.true.lilly",
+    "ids-use.syrenis.com",
+    "ids-use.verzenio.com",
+    "ids-use.centralizedpaymentservices.com",
+    "ids-use.tap.lilly",
+    "ids-use.reinforcinghope.info",
+    "ids-use.dialogforum-demenz.de",
+    "ids-use.facultyresources.com",
+    "ids-use.emgality-patient.jp",
+    "ids-use.lillycares.com",
+    "ids-use.lrlscience.com",
+    "ids-use.vervetrials.com",
+    "ids-use.akouosresonate.com",
+    "assets.adobedtm.com",
+    "cdn.signalfx.com",
+    "ids-use.customerprogramportal.com",
+    "cdn.jsdelivr.net",
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "scripts": [
+    "https://zepbound.lilly.com/eds/scripts/scripts.js",
+    "https://zepbound.lilly.com/eds/scripts/aem.js",
+    "https://zepbound.lilly.com/eds/utils/common.js",
+    "https://zepbound.lilly.com/eds/utils/deviceUtils.js",
+    "https://zepbound.lilly.com/eds/utils/isi.js",
+    "https://zepbound.lilly.com/eds/scripts/delayed.js",
+    "https://zepbound.lilly.com/eds/utils/pageLoadAnalytics.js",
+    "https://zepbound.lilly.com/eds/utils/css-sanitizer.js",
+    "https://zepbound.lilly.com/eds/scripts/auth.js",
+    "https://zepbound.lilly.com/eds/utils/rte.js",
+    "https://zepbound.lilly.com/eds/utils/isi-utils.js",
+    "https://zepbound.lilly.com/eds/utils/federated-components/Interstitial.js",
+    "https://zepbound.lilly.com/platform-blocks/brand-card/brand-card.min.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674c69eba11aa53",
+    "https://zepbound.lilly.com/eds/scripts/cookie.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/2ce35964cc79/main.js?ray=a674c69eba11aa53",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-config.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-utils.js",
+    "https://zepbound.lilly.com/eds/utils/cta.js",
+    "https://zepbound.lilly.com/eds/utils/class-parser.js",
+    "https://llycw.com/public/syrenis-cookie-management.js",
+    "https://zepbound.lilly.com/eds/scripts/dompurify.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner.js",
+    "https://cscript-cdn-use.lilly.com/loader.js?1796827341633",
+    "https://federated-components.unex.lilly.com/loader-bootstrap.js",
+    "https://cscript-cdn-use.lilly.com/versions/4/widget.js",
+    "https://federated-components.unex.lilly.com/unex-header-loader.js",
+    "https://federated-components.unex.lilly.com/unex-footer-loader.js",
+    "https://federated-components.unex.lilly.com/unex-interstitials-loader.js",
+    "https://federated-components.unex.lilly.com/component-loader.js",
+    "https://federated-components.unex.lilly.com/env-config.js",
+    "https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js",
+    "https://federated-components.unex.lilly.com/remoteEntry.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner-config.js",
+    "https://zepbound.lilly.com/eds/blocks/footer/footer.js",
+    "https://zepbound.lilly.com/eds/blocks/header/header.js",
+    "https://zepbound.lilly.com/platform-blocks/promo-banner/promo-banner.min.js",
+    "https://zepbound.lilly.com/platform-blocks/header/header.min.js",
+    "https://zepbound.lilly.com/platform-blocks/footer/footer.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider.js",
+    "https://federated-components.unex.lilly.com/511.js",
+    "https://federated-components.unex.lilly.com/333.js",
+    "https://federated-components.unex.lilly.com/react-vendor.js",
+    "https://federated-components.unex.lilly.com/369.js",
+    "https://zepbound.lilly.com/platform-blocks/spacer-and-divider/spacer-and-divider.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider-config.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component.js",
+    "https://zepbound.lilly.com/platform-blocks/text-component/text-component.min.js",
+    "https://zepbound.lilly.com/platform-blocks/utils/dom-utils.min.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component-config.js",
+    "https://zepbound.lilly.com/eds/utils/base-config.js",
+    "https://federated-components.unex.lilly.com/HeaderWebComponent.js",
+    "https://federated-components.unex.lilly.com/FooterWebComponent.js",
+    "https://federated-components.unex.lilly.com/654.js",
+    "https://federated-components.unex.lilly.com/InterstitialsWebComponent.js",
+    "https://zepbound.lilly.com/eds/blocks/column-break/column-break.js",
+    "https://zepbound.lilly.com/platform-blocks/column-break/column-break.min.js",
+    "https://zepbound.lilly.com/eds/blocks/image-block/image-block.js",
+    "https://zepbound.lilly.com/platform-blocks/image-block/image-block.min.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/site-config/configuration.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/site-config/configuration.json"
+    },
+    {
+     "method": "POST",
+     "host": "zepbound.lilly.com",
+     "path": "/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/{hash}",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c69eba11aa53"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/widgetProfile/widgetProfile_8.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/widgetProfile/widgetProfile_8.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/V2/8_en-US.json",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/V2/8_en-US.json"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/Index",
+     "query": [
+      "accessKey",
+      "cookieCollectionId",
+      "domain",
+      "expiryDays",
+      "userProfile"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ids-use.lilly.com/Home/Index"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/CreateIdentifier",
+     "query": [
+      "accessKey",
+      "cassieGuid",
+      "expiryDays"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://ids-use.lilly.com/Home/CreateIdentifier"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/templates/Service/index.min.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://cscript-cdn-use.lilly.com/templates/Service/index.min.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getIsiByTypes;locale=en_us;isiTypes=zepbound:consume",
+    "GET api.llycw.com/locate",
+    "GET ids-use.lillyoncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.tempoinsights.com/Home/CreateIdentifier",
+    "GET ids-use.voucheraccess.com/Home/CreateIdentifier",
+    "GET ids-use.lillypatientesign.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncology.com/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com/Home/CreateIdentifier",
+    "GET ids-use.startlilly.com/Home/CreateIdentifier",
+    "GET ids-use.campcaresportal.com/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com.br/Home/CreateIdentifier",
+    "GET ids-use.lillytempo.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologysupport.com/Home/CreateIdentifier",
+    "GET ids-use.lillyloxooncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.talkabouttrials.com/Home/CreateIdentifier",
+    "GET ids-use.vsclinicaltrial.com/Home/CreateIdentifier",
+    "GET ids-use.true.lilly/Home/CreateIdentifier",
+    "GET ids-use.syrenis.com/Home/CreateIdentifier",
+    "GET ids-use.verzenio.com/Home/CreateIdentifier",
+    "GET ids-use.centralizedpaymentservices.com/Home/CreateIdentifier",
+    "GET ids-use.tap.lilly/Home/CreateIdentifier",
+    "GET ids-use.reinforcinghope.info/Home/CreateIdentifier",
+    "GET ids-use.dialogforum-demenz.de/Home/CreateIdentifier",
+    "GET ids-use.facultyresources.com/Home/CreateIdentifier",
+    "GET ids-use.emgality-patient.jp/Home/CreateIdentifier",
+    "GET ids-use.lillycares.com/Home/CreateIdentifier",
+    "GET ids-use.lrlscience.com/Home/CreateIdentifier",
+    "GET ids-use.vervetrials.com/Home/CreateIdentifier",
+    "GET ids-use.akouosresonate.com/Home/CreateIdentifier",
+    "GET ids-use.customerprogramportal.com/Home/CreateIdentifier",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getHeaderFragmentV2;type=zepbound;variation=consumer",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getAlertBannersForPageV2;pageName=sleep-apnea;type=z",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getFooterByLocaleAndVariationV2;variation=footer-dtc",
+    "GET cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-right.svg",
+    "POST rum-ingest.us1.signalfx.com/v1/rum",
+    "POST rum-ingest.us1.signalfx.com/v1/rumreplay"
+   ],
+   "postBodies": [
+    {
+     "url": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c69eba11aa53",
+     "body": "hh3KcTGN3f7FMr9JW2YxEfKG-Y3yZKAIhwrJz6NQ0On8n+Um9cQ$c58pazDv3IUC+pzEkVcqrZr+swdFxDcvL3s94EB8BiP9UTxPQDCAEqf5PjsZkA8GwFt4pToY2y1PiW6neUFRCbK570hxm+M3zjK6ZKavCUNVRraOtM-k+WkHMHXUjoXjA+Cp7kr3Q9s5hnupgRvqUMDytAszamc2k4rrN$JY6tPf2g+TE0YHv7-W4B+xkPO8PbXbwHwwuTNqna28Px$N5wuHQENrKk24AxbHEF3gimidLMcuHsanXHvOctGZNGYg926yigWaO8XU7iZMwr6sNZVR-ZEcYU8ZMGTUMLG-fGtU4AZCQ6XnNohNAVTugzhnQEXG1XCyFwN5-f07y7ksDrvMI00g"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"734236a182ac6ba4bf83d53977aef860\",\"name\":\"record init\",\"id\":\"e63b74338897f308\",\"timestamp\":1796827344557000,\"duration\":300,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/sleep-apnea\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"47b66913c6c6e7d6e08c51ee07127db9\",\"browser.instance.visibility_state\":\"visible\",\"service.name\":\"unknown_service\",\"telemetry"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"458e34f7ee99ed70c4e139b87dd118c0\",\"parentId\":\"067f3e231976a9b6\",\"name\":\"resourceFetch\",\"id\":\"f6f9f0cf48995083\",\"timestamp\":1796827340716400,\"duration\":81000,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/sleep-apnea\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"47b66913c6c6e7d6e08c51ee07127db9\",\"browser.instance.visibility_state\":\"visible\",\"http.url"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"458e34f7ee99ed70c4e139b87dd118c0\",\"parentId\":\"067f3e231976a9b6\",\"name\":\"resourceFetch\",\"id\":\"9e46b6ee6f07b397\",\"timestamp\":1796827341964700,\"duration\":66600,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/sleep-apnea\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"47b66913c6c6e7d6e08c51ee07127db9\",\"browser.instance.visibility_state\":\"visible\",\"http.url"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rumreplay?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": ""
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"458e34f7ee99ed70c4e139b87dd118c0\",\"parentId\":\"067f3e231976a9b6\",\"name\":\"resourceFetch\",\"id\":\"aae0408870954e76\",\"timestamp\":1796827344209600,\"duration\":71800,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/sleep-apnea\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"47b66913c6c6e7d6e08c51ee07127db9\",\"browser.instance.visibility_state\":\"visible\",\"http.url"
+    }
+   ],
+   "textAtLoad": 4574,
+   "mainEmptyAtLoad": false
+  },
+  "/support-resources": {
+   "url": "https://zepbound.lilly.com/support-resources",
+   "status": 200,
+   "host": "zepbound.lilly.com",
+   "title": "Resources, Support, Tips & Guides | Zepbound® (tirzepatide)",
+   "forms": [
+    {
+     "name": "crmSignUpForm",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 17,
+     "signature": [
+      "text:first-name",
+      "text:last-name",
+      "email:email",
+      "email:confirm-email",
+      "tel:phone",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "crmSignUpForm",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 17,
+     "signature": [
+      "text:first-name",
+      "text:last-name",
+      "email:email",
+      "email:confirm-email",
+      "tel:phone",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Sign up now",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Sign up now",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 237,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Processed Data Categories",
+     "textLen": 222257,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+     "https://www.roczen.com/en-gb/privacy-policy",
+     "https://www.microsoft.com/en-us/privacy/privacystatement",
+     "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+     "https://www.microsoft.com/en-us/privacy/privacystatement"
+    ]
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 32,
+   "inlineFetch": false,
+   "mainText": 6142,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "zepbound.lilly.com": 112,
+    "delivery-p137454-e1438138.adobeaemcloud.com": 19,
+    "publish-p153303-e1585425.adobeaemcloud.com": 1,
+    "llycw.com": 2,
+    "api.llycw.com": 1,
+    "cscript-cdn-use.lilly.com": 7,
+    "ids-use.lilly.com": 2,
+    "ids-use.startlilly.com": 1,
+    "ids-use.lillyoncologypipeline.com": 1,
+    "ids-use.lillyoncology.com": 1,
+    "ids-use.tempoinsights.com": 1,
+    "ids-use.voucheraccess.com": 1,
+    "ids-use.campcaresportal.com": 1,
+    "ids-use.lilly360.com.br": 1,
+    "ids-use.lilly360.com": 1,
+    "ids-use.lillypatientesign.com": 1,
+    "ids-use.otofclinicaltrial.com": 1,
+    "ids-use.tap.lilly": 1,
+    "ids-use.reyvow-patient.jp": 1,
+    "ids-use.lrlscience.com": 1,
+    "ids-use.lillytempo.com": 1,
+    "ids-use.syrenis.com": 1,
+    "ids-use.lillyoncologysupport.com": 1,
+    "ids-use.verzenio.com": 1,
+    "ids-use.lillyloxooncologypipeline.com": 1,
+    "ids-use.reinforcinghope.info": 1,
+    "ids-use.true.lilly": 1,
+    "ids-use.lillyinvestigatorresearch.com": 1,
+    "ids-use.lillyrsvp.com": 1,
+    "ids-use.kaeyou-dm.com": 1,
+    "ids-use.lillyclinic.com.sg": 1,
+    "ids-use.dialogforum-demenz.de": 1,
+    "ids-use.customerprogramportal.com": 1,
+    "ids-use.facultyresources.com": 1,
+    "ids-use.protomer.com": 1,
+    "ids-use.akouosresonate.com": 1,
+    "assets.adobedtm.com": 8,
+    "cdn.signalfx.com": 2,
+    "federated-components.unex.lilly.com": 5,
+    "cdn.auth0.com": 1,
+    "fdl.lilly.com": 1,
+    "rum-ingest.us1.signalfx.com": 2
+   },
+   "thirdPartyHosts": [
+    "delivery-p137454-e1438138.adobeaemcloud.com",
+    "publish-p153303-e1585425.adobeaemcloud.com",
+    "llycw.com",
+    "api.llycw.com",
+    "ids-use.startlilly.com",
+    "ids-use.lillyoncologypipeline.com",
+    "ids-use.lillyoncology.com",
+    "ids-use.tempoinsights.com",
+    "ids-use.voucheraccess.com",
+    "ids-use.campcaresportal.com",
+    "ids-use.lilly360.com.br",
+    "ids-use.lilly360.com",
+    "ids-use.lillypatientesign.com",
+    "ids-use.otofclinicaltrial.com",
+    "ids-use.tap.lilly",
+    "ids-use.reyvow-patient.jp",
+    "ids-use.lrlscience.com",
+    "ids-use.lillytempo.com",
+    "ids-use.syrenis.com",
+    "ids-use.lillyoncologysupport.com",
+    "ids-use.verzenio.com",
+    "ids-use.lillyloxooncologypipeline.com",
+    "ids-use.reinforcinghope.info",
+    "ids-use.true.lilly",
+    "ids-use.lillyinvestigatorresearch.com",
+    "ids-use.lillyrsvp.com",
+    "ids-use.kaeyou-dm.com",
+    "ids-use.lillyclinic.com.sg",
+    "ids-use.dialogforum-demenz.de",
+    "ids-use.customerprogramportal.com",
+    "ids-use.facultyresources.com",
+    "ids-use.protomer.com",
+    "ids-use.akouosresonate.com",
+    "assets.adobedtm.com",
+    "cdn.signalfx.com",
+    "cdn.auth0.com",
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "scripts": [
+    "https://zepbound.lilly.com/eds/scripts/scripts.js",
+    "https://zepbound.lilly.com/eds/scripts/aem.js",
+    "https://zepbound.lilly.com/eds/utils/common.js",
+    "https://zepbound.lilly.com/eds/utils/deviceUtils.js",
+    "https://zepbound.lilly.com/eds/utils/isi.js",
+    "https://zepbound.lilly.com/eds/scripts/auth.js",
+    "https://zepbound.lilly.com/eds/utils/css-sanitizer.js",
+    "https://zepbound.lilly.com/eds/utils/pageLoadAnalytics.js",
+    "https://zepbound.lilly.com/eds/scripts/delayed.js",
+    "https://zepbound.lilly.com/eds/utils/rte.js",
+    "https://zepbound.lilly.com/eds/utils/isi-utils.js",
+    "https://zepbound.lilly.com/eds/utils/federated-components/Interstitial.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674c6ee9d5ae7a6",
+    "https://zepbound.lilly.com/platform-blocks/brand-card/brand-card.min.js",
+    "https://zepbound.lilly.com/eds/scripts/cookie.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/2ce35964cc79/main.js?ray=a674c6ee9d5ae7a6",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-config.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-utils.js",
+    "https://zepbound.lilly.com/eds/utils/class-parser.js",
+    "https://zepbound.lilly.com/eds/utils/cta.js",
+    "https://zepbound.lilly.com/eds/scripts/dompurify.min.js",
+    "https://llycw.com/public/syrenis-cookie-management.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider.js",
+    "https://cscript-cdn-use.lilly.com/loader.js?1796827354464",
+    "https://zepbound.lilly.com/platform-blocks/spacer-and-divider/spacer-and-divider.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider-config.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner.js",
+    "https://cscript-cdn-use.lilly.com/versions/4/widget.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner-config.js",
+    "https://zepbound.lilly.com/platform-blocks/promo-banner/promo-banner.min.js",
+    "https://zepbound.lilly.com/eds/blocks/overlapping-block/overlapping-block.js",
+    "https://zepbound.lilly.com/platform-blocks/overlapping-block/overlapping-block.min.js",
+    "https://zepbound.lilly.com/eds/blocks/tabs/tabs.js",
+    "https://zepbound.lilly.com/platform-blocks/tabs/tabs.min.js",
+    "https://zepbound.lilly.com/eds/utils/analytics/launch-util.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component-config.js",
+    "https://zepbound.lilly.com/platform-blocks/text-component/text-component.min.js",
+    "https://zepbound.lilly.com/platform-blocks/utils/dom-utils.min.js",
+    "https://zepbound.lilly.com/eds/utils/base-config.js",
+    "https://zepbound.lilly.com/eds/blocks/column-break/column-break.js",
+    "https://zepbound.lilly.com/platform-blocks/column-break/column-break.min.js",
+    "https://zepbound.lilly.com/eds/blocks/cards/cards.js",
+    "https://zepbound.lilly.com/eds/blocks/cards/cards-config.js",
+    "https://zepbound.lilly.com/platform-blocks/cards/cards.min.js",
+    "https://cscript-cdn-use.lilly.com/templates/Service/template.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/launch-d1646507335a.min.js",
+    "https://cdn.signalfx.com/o11y-gdi-rum/v0.24.0/splunk-otel-web.js",
+    "https://cdn.signalfx.com/o11y-gdi-rum/v0.24.0/splunk-otel-web-session-recorder.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RCdc479f4007aa4363835a004af4eb33fe-source.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RC289ce1e77fc449b49793502dc5608472-source.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RCa2c709cc719a4e69aa295e677666dd35-source.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RC3c69cbea1b424a2982f7b42153015929-source.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RC4c4b8653cce741889b1f17424816d962-source.min.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/4ba0836f505e/RCb42dd5bfb9f2492c971f77bcbadb39ee-source.min.js",
+    "https://federated-components.unex.lilly.com/loader-bootstrap.js",
+    "https://federated-components.unex.lilly.com/unex-header-loader.js",
+    "https://federated-components.unex.lilly.com/unex-footer-loader.js",
+    "https://federated-components.unex.lilly.com/unex-interstitials-loader.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/site-config/configuration.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/site-config/configuration.json"
+    },
+    {
+     "method": "POST",
+     "host": "zepbound.lilly.com",
+     "path": "/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/{hash}",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c6ee9d5ae7a6"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/widgetProfile/widgetProfile_8.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/widgetProfile/widgetProfile_8.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/V2/8_en-US.json",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/V2/8_en-US.json"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/Index",
+     "query": [
+      "accessKey",
+      "cookieCollectionId",
+      "domain",
+      "expiryDays",
+      "userProfile"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ids-use.lilly.com/Home/Index"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/CreateIdentifier",
+     "query": [
+      "accessKey",
+      "cassieGuid",
+      "expiryDays"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://ids-use.lilly.com/Home/CreateIdentifier"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/templates/Service/index.min.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://cscript-cdn-use.lilly.com/templates/Service/index.min.html"
+    },
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/assets/icons/accordion-arrow.svg",
+     "query": [],
+     "status": 200,
+     "contentType": "image/svg+xml",
+     "example": "https://zepbound.lilly.com/eds/assets/icons/accordion-arrow.svg"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getIsiByTypes;locale=en_us;isiTypes=zepbound:consume",
+    "GET api.llycw.com/locate",
+    "GET ids-use.startlilly.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncology.com/Home/CreateIdentifier",
+    "GET ids-use.tempoinsights.com/Home/CreateIdentifier",
+    "GET ids-use.voucheraccess.com/Home/CreateIdentifier",
+    "GET ids-use.campcaresportal.com/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com.br/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com/Home/CreateIdentifier",
+    "GET ids-use.lillypatientesign.com/Home/CreateIdentifier",
+    "GET ids-use.otofclinicaltrial.com/Home/CreateIdentifier",
+    "GET ids-use.tap.lilly/Home/CreateIdentifier",
+    "GET ids-use.reyvow-patient.jp/Home/CreateIdentifier",
+    "GET ids-use.lrlscience.com/Home/CreateIdentifier",
+    "GET ids-use.lillytempo.com/Home/CreateIdentifier",
+    "GET ids-use.syrenis.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologysupport.com/Home/CreateIdentifier",
+    "GET ids-use.verzenio.com/Home/CreateIdentifier",
+    "GET ids-use.lillyloxooncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.reinforcinghope.info/Home/CreateIdentifier",
+    "GET ids-use.true.lilly/Home/CreateIdentifier",
+    "GET ids-use.lillyinvestigatorresearch.com/Home/CreateIdentifier",
+    "GET ids-use.lillyrsvp.com/Home/CreateIdentifier",
+    "GET ids-use.kaeyou-dm.com/Home/CreateIdentifier",
+    "GET ids-use.lillyclinic.com.sg/Home/CreateIdentifier",
+    "GET ids-use.dialogforum-demenz.de/Home/CreateIdentifier",
+    "GET ids-use.customerprogramportal.com/Home/CreateIdentifier",
+    "GET ids-use.facultyresources.com/Home/CreateIdentifier",
+    "GET ids-use.protomer.com/Home/CreateIdentifier",
+    "GET ids-use.akouosresonate.com/Home/CreateIdentifier",
+    "POST rum-ingest.us1.signalfx.com/v1/rum",
+    "POST rum-ingest.us1.signalfx.com/v1/rumreplay"
+   ],
+   "postBodies": [
+    {
+     "url": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c6ee9d5ae7a6",
+     "body": "hh3KcTGN3f7FMr9JW2YxEfK4Eu3yZKAIhwrJz6NQ0On8n+Um9cQ$c58pazDv3IUC+pzEkVcqrZr+swdFxDcvL3s94EB8BiP9UTxPQDCAEqf5PjsZkA8GwFt4pToY2y1PiW6neUFRCbK570hxm+M3zjK6ZKavCUNVRraOtM-k+WkHMHXUjoXjA+Cp7kr3Q9s5hnupgRvqUMDytAszamc2k4rrN$JY6tPf2g+TE0YHv7-W4B+xkPO8PbXbwHwwuTNqna28Px$N5wuHQENrKk24AxbHEF3gimidLMcuHsanXHvOctGZNGYg926yigWaO8XU7iZMwr6sNZVR-ZEcYU8ZMGTUMLG-fGtU4AZCQ6XnNohNAVTugzhnQEXG1XCyFwN5-f07y7ksDrvMI00g"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"ce068a786ba579579c48e6071ca87204\",\"name\":\"record init\",\"id\":\"63751074c49d1be2\",\"timestamp\":1796827357353000,\"duration\":200,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/support-resources\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"dad462361f170d6fddd56f1087084ce1\",\"browser.instance.visibility_state\":\"visible\",\"service.name\":\"unknown_service\",\"tel"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rumreplay?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 15185,
+   "mainEmptyAtLoad": false
+  },
+  "/weight": {
+   "url": "https://zepbound.lilly.com/weight",
+   "status": 200,
+   "host": "zepbound.lilly.com",
+   "title": "Zepbound® (tirzepatide) for Weight Loss in Adults with Obesity",
+   "forms": [
+    {
+     "name": "crmSignUpForm",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 17,
+     "signature": [
+      "text:first-name",
+      "text:last-name",
+      "email:email",
+      "email:confirm-email",
+      "tel:phone",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "crmSignUpForm",
+     "action": null,
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 17,
+     "signature": [
+      "text:first-name",
+      "text:last-name",
+      "email:email",
+      "email:confirm-email",
+      "tel:phone",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepboundPrescription",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance",
+      "radio:zepInsurance"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "cassie-overlay-back-button",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Sign up",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Sign up",
+     "href": "https://zepbound.lilly.com/#",
+     "marker": "data-modal-bound",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 237,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Processed Data Categories",
+     "textLen": 222257,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 2,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 1,
+     "h": 1
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+     "https://www.roczen.com/en-gb/privacy-policy",
+     "https://www.microsoft.com/en-us/privacy/privacystatement",
+     "https://legal.yahoo.com/us/en/yahoo/privacy/index.html",
+     "https://www.microsoft.com/en-us/privacy/privacystatement"
+    ]
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "_satellite"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 30,
+   "inlineFetch": false,
+   "mainText": 4334,
+   "domAddedAfterLoad": 112,
+   "hosts": {
+    "zepbound.lilly.com": 109,
+    "delivery-p137454-e1438138.adobeaemcloud.com": 30,
+    "llycw.com": 2,
+    "federated-components.unex.lilly.com": 16,
+    "api.llycw.com": 1,
+    "cdn.auth0.com": 1,
+    "cscript-cdn-use.lilly.com": 7,
+    "publish-p153303-e1585425.adobeaemcloud.com": 4,
+    "ids-use.lilly.com": 2,
+    "ids-use.voucheraccess.com": 1,
+    "ids-use.campcaresportal.com": 1,
+    "ids-use.lillyoncologypipeline.com": 1,
+    "ids-use.tempoinsights.com": 1,
+    "ids-use.lillyoncology.com": 1,
+    "ids-use.lillypatientesign.com": 1,
+    "ids-use.startlilly.com": 1,
+    "ids-use.lilly360.com.br": 1,
+    "ids-use.lilly360.com": 1,
+    "ids-use.facultyresources.com": 1,
+    "ids-use.talkabouttrials.com": 1,
+    "ids-use.vsclinicaltrial.com": 1,
+    "ids-use.dialogforum-demenz.de": 1,
+    "ids-use.tap.lilly": 1,
+    "ids-use.akouosresonate.com": 1,
+    "ids-use.verzenio.com": 1,
+    "ids-use.lillyloxooncologypipeline.com": 1,
+    "ids-use.lillytempo.com": 1,
+    "ids-use.lillyoncologysupport.com": 1,
+    "ids-use.syrenis.com": 1,
+    "ids-use.reinforcinghope.info": 1,
+    "ids-use.otofclinicaltrial.com": 1,
+    "ids-use.lillyclinic.com.sg": 1,
+    "ids-use.lillycares.com": 1,
+    "ids-use.vervetrials.com": 1,
+    "ids-use.lillyrsvp.com": 1,
+    "ids-use.centralizedpaymentservices.com": 1,
+    "ids-use.customerprogramportal.com": 1,
+    "ids-use.lillyinvestigatorresearch.com": 1,
+    "ids-use.protomer.com": 1,
+    "ids-use.lrlscience.com": 1,
+    "ids-use.emgality-patient.jp": 1,
+    "assets.adobedtm.com": 8,
+    "cdn.jsdelivr.net": 1,
+    "cdn.signalfx.com": 2,
+    "fdl.lilly.com": 1,
+    "rum-ingest.us1.signalfx.com": 4
+   },
+   "thirdPartyHosts": [
+    "delivery-p137454-e1438138.adobeaemcloud.com",
+    "llycw.com",
+    "api.llycw.com",
+    "cdn.auth0.com",
+    "publish-p153303-e1585425.adobeaemcloud.com",
+    "ids-use.voucheraccess.com",
+    "ids-use.campcaresportal.com",
+    "ids-use.lillyoncologypipeline.com",
+    "ids-use.tempoinsights.com",
+    "ids-use.lillyoncology.com",
+    "ids-use.lillypatientesign.com",
+    "ids-use.startlilly.com",
+    "ids-use.lilly360.com.br",
+    "ids-use.lilly360.com",
+    "ids-use.facultyresources.com",
+    "ids-use.talkabouttrials.com",
+    "ids-use.vsclinicaltrial.com",
+    "ids-use.dialogforum-demenz.de",
+    "ids-use.tap.lilly",
+    "ids-use.akouosresonate.com",
+    "ids-use.verzenio.com",
+    "ids-use.lillyloxooncologypipeline.com",
+    "ids-use.lillytempo.com",
+    "ids-use.lillyoncologysupport.com",
+    "ids-use.syrenis.com",
+    "ids-use.reinforcinghope.info",
+    "ids-use.otofclinicaltrial.com",
+    "ids-use.lillyclinic.com.sg",
+    "ids-use.lillycares.com",
+    "ids-use.vervetrials.com",
+    "ids-use.lillyrsvp.com",
+    "ids-use.centralizedpaymentservices.com",
+    "ids-use.customerprogramportal.com",
+    "ids-use.lillyinvestigatorresearch.com",
+    "ids-use.protomer.com",
+    "ids-use.lrlscience.com",
+    "ids-use.emgality-patient.jp",
+    "assets.adobedtm.com",
+    "cdn.jsdelivr.net",
+    "cdn.signalfx.com",
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "scripts": [
+    "https://zepbound.lilly.com/eds/scripts/scripts.js",
+    "https://zepbound.lilly.com/eds/scripts/aem.js",
+    "https://zepbound.lilly.com/eds/utils/deviceUtils.js",
+    "https://zepbound.lilly.com/eds/utils/common.js",
+    "https://zepbound.lilly.com/eds/utils/isi.js",
+    "https://zepbound.lilly.com/eds/utils/pageLoadAnalytics.js",
+    "https://zepbound.lilly.com/eds/utils/rte.js",
+    "https://zepbound.lilly.com/eds/utils/css-sanitizer.js",
+    "https://zepbound.lilly.com/eds/scripts/delayed.js",
+    "https://zepbound.lilly.com/eds/scripts/auth.js",
+    "https://zepbound.lilly.com/eds/utils/federated-components/Interstitial.js",
+    "https://zepbound.lilly.com/eds/utils/isi-utils.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a674c7408b514e74",
+    "https://zepbound.lilly.com/eds/scripts/cookie.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card.js",
+    "https://llycw.com/public/syrenis-cookie-management.js",
+    "https://zepbound.lilly.com/platform-blocks/brand-card/brand-card.min.js",
+    "https://federated-components.unex.lilly.com/loader-bootstrap.js",
+    "https://federated-components.unex.lilly.com/unex-header-loader.js",
+    "https://federated-components.unex.lilly.com/unex-interstitials-loader.js",
+    "https://federated-components.unex.lilly.com/unex-footer-loader.js",
+    "https://federated-components.unex.lilly.com/env-config.js",
+    "https://federated-components.unex.lilly.com/component-loader.js",
+    "https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js",
+    "https://cscript-cdn-use.lilly.com/loader.js?1796827369771",
+    "https://cscript-cdn-use.lilly.com/versions/4/widget.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-utils.js",
+    "https://zepbound.lilly.com/eds/blocks/brand-card/brand-card-config.js",
+    "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/2ce35964cc79/main.js?ray=a674c7408b514e74",
+    "https://zepbound.lilly.com/eds/blocks/header/header.js",
+    "https://zepbound.lilly.com/eds/blocks/footer/footer.js",
+    "https://zepbound.lilly.com/eds/utils/cta.js",
+    "https://zepbound.lilly.com/eds/utils/class-parser.js",
+    "https://federated-components.unex.lilly.com/remoteEntry.js",
+    "https://federated-components.unex.lilly.com/511.js",
+    "https://zepbound.lilly.com/platform-blocks/header/header.min.js",
+    "https://zepbound.lilly.com/platform-blocks/footer/footer.min.js",
+    "https://zepbound.lilly.com/eds/scripts/dompurify.min.js",
+    "https://federated-components.unex.lilly.com/react-vendor.js",
+    "https://federated-components.unex.lilly.com/333.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider.js",
+    "https://federated-components.unex.lilly.com/369.js",
+    "https://federated-components.unex.lilly.com/HeaderWebComponent.js",
+    "https://federated-components.unex.lilly.com/InterstitialsWebComponent.js",
+    "https://federated-components.unex.lilly.com/654.js",
+    "https://federated-components.unex.lilly.com/FooterWebComponent.js",
+    "https://zepbound.lilly.com/platform-blocks/spacer-and-divider/spacer-and-divider.min.js",
+    "https://zepbound.lilly.com/eds/blocks/spacer-and-divider/spacer-and-divider-config.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component.js",
+    "https://zepbound.lilly.com/platform-blocks/text-component/text-component.min.js",
+    "https://zepbound.lilly.com/eds/blocks/text-component/text-component-config.js",
+    "https://zepbound.lilly.com/platform-blocks/utils/dom-utils.min.js",
+    "https://zepbound.lilly.com/eds/utils/base-config.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner.js",
+    "https://cscript-cdn-use.lilly.com/templates/Service/template.min.js",
+    "https://federated-components.unex.lilly.com/vendors.js",
+    "https://assets.adobedtm.com/d8c48e012a5d/593e64f33d11/launch-d1646507335a.min.js",
+    "https://zepbound.lilly.com/platform-blocks/promo-banner/promo-banner.min.js",
+    "https://zepbound.lilly.com/eds/blocks/promo-banner/promo-banner-config.js",
+    "https://cdn.signalfx.com/o11y-gdi-rum/v0.24.0/splunk-otel-web.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "zepbound.lilly.com",
+     "path": "/eds/site-config/configuration.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://zepbound.lilly.com/eds/site-config/configuration.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/widgetProfile/widgetProfile_8.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/widgetProfile/widgetProfile_8.json"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/{uuid}/V2/8_en-US.json",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://cscript-cdn-use.lilly.com/6476D512-4F79-450F-BBD3-B0EABC431A02/V2/8_en-US.json"
+    },
+    {
+     "method": "POST",
+     "host": "zepbound.lilly.com",
+     "path": "/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/{hash}",
+     "query": [],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c7408b514e74"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/Index",
+     "query": [
+      "accessKey",
+      "cookieCollectionId",
+      "domain",
+      "expiryDays",
+      "userProfile"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://ids-use.lilly.com/Home/Index"
+    },
+    {
+     "method": "GET",
+     "host": "ids-use.lilly.com",
+     "path": "/Home/CreateIdentifier",
+     "query": [
+      "accessKey",
+      "cassieGuid",
+      "expiryDays"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://ids-use.lilly.com/Home/CreateIdentifier"
+    },
+    {
+     "method": "GET",
+     "host": "cscript-cdn-use.lilly.com",
+     "path": "/templates/Service/index.min.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://cscript-cdn-use.lilly.com/templates/Service/index.min.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET api.llycw.com/locate",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getIsiByTypes;locale=en_us;isiTypes=zepbound:consume",
+    "GET ids-use.voucheraccess.com/Home/CreateIdentifier",
+    "GET ids-use.campcaresportal.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.tempoinsights.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncology.com/Home/CreateIdentifier",
+    "GET ids-use.lillypatientesign.com/Home/CreateIdentifier",
+    "GET ids-use.startlilly.com/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com.br/Home/CreateIdentifier",
+    "GET ids-use.lilly360.com/Home/CreateIdentifier",
+    "GET ids-use.facultyresources.com/Home/CreateIdentifier",
+    "GET ids-use.talkabouttrials.com/Home/CreateIdentifier",
+    "GET ids-use.vsclinicaltrial.com/Home/CreateIdentifier",
+    "GET ids-use.dialogforum-demenz.de/Home/CreateIdentifier",
+    "GET ids-use.tap.lilly/Home/CreateIdentifier",
+    "GET ids-use.akouosresonate.com/Home/CreateIdentifier",
+    "GET ids-use.verzenio.com/Home/CreateIdentifier",
+    "GET ids-use.lillyloxooncologypipeline.com/Home/CreateIdentifier",
+    "GET ids-use.lillytempo.com/Home/CreateIdentifier",
+    "GET ids-use.lillyoncologysupport.com/Home/CreateIdentifier",
+    "GET ids-use.syrenis.com/Home/CreateIdentifier",
+    "GET ids-use.reinforcinghope.info/Home/CreateIdentifier",
+    "GET ids-use.otofclinicaltrial.com/Home/CreateIdentifier",
+    "GET ids-use.lillyclinic.com.sg/Home/CreateIdentifier",
+    "GET ids-use.lillycares.com/Home/CreateIdentifier",
+    "GET ids-use.vervetrials.com/Home/CreateIdentifier",
+    "GET ids-use.lillyrsvp.com/Home/CreateIdentifier",
+    "GET ids-use.centralizedpaymentservices.com/Home/CreateIdentifier",
+    "GET ids-use.customerprogramportal.com/Home/CreateIdentifier",
+    "GET ids-use.lillyinvestigatorresearch.com/Home/CreateIdentifier",
+    "GET ids-use.protomer.com/Home/CreateIdentifier",
+    "GET ids-use.lrlscience.com/Home/CreateIdentifier",
+    "GET ids-use.emgality-patient.jp/Home/CreateIdentifier",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getHeaderFragmentV2;type=zepbound;variation=consumer",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getFooterByLocaleAndVariationV2;variation=footer-dtc",
+    "GET cdn.jsdelivr.net/npm/@phosphor-icons/core@2.1.1/assets/regular/arrow-right.svg",
+    "GET publish-p153303-e1585425.adobeaemcloud.com/graphql/execute.json/lilly/getAlertBannersForPageV2;pageName=weight;type=zepbou",
+    "POST rum-ingest.us1.signalfx.com/v1/rum",
+    "POST rum-ingest.us1.signalfx.com/v1/rumreplay"
+   ],
+   "postBodies": [
+    {
+     "url": "https://zepbound.lilly.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/2ce35964cc79/0.09608781416763534:1796822524:KdS985Stuo2IZrSAQOXgup4Ms3EZGPosqPA3EUDzR-g/a674c7408b514e74",
+     "body": "hh3KcTGN3f7FMr9JW2YxEfKi-53yZKAIhwrJz6NQ0On8n+Um9cQ$c58pazDv3IUC+pzEkVcqrZr+swdFxDcvL3s94EB8BiP9UTxPQDCAEqf5PjsZkA8GwFt4pToY2y1PiW6neUFRCbK570hxm+M3zjK6ZKavCUNVRraOtM-k+WkHMHXUjoXjA+Cp7kr3Q9s5hnupgRvqUMDytAszamc2k4rrN$JY6tPf2g+TE0YHv7-W4B+xkPO8PbXbwHwwuTNqna28Px$N5wuHQENrKk24AxbHEF3gimidLMcuHsanXHvOctGZNGYg926yigWaO8XU7iZMwr6sNZVR-ZEcYU8ZMGTUMLG-fGtU4AZCQ6XnNohNAVTugzhnQEXG1XCyFwN5-f07y7ksDrvMI00g"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"49e1b0d4a27d378dd258e3fa33ba7f50\",\"name\":\"longtask\",\"id\":\"07af121079a85ee6\",\"timestamp\":1796827372357900,\"duration\":72000,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/weight\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"6d44f3dd286fd9ddddcba99b8fd72ceb\",\"browser.instance.visibility_state\":\"visible\",\"component\":\"splunk-longtask\",\"longtask.name\":\"se"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"4bd479b64b04ce6a59aa04114330b84d\",\"parentId\":\"ec25b182d3694e22\",\"name\":\"resourceFetch\",\"id\":\"6d709949ba58dfa8\",\"timestamp\":1796827369764700,\"duration\":52600,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/weight\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"6d44f3dd286fd9ddddcba99b8fd72ceb\",\"browser.instance.visibility_state\":\"visible\",\"http.url\":\"ht"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rum?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": "[{\"traceId\":\"4bd479b64b04ce6a59aa04114330b84d\",\"parentId\":\"ec25b182d3694e22\",\"name\":\"resourceFetch\",\"id\":\"6bad0b19fee78218\",\"timestamp\":1796827372438900,\"duration\":101500,\"tags\":{\"location.href\":\"https://zepbound.lilly.com/weight\",\"environment\":\"prod\",\"deployment.environment\":\"prod\",\"splunk.rumSessionId\":\"6d44f3dd286fd9ddddcba99b8fd72ceb\",\"browser.instance.visibility_state\":\"visible\",\"http.url\":\"h"
+    },
+    {
+     "url": "https://rum-ingest.us1.signalfx.com/v1/rumreplay?auth=NX4MJfezNM47iWG-VY1X6Q",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 5572,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-publish-p153303-e1585425-adobeaem",
+   "class": "A",
+   "feature": "unknown third-party host publish-p153303-e1585425.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "publish-p153303-e1585425.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-llycw-com",
+   "class": "A",
+   "feature": "unknown third-party host llycw.com",
+   "hint": "inspect",
+   "evidence": [
+    "llycw.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-llycw-com",
+   "class": "A",
+   "feature": "unknown third-party host api.llycw.com",
+   "hint": "inspect",
+   "evidence": [
+    "api.llycw.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-tempoinsights-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.tempoinsights.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.tempoinsights.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-campcaresportal-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.campcaresportal.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.campcaresportal.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-voucheraccess-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.voucheraccess.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.voucheraccess.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncologypipeline-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncologypipeline.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyoncologypipeline.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillypatientesign-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillypatientesign.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillypatientesign.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-startlilly-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.startlilly.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.startlilly.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncology-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncology.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyoncology.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lilly360-com-br",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lilly360.com.br",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lilly360.com.br"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lilly360-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lilly360.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lilly360.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-verzenio-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.verzenio.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.verzenio.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillytempo-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillytempo.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillytempo.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyloxooncologypipeline",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyloxooncologypipeline.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyloxooncologypipeline.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-syrenis-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.syrenis.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.syrenis.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyoncologysupport-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyoncologysupport.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyoncologysupport.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-reinforcinghope-info",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.reinforcinghope.info",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.reinforcinghope.info"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lrlscience-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lrlscience.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lrlscience.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-tap-lilly",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.tap.lilly",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.tap.lilly"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-customerprogramportal-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.customerprogramportal.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.customerprogramportal.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-facultyresources-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.facultyresources.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.facultyresources.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-rum-ingest-us1-signalfx-com",
+   "class": "A",
+   "feature": "unknown third-party host rum-ingest.us1.signalfx.com",
+   "hint": "inspect",
+   "evidence": [
+    "rum-ingest.us1.signalfx.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-first-party-api-get-home-index",
+   "class": "A",
+   "feature": "first-party API GET /Home/Index",
+   "api": {
+    "method": "GET",
+    "path": "/Home/Index"
+   },
+   "hint": "api",
+   "evidence": [
+    "GET /Home/Index?accessKey,cookieCollectionId,domain,expiryDays,userProfile → 200"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyclinic-com-sg",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyclinic.com.sg",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyclinic.com.sg"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-vervetrials-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.vervetrials.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.vervetrials.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyrsvp-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyrsvp.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyrsvp.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillyinvestigatorresearch",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillyinvestigatorresearch.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillyinvestigatorresearch.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-protomer-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.protomer.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.protomer.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-centralizedpaymentservice",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.centralizedpaymentservices.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.centralizedpaymentservices.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-emgality-patient-jp",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.emgality-patient.jp",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.emgality-patient.jp"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-dialogforum-demenz-de",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.dialogforum-demenz.de",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.dialogforum-demenz.de"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-akouosresonate-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.akouosresonate.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.akouosresonate.com"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-reyvow-patient-jp",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.reyvow-patient.jp",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.reyvow-patient.jp"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-kaeyou-dm-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.kaeyou-dm.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.kaeyou-dm.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/support-resources"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-talkabouttrials-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.talkabouttrials.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.talkabouttrials.com"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-vsclinicaltrial-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.vsclinicaltrial.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.vsclinicaltrial.com"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-true-lilly",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.true.lilly",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.true.lilly"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/support-resources"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-lillycares-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.lillycares.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.lillycares.com"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/weight"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ids-use-otofclinicaltrial-com",
+   "class": "A",
+   "feature": "unknown third-party host ids-use.otofclinicaltrial.com",
+   "hint": "inspect",
+   "evidence": [
+    "ids-use.otofclinicaltrial.com"
+   ],
+   "pages": [
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-eds-site-config-configuration-js",
+   "class": "D",
+   "feature": "first-party data file GET /eds/site-config/configuration.json",
+   "api": {
+    "method": "GET",
+    "path": "/eds/site-config/configuration.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /eds/site-config/configuration.json → 200"
+   ],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-uuid-widgetprofile-widgetprofile",
+   "class": "D",
+   "feature": "first-party data file GET /{uuid}/widgetProfile/widgetProfile_8.json",
+   "api": {
+    "method": "GET",
+    "path": "/{uuid}/widgetProfile/widgetProfile_8.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /{uuid}/widgetProfile/widgetProfile_8.json → 200"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-eds-blocks-zepbound-guided-quiz-",
+   "class": "D",
+   "feature": "first-party data file GET /eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json",
+   "api": {
+    "method": "GET",
+    "path": "/eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /eds/blocks/zepbound-guided-quiz/guided-quiz-flow.json → 200"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-crmsignupform-no-action-js-wired-17-fields",
+   "class": "F",
+   "feature": "form \"crmSignUpForm\" → no action (JS-wired) (17 fields)",
+   "signature": [
+    "text:first-name",
+    "text:last-name",
+    "email:email",
+    "email:confirm-email",
+    "tel:phone",
+    "radio:zepboundPrescription",
+    "radio:zepboundPrescription",
+    "radio:zepboundPrescription",
+    "radio:zepInsurance",
+    "radio:zepInsurance",
+    "radio:zepInsurance",
+    "radio:zepInsurance"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:first-name,text:last-name,email:email,email:confirm-email,tel:phone,radio:zepboundPrescription,radio:zepboundPrescription,radio:zepboundPrescription,radio:zepInsurance,radio:zepInsurance,radio:zepInsurance,radio:zepInsurance"
+   ],
+   "pages": [
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-us-en-gb-en-us-us-en-us",
+   "class": "I18N",
+   "feature": "locale variants us,en-gb,en-us,us,en-us",
+   "hint": "locale",
+   "evidence": [
+    "https://www.akamai.com/us/en/multimedia/documents/akamai/akamai-privacy-statement.pdf",
+    "https://www.roczen.com/en-gb/privacy-policy",
+    "https://www.microsoft.com/en-us/privacy/privacystatement"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-us",
+   "class": "I18N",
+   "feature": "locale variants us",
+   "hint": "locale",
+   "evidence": [
+    "https://apps.apple.com/us/app/lilly-health/id6744534749"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-data-modal-bound-target-outside-dom-at-captu",
+   "class": "M",
+   "feature": "modal trigger data-modal-bound → target outside DOM at capture",
+   "hint": "modal",
+   "evidence": [
+    "https://zepbound.lilly.com/#"
+   ],
+   "pages": [
+    "/",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-cassie-overlay-back-button-chrome-only-butto",
+   "class": "M",
+   "feature": "modal trigger cassie-overlay-back-button (chrome only) → button:content",
+   "hint": "chrome-interaction",
+   "evidence": [],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-delivery-p137454-e1438138-adobeae",
+   "class": "T",
+   "feature": "unknown third-party host delivery-p137454-e1438138.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "delivery-p137454-e1438138.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cdn-signalfx-com",
+   "class": "T",
+   "feature": "unknown third-party host cdn.signalfx.com",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.signalfx.com"
+   ],
+   "pages": [
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "1×1"
+   ],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  },
+  {
+   "id": "x-auth-identity-provider",
+   "class": "X",
+   "feature": "auth: identity provider",
+   "role": "auth: identity provider",
+   "hint": "decided-out",
+   "evidence": [
+    "cdn.auth0.com"
+   ],
+   "pages": [
+    "/",
+    "/side-effects",
+    "/sleep-apnea",
+    "/support-resources",
+    "/weight"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 0,
+  "of": 5,
+  "endpoints": {},
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {}
+ }
+}

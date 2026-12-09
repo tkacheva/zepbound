@@ -16,3 +16,10 @@ helix-importer-ui
 .env
 .env.*
 # <<< stardust
+
+# Agent skills installed by `npx skills add adobe/skills` (restore with skills-lock.json)
+.agents/
+.claude/skills/
+
+# Captured source assets: keep local, review font licensing before publishing
+stardust/current/assets/fonts/

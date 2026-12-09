@@ -19,6 +19,9 @@
     ],
     "synthesizedInputs": []
   },
+  "flow": "replica",
+  "flowChosenAt": "2026-12-09T14:36:49Z",
+  "flowSource": "user-phrase",
   "site": {
     "originUrl": "https://zepbound.lilly.com",
     "deployUrl": null,
@@ -58,7 +61,7 @@
       "slug": "index",
       "url": "https://zepbound.lilly.com/",
       "title": "Zepbound® (tirzepatide) Injection for Adults with Obesity or OSA",
-      "type": null,
+      "type": "home",
       "status": "extracted",
       "history": [
         {
@@ -76,7 +79,7 @@
       "slug": "side-effects",
       "url": "https://zepbound.lilly.com/side-effects",
       "title": "Managing Possible Side Effects | Zepbound® (tirzepatide)",
-      "type": null,
+      "type": "side-effects-isi",
       "status": "extracted",
       "history": [
         {
@@ -94,7 +97,7 @@
       "slug": "sleep-apnea",
       "url": "https://zepbound.lilly.com/sleep-apnea",
       "title": "Zepbound® (tirzepatide) Injection for Adults with Obstructive Sleep Apnea",
-      "type": null,
+      "type": "treatment-how-it-works",
       "status": "extracted",
       "history": [
         {
@@ -112,7 +115,7 @@
       "slug": "support-resources",
       "url": "https://zepbound.lilly.com/support-resources",
       "title": "Resources, Support, Tips & Guides | Zepbound® (tirzepatide)",
-      "type": null,
+      "type": "savings-support",
       "status": "extracted",
       "history": [
         {
@@ -130,7 +133,7 @@
       "slug": "weight",
       "url": "https://zepbound.lilly.com/weight",
       "title": "Zepbound® (tirzepatide) for Weight Loss in Adults with Obesity",
-      "type": null,
+      "type": "treatment-how-it-works",
       "status": "extracted",
       "history": [
         {

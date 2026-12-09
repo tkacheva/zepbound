@@ -1,0 +1,34 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-09T14:41:02.990Z",
+    "mode": "bounded-saved-extraction-reuse"
+  },
+  "slugs": [
+    "index",
+    "side-effects",
+    "sleep-apnea",
+    "support-resources",
+    "weight"
+  ],
+  "breakpoints": [
+    1440,
+    360
+  ],
+  "dynamics": true,
+  "recrawl": false,
+  "sha256": {
+    "stardust/current/pages/index.json": "aaf62d314f5142d8f753d6b634c6d78e98faf5d97cc3edb92828bae0cc23d088",
+    "stardust/current/pages/index.html": "5aaf42d982c677331d9cbb7782e56026715c3535e81efe22c72f6e93debfd225",
+    "stardust/current/pages/side-effects.json": "f9dd4ce4c9b76dc77110078050f8d3491701f3c37b57fe136ef0c2feec1dcc7b",
+    "stardust/current/pages/side-effects.html": "a2aec440554cf3d41a2d0085ec9e6d12c634c21bebaefe6de430b355402ae45d",
+    "stardust/current/pages/sleep-apnea.json": "3c1d26790bd19736fabbbf2cf8908c8fca483c8909a15bf8331b26159f94ee6d",
+    "stardust/current/pages/sleep-apnea.html": "aae213285274640baf772119636a129de74a8842588b3150ad78c9d8effa011a",
+    "stardust/current/pages/support-resources.json": "5ef707a3692767ee95ae195132fa0d83e48aa02cde27d9df2c5a8a5f4f446a23",
+    "stardust/current/pages/support-resources.html": "8606e1da87567b577a7b0a25ddd019455929aa81962b2351a6e2c98e8f455967",
+    "stardust/current/pages/weight.json": "78b1c2cb3af4f26b99ea6fd5b1d2f0562917921e30895f4548faec4d18c85723",
+    "stardust/current/pages/weight.html": "0bc8ac96ef5fad0234cd900ee9782fca016f94bcc98287e16a4be6ed0559b908",
+    "stardust/current/_computed-styles.json": "0611ef06a68fbddb1a1a32eb1fa6b879c7a2c2730a1215be31cd030678871fbf",
+    "stardust/replica/sizing.json": "0bf29fa0a71981ecc02e28a95a2d6f8875ac0708bab50ebfe6b29045acdf3136"
+  }
+}

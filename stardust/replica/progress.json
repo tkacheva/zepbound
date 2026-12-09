@@ -1,0 +1,488 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-09T21:07:03.469Z",
+    "readArtifacts": [
+      "stardust/replica/saved-inputs.json",
+      "stardust/state.json",
+      "stardust/replica/spec/index-1440.json",
+      "stardust/replica/spec/index-360.json",
+      "stardust/.work/replica/bg/source-index.log",
+      "stardust/replica/offline-model.json",
+      "stardust/validation/offline/checks.json",
+      "stardust/validation/offline/cross-page-styles.json",
+      "stardust/validation/offline/paired-column-images.json"
+    ],
+    "mode": "offline-user-authorized-inference-not-measurement"
+  },
+  "status": "offline-prototypes-ready-ungated",
+  "phase": "recreate",
+  "blocker": null,
+  "sourceBlocker": {
+    "errorClass": "BotChallenge",
+    "reason": "On resume after the reported network change, the single visible non-stealth homepage access test was challenged again. No automatic reload or retry was performed. The missing 360px chrome inventory and remaining measurements were not attempted.",
+    "userDecision": "Test access once first with a single request. If it is blocked again, stop and tell me.",
+    "automaticRetriesAllowed": false,
+    "noGateVerdict": true
+  },
+  "scope": {
+    "pages": [
+      "index",
+      "side-effects",
+      "sleep-apnea",
+      "support-resources",
+      "weight"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "dynamics": true,
+    "recrawl": false,
+    "liveRequestsAllowed": false,
+    "mode": "offline-prototypes",
+    "mobileChrome": "inferred-not-measured"
+  },
+  "sourceEvidence": {
+    "index": {
+      "360": {
+        "spec": "stardust/replica/spec/index-360.json",
+        "chrome": null,
+        "status": "partial-chrome-blocked",
+        "chromeInference": "R-04; saved census, page spec and shadow-root copy; not a new measurement"
+      },
+      "1440": {
+        "spec": "stardust/replica/spec/index-1440.json",
+        "chrome": "stardust/replica/spec/index-1440-chrome.json",
+        "status": "measured"
+      }
+    },
+    "side-effects": {
+      "360": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/side-effects/360",
+        "fullBoxInventory": false
+      },
+      "1440": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/side-effects/1440",
+        "fullBoxInventory": false
+      }
+    },
+    "sleep-apnea": {
+      "360": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/sleep-apnea/360",
+        "fullBoxInventory": false
+      },
+      "1440": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/sleep-apnea/1440",
+        "fullBoxInventory": false
+      }
+    },
+    "support-resources": {
+      "360": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/support-resources/360",
+        "fullBoxInventory": false
+      },
+      "1440": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/support-resources/1440",
+        "fullBoxInventory": false
+      }
+    },
+    "weight": {
+      "360": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/weight/360",
+        "fullBoxInventory": false
+      },
+      "1440": {
+        "status": "saved-census-only",
+        "spec": null,
+        "census": "stardust/current/_computed-styles.json#pages/https://zepbound.lilly.com/weight/1440",
+        "fullBoxInventory": false
+      }
+    }
+  },
+  "types": {
+    "index": {
+      "pageType": "home",
+      "archetype": "index",
+      "status": "offline-prototype-local-checks-passed-ungated",
+      "breakpoints": {
+        "360": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "R-04: mobile header/footer inferred, not measured",
+            "1 saved image asset(s) unavailable; explicitly labeled fallback/placeholder"
+          ]
+        },
+        "1440": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity"
+          ]
+        }
+      },
+      "motion": {
+        "observed": null,
+        "status": "local-controls-tested-not-source-parity",
+        "implemented": [
+          "menu",
+          "native accordions",
+          "expandable full safety disclosure",
+          "available dialogs",
+          "resource audience tabs where present"
+        ],
+        "deferred": [
+          "quiz progression: disabled with visible explanation; source behavior unavailable",
+          "signup progression/submission: disabled as approved in R-03",
+          "external integrations: unactivated"
+        ]
+      },
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "preview": "http://127.0.0.1:8791/index-proposed.html",
+      "missingAssets": [
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ffd2d4fa-904e-426c-895a-78656d8738f5/as/ZEP_landing_hero_mobile.avif?assetname=ZEP_landing_hero_mobile.png",
+          "alt": "Zepbound KwikPen, Zepbound Vial and Zepbound Pen"
+        }
+      ]
+    },
+    "weight": {
+      "pageType": "treatment-how-it-works",
+      "archetype": "weight",
+      "status": "offline-prototype-local-checks-passed-ungated",
+      "breakpoints": {
+        "360": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory",
+            "R-04: mobile header/footer inferred, not measured"
+          ]
+        },
+        "1440": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory"
+          ]
+        }
+      },
+      "motion": {
+        "observed": null,
+        "status": "local-controls-tested-not-source-parity",
+        "implemented": [
+          "menu",
+          "native accordions",
+          "expandable full safety disclosure",
+          "available dialogs",
+          "resource audience tabs where present"
+        ],
+        "deferred": [
+          "quiz progression: disabled with visible explanation; source behavior unavailable",
+          "signup progression/submission: disabled as approved in R-03",
+          "external integrations: unactivated"
+        ]
+      },
+      "prototype": "stardust/prototypes/weight-proposed.html",
+      "preview": "http://127.0.0.1:8791/weight-proposed.html",
+      "missingAssets": []
+    },
+    "side-effects": {
+      "pageType": "side-effects-isi",
+      "archetype": "side-effects",
+      "status": "offline-prototype-local-checks-passed-ungated",
+      "breakpoints": {
+        "360": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory",
+            "R-04: mobile header/footer inferred, not measured",
+            "5 saved image asset(s) unavailable; explicitly labeled fallback/placeholder"
+          ]
+        },
+        "1440": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory",
+            "4 saved image asset(s) unavailable; explicitly labeled fallback/placeholder"
+          ]
+        }
+      },
+      "motion": {
+        "observed": null,
+        "status": "local-controls-tested-not-source-parity",
+        "implemented": [
+          "menu",
+          "native accordions",
+          "expandable full safety disclosure",
+          "available dialogs",
+          "resource audience tabs where present"
+        ],
+        "deferred": [
+          "quiz progression: disabled with visible explanation; source behavior unavailable",
+          "signup progression/submission: disabled as approved in R-03",
+          "external integrations: unactivated"
+        ]
+      },
+      "prototype": "stardust/prototypes/side-effects-proposed.html",
+      "preview": "http://127.0.0.1:8791/side-effects-proposed.html",
+      "missingAssets": [
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:72b06246-3e9d-49a3-8704-1029705fcb54/as/mobile_0004_side-effects.avif?assetname=mobile_0004_side-effects.png",
+          "alt": "woman putting on lipstick looking in the mirror"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2c91fdc3-21f6-4c5e-8fce-28d07bb8ffd8/as/icon_smaller_meals.avif?assetname=icon_smaller_meals.png&originalImageWidth=354&originalImageHeight=393",
+          "alt": "Eating smaller meals icon"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9d3a426c-2bb0-46be-a840-dbb5d3ea208d/as/icon_full_stomach.avif?assetname=icon_full_stomach.png&originalImageWidth=392&originalImageHeight=398",
+          "alt": "Stomach icon with a checkmark"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d9c79a44-73da-439a-9fc6-6130b2611986/as/icon_no_fatty_food.avif?assetname=icon_no_fatty_food.png&originalImageWidth=445&originalImageHeight=444",
+          "alt": "Avoid Fatty foods icon"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7eb1654c-9844-4ba8-9214-ee3bcbe5ce7a/as/icon_bland_food.avif?assetname=icon_bland_food.png&originalImageWidth=394&originalImageHeight=351",
+          "alt": "Bland Foods Icon"
+        }
+      ]
+    },
+    "support-resources": {
+      "pageType": "savings-support",
+      "archetype": "support-resources",
+      "status": "offline-prototype-local-checks-passed-ungated",
+      "breakpoints": {
+        "360": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory",
+            "R-04: mobile header/footer inferred, not measured",
+            "1 saved image asset(s) unavailable; explicitly labeled fallback/placeholder"
+          ]
+        },
+        "1440": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory"
+          ]
+        }
+      },
+      "motion": {
+        "observed": null,
+        "status": "local-controls-tested-not-source-parity",
+        "implemented": [
+          "menu",
+          "native accordions",
+          "expandable full safety disclosure",
+          "available dialogs",
+          "resource audience tabs where present"
+        ],
+        "deferred": [
+          "quiz progression: disabled with visible explanation; source behavior unavailable",
+          "signup progression/submission: disabled as approved in R-03",
+          "external integrations: unactivated"
+        ]
+      },
+      "prototype": "stardust/prototypes/support-resources-proposed.html",
+      "preview": "http://127.0.0.1:8791/support-resources-proposed.html",
+      "missingAssets": [
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:68b8f51a-c625-4d61-9678-87212a20dee6/as/Mobilev2_0003_SUpport.avif?assetname=Mobilev2_0003_SUpport.png",
+          "alt": "woman lying in a chair smiling"
+        }
+      ]
+    }
+  },
+  "siblings": {
+    "sleep-apnea": {
+      "archetype": "weight",
+      "status": "offline-prototype-local-checks-passed-ungated",
+      "prototype": "stardust/prototypes/sleep-apnea-proposed.html",
+      "preview": "http://127.0.0.1:8791/sleep-apnea-proposed.html",
+      "missingAssets": [
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5d548414-0108-430f-8946-3d730287c02e/as/Homepage_Hero_Mobile_RT.avif?assetname=Homepage_Hero_Mobile_RT.png",
+          "alt": "Man sitting in a brown chair with a beige sweater"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d9d6d0ad-7812-43ca-9c59-b4df09f48abb/as/Homepage_Callout_ShaqStory_Mobile_RT.avif?assetname=Homepage_Callout_ShaqStory_Mobile_RT.png",
+          "alt": "Mobile photo-banner artwork"
+        },
+        {
+          "source": "https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ca6403be-dfb5-4057-8e94-0f8bec017e95/as/OSA_WT_Global_CTA_Mobile_v2.avif?assetname=OSA_WT_Global_CTA_Mobile_v2.png",
+          "alt": "Mobile photo-banner artwork"
+        }
+      ],
+      "breakpoints": {
+        "360": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory",
+            "R-04: mobile header/footer inferred, not measured",
+            "3 saved image asset(s) unavailable; explicitly labeled fallback/placeholder"
+          ]
+        },
+        "1440": {
+          "status": "ungated",
+          "iterations": 0,
+          "result": null,
+          "localChecks": "passed",
+          "localEvidence": "stardust/validation/offline/checks.json",
+          "residuals": [
+            "R-01: Arial substitute",
+            "R-02: visible demo notice",
+            "No live source-fidelity gate or source-observed interaction parity",
+            "Saved census and screenshot only; no full source box inventory"
+          ]
+        }
+      },
+      "motion": {
+        "observed": null,
+        "status": "local-controls-tested-not-source-parity",
+        "implemented": [
+          "menu",
+          "native accordions",
+          "expandable full safety disclosure",
+          "available dialogs",
+          "resource audience tabs where present"
+        ],
+        "deferred": [
+          "quiz progression: disabled with visible explanation; source behavior unavailable",
+          "signup progression/submission: disabled as approved in R-03",
+          "external integrations: unactivated"
+        ]
+      }
+    }
+  },
+  "safeguards": {
+    "savedInputsVerifiedUnchanged": true,
+    "capturedFontsServed": false,
+    "prototypeAuthored": true,
+    "sourceFidelityGateRounds": 0,
+    "pushed": false,
+    "deployedToDa": false,
+    "publishedLive": false,
+    "newSourceRequests": 0
+  },
+  "lastAccessTest": {
+    "initialResult": "blocked",
+    "programmaticNavigations": 1,
+    "automaticRetries": 0,
+    "mode": "visible-headed",
+    "automationHiding": false,
+    "customUserAgentSupplied": false,
+    "manualWindowWaitMinutes": 15,
+    "measurementAttempted": false
+  },
+  "next": "Review the local offline prototypes. All five pages at 1440/360 remain ungated. Do not retry the source, push, deploy to DA or publish without explicit authorization.",
+  "sourceFidelity": {
+    "status": "ungated",
+    "reason": "User explicitly prohibited further source requests",
+    "pages": [
+      "index",
+      "side-effects",
+      "sleep-apnea",
+      "support-resources",
+      "weight"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "iterations": 0,
+    "metrics": null
+  },
+  "localValidation": {
+    "evidence": "stardust/validation/offline/checks.json",
+    "pageWidthChecks": 10,
+    "stylingEvidence": "stardust/validation/offline/cross-page-styles.json",
+    "stylingPageWidthChecks": 20,
+    "pairedImageEvidence": "stardust/validation/offline/paired-column-images.json",
+    "pairedImageComparisons": 15,
+    "safetyCopy": "verbatim-and-in-order",
+    "savedInputs": "12 hashes unchanged",
+    "outboundRequestsAttempted": 0,
+    "capturedFontsLoaded": 0
+  },
+  "delivery": {
+    "localPreviewOnly": true,
+    "daHandoff": "not-started-no-authorization",
+    "push": false,
+    "publish": false
+  }
+}

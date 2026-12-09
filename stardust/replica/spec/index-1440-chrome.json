@@ -1,0 +1,87 @@
+{
+  "live": "https://zepbound.lilly.com/",
+  "width": 1440,
+  "probe": 3,
+  "liveCache": "stardust/replica/gates/index-1440/chrome-live.json",
+  "probedAt": "2026-12-09T16:25:13.657Z",
+  "regions": {
+    "header": {
+      "found": true,
+      "sel": "body > header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 56
+      },
+      "position": "static",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "backgroundImage": "none",
+      "atoms": [],
+      "names": [],
+      "notShown": {},
+      "icons": [],
+      "bgIcons": [],
+      "triggers": [],
+      "resolved": {
+        "how": "outermost <header>",
+        "hint": "header.header-wrapper",
+        "selector": "body > header",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 56
+        },
+        "rejected": []
+      },
+      "counts": {
+        "visible": 0,
+        "hiddenName": 0,
+        "attrName": 0,
+        "notAtRest": 0,
+        "icons": 0
+      },
+      "links": []
+    },
+    "footer": {
+      "found": true,
+      "sel": "body > footer",
+      "rect": {
+        "x": 0,
+        "y": 5660,
+        "w": 1440,
+        "h": 1301
+      },
+      "position": "static",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "backgroundImage": "none",
+      "atoms": [],
+      "names": [],
+      "notShown": {},
+      "icons": [],
+      "bgIcons": [],
+      "triggers": [],
+      "resolved": {
+        "how": "outermost <footer>",
+        "hint": "footer.footer-wrapper",
+        "selector": "body > footer",
+        "box": {
+          "x": 0,
+          "y": 5660,
+          "w": 1440,
+          "h": 1301
+        },
+        "rejected": []
+      },
+      "counts": {
+        "visible": 0,
+        "hiddenName": 0,
+        "attrName": 0,
+        "notAtRest": 0,
+        "icons": 0
+      },
+      "links": []
+    }
+  }
+}

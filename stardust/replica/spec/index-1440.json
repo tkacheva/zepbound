@@ -1,0 +1,461 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-09T16:24:21.687Z",
+  "url": "https://zepbound.lilly.com/",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://zepbound.lilly.com/",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 6961,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome-window"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Ringside, \"Ringside Fallback\", \"Ringside Android Fallback\", sans-serif",
+    "n": 104
+   },
+   {
+    "stack": "\"Ringside Extra Wide\", \"Ringside Extra Wide Fallback\", \"Ringside Extra Wide Android Fallback\", sans-serif",
+    "n": 3
+   },
+   {
+    "stack": "\"Ringside Extra Wide\", sans-serif",
+    "n": 1
+   }
+  ],
+  "loadedFaces": [
+   "Ringside 100 600 normal",
+   "Ringside 100 600 italic",
+   "Ringside 700 900 normal",
+   "Ringside Extra Wide 100 600 normal",
+   "Ringside Extra Wide 700 900 normal",
+   "Ringside Fallback 100 600 normal",
+   "Ringside Fallback 100 600 italic",
+   "Ringside Fallback 700 900 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Ringside",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 50,
+    "roles": {
+     "p": 2,
+     "link": 48
+    },
+    "sample": "CMAT-28470 08/2026 © Lilly USA, LLC 2026. All rights reserved."
+   },
+   {
+    "key": "20/24 400 Ringside",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "link": 12,
+     "p": 1
+    },
+    "sample": "Skip To Main Content"
+   },
+   {
+    "key": "20/30 400 Ringside",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "p": 8,
+     "li": 2
+    },
+    "sample": "Zepbound® (ZEHP-bownd) is an injectable prescription medicine used with a reduc…"
+   },
+   {
+    "key": "24/31.92 900 Ringside",
+    "fontSize": 24,
+    "lineHeight": 31.92,
+    "fontWeight": "900",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h2": 8
+    },
+    "sample": "Conditions"
+   },
+   {
+    "key": "24/31.92 400 Ringside",
+    "fontSize": 24,
+    "lineHeight": 31.92,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 4,
+     "div": 1
+    },
+    "sample": "Discover once-weekly Zepbound injection. 2.5 mg is starting dose and is not an …"
+   },
+   {
+    "key": "32/38.08 400 Ringside",
+    "fontSize": 32,
+    "lineHeight": 38.08,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h6": 4
+    },
+    "sample": "What is Zepbound?"
+   },
+   {
+    "key": "48/58.08 900 Ringside",
+    "fontSize": 48,
+    "lineHeight": 58.08,
+    "fontWeight": "900",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Getting to know Zepbound"
+   },
+   {
+    "key": "14/22 400 Ringside",
+    "fontSize": 14,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "The content on this page is intended for consumers or healthcare professionals …"
+   },
+   {
+    "key": "32/38.08 900 Ringside",
+    "fontSize": 32,
+    "lineHeight": 38.08,
+    "fontWeight": "900",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Weight Management"
+   },
+   {
+    "key": "20/30 900 Ringside",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "900",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "Select Safety Information"
+   },
+   {
+    "key": "20/28 400 Ringside Extra Wide",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Ringside Extra Wide",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "FIND CARE"
+   },
+   {
+    "key": "14/20 400 Ringside",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "span": 1,
+     "link": 1
+    },
+    "sample": "Medicare GLP-1 Bridge program is available."
+   },
+   {
+    "key": "60/66 900 Ringside Extra Wide",
+    "fontSize": 60,
+    "lineHeight": 66,
+    "fontWeight": "900",
+    "fontFamily": "Ringside Extra Wide",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Start your journey with Zepbound®(tirzepatide) injection"
+   },
+   {
+    "key": "48/51.84 900 Ringside",
+    "fontSize": 48,
+    "lineHeight": 51.84,
+    "fontWeight": "900",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Ways to save on Zepbound"
+   },
+   {
+    "key": "14/18.06 400 Ringside Extra Wide",
+    "fontSize": 14,
+    "lineHeight": 18.06,
+    "fontWeight": "400",
+    "fontFamily": "Ringside Extra Wide",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "WHAT IS ZEPBOUND?"
+   },
+   {
+    "key": "14/20.02 400 Ringside",
+    "fontSize": 14,
+    "lineHeight": 20.02,
+    "fontWeight": "400",
+    "fontFamily": "Ringside",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "2.5 mg is the starting dose and is not an approved maintenance dose"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 68
+   },
+   {
+    "color": "rgb(13, 41, 67)",
+    "n": 27
+   },
+   {
+    "color": "rgb(0, 27, 51)",
+    "n": 9
+   },
+   {
+    "color": "rgb(38, 126, 16)",
+    "n": 2
+   },
+   {
+    "color": "rgb(211, 23, 16)",
+    "n": 1
+   },
+   {
+    "color": "rgb(25, 25, 25)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 64,
+   "right": 64,
+   "content": 1312,
+   "leftCommon": {
+    "x": 176,
+    "n": 24
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":56,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.header-wrapper","firstText":"Skip To Main Content"},
+  {"i":1,"region":"main","y":56,"h":906,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.section-block___viewblock","firstText":"Start your journey with Zepbound®(tirzepatide) injection"},
+  {"i":2,"region":"main","y":962,"h":1605,"background":"rgb(228, 248, 205)","paddingTop":64,"paddingBottom":64,"selectorHint":"div#highlights.section.section-block___viewblock","firstText":"Getting to know Zepbound"},
+  {"i":3,"region":"main","y":2567,"h":310,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"div.section.section-block___viewblock","firstText":"WHAT IS ZEPBOUND?"},
+  {"i":4,"region":"main","y":2877,"h":600,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.two-col-50-50","firstText":"Weight Management"},
+  {"i":5,"region":"main","y":3477,"h":676,"background":"image(green_gradient_bg.avif)","paddingTop":64,"paddingBottom":64,"selectorHint":"div#checkyourcoverage.section.two-col-50-50","firstText":"2.5 mg is the starting dose and is not an approved maintena…"},
+  {"i":6,"region":"main","y":4153,"h":325,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"div.section.section-block___viewblock","firstText":"Tools and tips to help guide your journey"},
+  {"i":7,"region":"main","y":4478,"h":1060,"background":"none","paddingTop":64,"paddingBottom":64,"selectorHint":"div#find-care.section.two-col-50-50","firstText":"FIND CARE"},
+  {"i":8,"region":"main","y":5538,"h":98,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.section-block___viewblock","firstText":"CMAT-28470 08/2026 © Lilly USA, LLC 2026. All rights reserv…"},
+  {"i":9,"region":"main","y":5636,"h":24,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.section-block___viewblock","firstText":"zepbound-guided-quiz"},
+  {"i":10,"region":"footer","y":5660,"h":1301,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer-wrapper","firstText":"Conditions"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Skip To Main Content","x":-233,"y":-46,"w":235,"h":48,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"#main","scroll":"fixed 2"},
+  {"section":0,"region":"header","kind":"text","tag":"span","role":null,"text":"Medicare GLP-1 Bridge program is available.","x":64,"y":20,"w":280,"h":17,"fontFamily":"Ringside","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Learn more","x":344,"y":20,"w":72,"h":17,"fontFamily":"Ringside","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(211, 23, 16)","lines":1,"href":"https://www.lilly.com/lillydirect/medicare?utm_source=zepbound-website-banner&utm_medium=referral&utm_campaign=cy26_cmh-dtc-zepbound_traffic_clicks&utm_content=&utm_term="},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1352,"y":16,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Visit Lilly.com","x":88,"y":137,"w":76,"h":40,"fit":"fill","shape":{"pos":"50% 50%","r":"32px","by":[329,72]},"natural":[284,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:102c45fa-aa6c-4513-9c1c-e6c681a460d7","href":"https://lilly.com/?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect","scroll":"fixed 120"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":null,"text":"Visit zepbound","x":180,"y":137,"w":149,"h":40,"fit":"fill","shape":{"pos":"50% 50%","r":"32px","by":[329,72]},"natural":[155,47],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:1bd255d2-645e-4c47-8d86-b08c2228dbd8","scroll":"fixed 120"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":345,"y":145,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%","r":"32px","by":[329,72]},"scroll":"fixed 120"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"","x":1311,"y":144,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%","r":"32px","by":[106,72]},"scroll":"fixed 120"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Zepbound KwikPen, Zepbound Vial and Zepbound Pen","x":0,"y":0,"w":1440,"h":900,"fit":"cover","shape":{"pos":"50% 0%"},"natural":[1920,1080],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:aa9e9e3e-67cd-426b-93c4-860713cae569/as/ZEP_landing_hero_desktop.avif?assetname=ZEP_landing_hero_desktop.png&width=2048&f…","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Start your journey with Zepbound®(tirzepatide) injection","x":72,"y":248,"w":606,"h":264,"fontFamily":"Ringside Extra Wide","fontSize":60,"lineHeight":66,"fontWeight":"900","letterSpacing":-1.5,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Discover once-weekly Zepbound injection. 2.5 mg is starting dose and is not an …","x":72,"y":584,"w":606,"h":128,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Find my next step","x":72,"y":744,"w":239,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":270,"y":761,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"#"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Getting to know Zepbound","x":176,"y":1066,"w":1088,"h":58,"fontFamily":"Ringside","fontSize":48,"lineHeight":58.08,"fontWeight":"900","letterSpacing":-0.96,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"h6","text":"What is Zepbound?","x":176,"y":1222,"w":643,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"400","letterSpacing":-0.64,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1232,"y":1222,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Zepbound® (ZEHP-bownd) is an injectable prescription medicine used with a reduc…","x":176,"y":1292,"w":1088,"h":60,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Obesity, or some adults with overweight who also have weight-related medical pr…","x":202,"y":1352,"w":1062,"h":60,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Moderate-to-severe obstructive sleep apnea (OSA) and obesity to improve their O…","x":202,"y":1424,"w":1062,"h":30,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Zepbound contains tirzepatide and should not be used with other tirzepatide-con…","x":176,"y":1494,"w":1088,"h":100,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Select Safety Information","x":176,"y":1594,"w":1088,"h":70,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Warning: Tell your healthcare provider if you get a lump or swelling in your ne…","x":176,"y":1664,"w":1088,"h":250,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":7},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Weight Management","x":176,"y":1938,"w":268,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":1,"href":"https://zepbound.lilly.com/weight"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":403,"y":1955,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/weight"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Obstructive Sleep Apnea","x":176,"y":2012,"w":303,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 27, 51)","lines":1,"href":"https://zepbound.lilly.com/sleep-apnea"},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":438,"y":2029,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/sleep-apnea"},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"h6","text":"Could it be right for me?","x":176,"y":2128,"w":643,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"400","letterSpacing":-0.64,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1232,"y":2128,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"h6","text":"How much does it cost?","x":176,"y":2264,"w":643,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"400","letterSpacing":-0.64,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1232,"y":2264,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"main","kind":"control","tag":"span","role":"h6","text":"How do I get it?","x":176,"y":2400,"w":628,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"400","letterSpacing":-0.64,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":"button","text":"","x":1232,"y":2400,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"WHAT IS ZEPBOUND?","x":176,"y":2631,"w":184,"h":18,"fontFamily":"Ringside Extra Wide","fontSize":14,"lineHeight":18.06,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Zepbound is an injectable prescription medicine that may help adults with:","x":176,"y":2697,"w":1088,"h":116,"fontFamily":"Ringside","fontSize":48,"lineHeight":58.08,"fontWeight":"900","letterSpacing":-0.96,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":2},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Person arms spread icon","x":176,"y":2877,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7112dc89-8927-43b4-ba88-5521f70b90ae/renditions/original/as/PersonArmsSpread.svg?assetname=PersonArmsSpread.svg&originalI…"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Weight Management","x":176,"y":2941,"w":528,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"For adults with obesity or some adults with overweight who also have weight-rel…","x":176,"y":3003,"w":528,"h":150,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":5},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Zepbound contains tirzepatide and should not be used with other tirzepatide-con…","x":176,"y":3177,"w":528,"h":120,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":4},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Weight Management","x":176,"y":3337,"w":268,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://zepbound.lilly.com/weight"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":403,"y":3354,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/weight"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"moon and stars icon","x":736,"y":2877,"w":48,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[40,40],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0ece73b5-5dfd-4803-8a5c-4e4375f16dae/renditions/original/as/MoonStars.svg?assetname=MoonStars.svg&originalImageWidth=40&o…"},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Obstructive Sleep Apnea","x":736,"y":2941,"w":528,"h":38,"fontFamily":"Ringside","fontSize":32,"lineHeight":38.08,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"For adults with moderate-to-severe obstructive sleep apnea (OSA) and obesity, Z…","x":736,"y":3003,"w":528,"h":120,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":4},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Zepbound contains tirzepatide and should not be used with other tirzepatide-con…","x":736,"y":3147,"w":528,"h":120,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":4},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Obstructive Sleep Apnea","x":736,"y":3307,"w":303,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://zepbound.lilly.com/sleep-apnea"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":998,"y":3324,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/sleep-apnea"},
+  {"section":5,"region":"main","kind":"image","tag":"picture","role":null,"text":"Zepbound KwikPen, Zepbound Vial and Zepbound Pen","x":176,"y":3541,"w":528,"h":528,"fit":"cover","shape":{"pos":"50% 50%","r":"48px"},"natural":[1200,1200],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:faa1bee4-6655-4b6e-ab55-1a5648eaed4a/as/PMC-AV-104245_v2.avif?assetname=PMC-AV-104245_v2.png&originalImageWidth=1600&orig…"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"2.5 mg is the starting dose and is not an approved maintenance dose","x":224,"y":4069,"w":433,"h":20,"fontFamily":"Ringside","fontSize":14,"lineHeight":20.02,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(13, 41, 67)","lines":1},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Ways to save on Zepbound","x":736,"y":3581,"w":528,"h":104,"fontFamily":"Ringside","fontSize":48,"lineHeight":51.84,"fontWeight":"900","letterSpacing":-0.48,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":2},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"Check your coverage and find savings options that work for you, regardless of i…","x":736,"y":3709,"w":528,"h":64,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":2},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Check your coverage","x":736,"y":3812,"w":265,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://zepbound.lilly.com/insurance-check"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":960,"y":3829,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/insurance-check"},
+  {"section":5,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore ways to save","x":736,"y":3886,"w":266,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://zepbound.lilly.com/savings"},
+  {"section":5,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":961,"y":3903,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/savings"},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Tools and tips to help guide your journey","x":176,"y":4217,"w":876,"h":58,"fontFamily":"Ringside","fontSize":48,"lineHeight":58.08,"fontWeight":"900","letterSpacing":-0.96,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"div","role":null,"text":"Get tools, insights, and guidance that may help throughout your Zepbound journe…","x":176,"y":4299,"w":892,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":1},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore all resources","x":176,"y":4363,"w":266,"h":51,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(38, 126, 16)","lines":1,"href":"https://zepbound.lilly.com/support-resources"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":400,"y":4380,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://zepbound.lilly.com/support-resources"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"Healthcare provider in a white coat with a stethoscope, smiling and looking off…","x":176,"y":4542,"w":528,"h":396,"fit":"cover","shape":{"pos":"50% 50%","r":"24px"},"natural":[1200,800],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:c2729144-29e5-4505-bae8-f091613ba91b/as/LILL_A927666_RGB.avif?assetname=LILL_A927666_RGB.png&width=1200&format=webply"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"FIND CARE","x":176,"y":4962,"w":132,"h":28,"fontFamily":"Ringside Extra Wide","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Getting the care you need can be quick and accessible","x":176,"y":5040,"w":528,"h":64,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Explore speed, convenience, and access to focused care with independent telehea…","x":176,"y":5128,"w":528,"h":60,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":2},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Discover Options","x":176,"y":5228,"w":233,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.lilly.com/conditions/obesity?utm_source=zepbound_consumer_homepage&utm_medium=backlink&utm_campaign=cy26_cmh-dtc-zepbound_traffic_clicks&utm_content=CMAT-28470&utm_term=#4"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":368,"y":5245,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://www.lilly.com/conditions/obesity?utm_source=zepbound_consumer_homepage&utm_medium=backlink&utm_campaign=cy26_cmh-dtc-zepbound_traffic_clicks&utm_content=CMAT-28470&utm_term=#4"},
+  {"section":7,"region":"main","kind":"image","tag":"picture","role":null,"text":"Woman relaxing on a teal sofa at home, smiling while looking at her smartphone.","x":736,"y":4542,"w":528,"h":396,"fit":"cover","shape":{"pos":"50% 50%","r":"24px"},"natural":[1200,675],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8f615915-856e-458f-98e7-f342793e2289/as/LILL_A928255_RGB.avif?assetname=LILL_A928255_RGB.png&width=1200&format=webply"},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"THE LILLY HEALTHTM APP","x":736,"y":4962,"w":307,"h":28,"fontFamily":"Ringside Extra Wide","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(13, 41, 67)","lines":1},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"A no-cost companion to support you on your journey with Zepbound","x":736,"y":5040,"w":528,"h":64,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":2},
+  {"section":7,"region":"main","kind":"text","tag":"p","role":null,"text":"Explore personalized information, education, and insights to help you feel supp…","x":736,"y":5128,"w":528,"h":240,"fontFamily":"Ringside","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":7},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Install app (iOS)","x":736,"y":5392,"w":225,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://apps.apple.com/us/app/lilly-health/id6744534749"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":920,"y":5409,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://apps.apple.com/us/app/lilly-health/id6744534749"},
+  {"section":7,"region":"main","kind":"control","tag":"a","role":"link","text":"Install app (Android)","x":985,"y":5392,"w":264,"h":50,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://play.google.com/store/apps/details?id=com.lilly.android.lillyhealth&hl=en_US"},
+  {"section":7,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1208,"y":5409,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[25,24],"src":"https://zepbound.lilly.com/eds/assets/icons/black-arrow.svg","href":"https://play.google.com/store/apps/details?id=com.lilly.android.lillyhealth&hl=en_US"},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"CMAT-28470 08/2026 © Lilly USA, LLC 2026. All rights reserved.","x":64,"y":5612,"w":1312,"h":24,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"© Lilly USA, LLC 2026. All rights reserved.","x":244,"y":5614,"w":308,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(38, 126, 16)","lines":1,"href":"https://lillyhub.com/legal/lillyusa/english/copyright.html"},
+  {"section":9,"region":"main","kind":"text","tag":"p","role":null,"text":"zepbound-guided-quiz","x":64,"y":5636,"w":1312,"h":24,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(13, 41, 67)","lines":1},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"Footer Logo","x":64,"y":5756,"w":304,"h":138,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[244,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:40412c8f-3316-4b39-8a76-f50161c415cb","href":"/"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Conditions","x":496,"y":5756,"w":125,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alzheimer’s disease","x":496,"y":5814,"w":144,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/alzheimers-disease?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Autoimmune","x":496,"y":5842,"w":94,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/autoimmune?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cancer","x":496,"y":5870,"w":52,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/cancer?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Dermatology","x":496,"y":5898,"w":93,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/dermatology?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Diabetes","x":496,"y":5926,"w":64,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/diabetes?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Lipoprotein(a)","x":496,"y":5954,"w":104,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/lipoprotein-a?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Migraine","x":496,"y":5982,"w":63,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/migraine?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Obesity","x":496,"y":6010,"w":56,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/obesity?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sleep apnea","x":496,"y":6038,"w":88,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/conditions/sleep-apnea?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Care","x":716,"y":5756,"w":53,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Telehealth","x":716,"y":5814,"w":76,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/find-care/telehealth?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"In-person care","x":716,"y":5842,"w":105,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/find-care/in-person-care?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Health checks","x":716,"y":5870,"w":102,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/find-care/health-check?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"LillyDirect®","x":936,"y":5756,"w":133,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Available medicines","x":936,"y":5814,"w":144,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect#availablemedicines"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Prescription support","x":936,"y":5842,"w":149,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect/rx-support?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"LillyDirect FAQs","x":936,"y":5870,"w":117,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect/faq?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"For providers","x":936,"y":5898,"w":95,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect/hcp?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Provider FAQs","x":936,"y":5926,"w":104,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect/hcp/faq?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Science","x":1156,"y":5756,"w":91,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Clinical trials","x":1156,"y":5814,"w":94,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/science/clinical-trials?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Research & development","x":1156,"y":5842,"w":181,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/science/research-development?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Clinical development pipeline","x":1156,"y":5870,"w":151,"h":44,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2,"href":"https://lilly.com/science/research-development/pipeline?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Partners","x":1156,"y":5922,"w":63,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/science/partners?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Subsidiaries","x":1156,"y":5950,"w":90,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/science/subsidiaries?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Medicines","x":496,"y":6108,"w":118,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Our medicines","x":496,"y":6166,"w":105,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/medicines/current?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Safety","x":496,"y":6194,"w":47,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/medicines/safety?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Report a Lilly product concern","x":496,"y":6222,"w":119,"h":44,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2,"href":"https://lilly.com/medicines/report-product-concern?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Access & affordability resources","x":496,"y":6274,"w":159,"h":44,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2,"href":"https://lilly.com/medicines/access-affordability-resources?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"About us","x":716,"y":6108,"w":103,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Our history","x":716,"y":6166,"w":81,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/about/history?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Leadership","x":716,"y":6194,"w":80,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/about/leadership?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers","x":716,"y":6222,"w":56,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://careers.lilly.com/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Suppliers","x":716,"y":6250,"w":69,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/suppliers?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":716,"y":6278,"w":79,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/about/contact?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"News and stories","x":936,"y":6108,"w":188,"h":64,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Press releases","x":936,"y":6197,"w":104,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/news/press-releases?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Stories","x":936,"y":6225,"w":52,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/news/stories?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Media","x":936,"y":6253,"w":45,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/news/media?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Investors","x":936,"y":6281,"w":67,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://investor.lilly.com/"},
+  {"section":10,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"For providers","x":1156,"y":6108,"w":152,"h":32,"fontFamily":"Ringside","fontSize":24,"lineHeight":31.92,"fontWeight":"900","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"LillyDirect® for providers","x":1156,"y":6166,"w":178,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/lillydirect/hcp?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"LillyDirect® provider FAQs","x":1156,"y":6194,"w":146,"h":44,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2,"href":"https://lilly.com/lillydirect/hcp/faq?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Healthcare provider hub","x":1156,"y":6246,"w":175,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/hcp/?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"Customer support: Call (800) 545-5979","x":522,"y":6381,"w":377,"h":24,"fontFamily":"Ringside","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(25, 25, 25)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Your privacy choices","x":496,"y":6467,"w":192,"h":24,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://privacynotice.lilly.com/#california-residents"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":496,"y":6471,"w":36,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,133],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:ce2fd3c5-be0b-42de-ac6e-5c88e0112a57","href":"https://privacynotice.lilly.com/#california-residents"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie settings","x":496,"y":6505,"w":111,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/cookie-settings?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"instagram-logo","x":832,"y":6467,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:7aa29dbb-c0b2-4806-a95f-a28c698c041d","href":"https://www.instagram.com/elilillyco/"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"X Logo","x":884,"y":6467,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:bc38ed6b-e4f6-4cff-95a0-b284f2e325db","href":"https://twitter.com/EliLillyandCo"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"Facebook Logo","x":936,"y":6467,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:a7cfbc95-1bbb-4c0e-b89d-50e427bad4cb","href":"https://www.facebook.com/elilillyandco"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"LinkedIn Logo","x":988,"y":6467,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[150,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8100b909-41c9-4606-9ac6-2e2149747129","href":"https://www.linkedin.com/company/eli-lilly-and-company/"},
+  {"section":10,"region":"footer","kind":"image","tag":"img","role":"link","text":"Youtube Logo","x":1040,"y":6467,"w":32,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[218,150],"src":"https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61e3f734-973a-4d10-ba08-b0e488b5b2d6","href":"https://www.youtube.com/user/EliLillyandCompany"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of use","x":496,"y":6577,"w":93,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.lillyhub.com/legal/lillyusa/english/termsofuse.html"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy statement","x":621,"y":6577,"w":132,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://privacynotice.lilly.com/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Communication preferences","x":785,"y":6577,"w":205,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://mylilly.lilly.com/"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer health privacy notice","x":1023,"y":6577,"w":229,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.lillyhub.com/legal/lillyusa/chpn.html"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility statement","x":496,"y":6617,"w":171,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.lillyhub.com/ux/lillyusa/english/accessibility.html"},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sitemap","x":699,"y":6617,"w":61,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"href":"https://lilly.com/sitemap?utm_source=zepbound_brand&utm_medium=referral&utm_campaign=internal_redirect"},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"The content on this page is intended for consumers or healthcare professionals …","x":496,"y":6687,"w":880,"h":22,"fontFamily":"Ringside","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"LillyDirect® is a registered trademark owned or licensed by Eli Lilly and Compa…","x":496,"y":6709,"w":880,"h":44,"fontFamily":"Ringside","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":10,"region":"footer","kind":"text","tag":"p","role":null,"text":"CMAT-05994 06/2026 ©Lilly USA, LLC 2026. All rights reserved.","x":496,"y":6753,"w":880,"h":90,"fontFamily":"Ringside","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":10,"region":"footer","kind":"control","tag":"a","role":"link","text":"©Lilly USA, LLC 2026. All rights reserved","x":655,"y":6821,"w":300,"h":20,"fontFamily":"Ringside","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://lillyhub.com/legal/lillyusa/english/copyright.html"}
+ ]
+}
