@@ -50,7 +50,7 @@ body.demo-replica .replica-section-rounded { border-radius: 48px 48px 0 0; }
 body.demo-replica .surface-green { background: var(--replica-surface); }
 body.demo-replica .surface-muted { background: #f4fced; }
 body.demo-replica .surface-gradient { background: linear-gradient(110deg, #a5eb32, #79de00); }
-body.demo-replica .replica-hero-section .replica-container { max-width: 1440px; padding: 0; }
+body.demo-replica .replica-hero-section .replica-container { max-width: none; padding: 0; }
 body.demo-replica .replica-hero { position: relative; min-height: 768px; overflow: hidden; background: var(--replica-navy); color: #fff; }
 body.demo-replica .replica-hero > picture { display: block; position: absolute; inset: 0; }
 body.demo-replica .replica-hero > :where(picture) img { height: 100%; width: 100%; object-fit: cover; object-position: center; }
@@ -118,13 +118,17 @@ body.demo-replica .replica-safety-copy { display: grid; grid-template-columns: 2
 body.demo-replica .replica-safety-copy :where(h2) { font-size: 20px; line-height: 26px; }
 body.demo-replica .replica-safety-copy p, body.demo-replica .replica-safety-copy li { font-size: 16px; line-height: 24px; }
 body.demo-replica .replica-footer { padding: 64px var(--replica-gutter) 128px; color: #fff; background: #d31710; font-size: 16px; line-height: 24px; }
+
+body.demo-replica .replica-footer p {
+  margin: 0 0 24px;
+}
 body.demo-replica .replica-footer-layout { display: grid; grid-template-columns: 1fr 4fr; max-width: 1312px; margin-inline: auto; gap: 64px; }
 body.demo-replica .replica-footer-layout > img { width: 155px; filter: brightness(0) invert(1); }
 body.demo-replica .replica-footer-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 48px 32px; }
 body.demo-replica .replica-footer h2 { font-size: 24px; line-height: 32px; margin-bottom: 16px; color: #fff; }
 body.demo-replica .replica-footer a { display: block; color: #fff; font-size: 16px; line-height: 24px; margin-bottom: 8px; }
 body.demo-replica .replica-footer-legal { max-width: 1312px; margin: 48px auto 0; font-size: 14px; line-height: 22px; }
-body.demo-replica .replica-footer-legal > a { display: inline-block; margin-right: 20px; }
+body.demo-replica .replica-footer-legal .demo-link { display: inline-block; margin-right: 20px; }
 body.demo-replica .replica-dialog { width: min(800px, calc(100% - 32px)); max-height: 90vh; overflow-y: auto; padding: 48px; border: 1px solid #a8b2bd; border-radius: 24px; color: var(--replica-ink); }
 body.demo-replica .replica-dialog::backdrop { background: #001b33b3; }
 body.demo-replica .replica-close { position: sticky; top: 0; float: right; width: 44px; height: 44px; background: #fff; color: #001b33; border: 1px solid #a8b2bd; border-radius: 50%; }
@@ -185,7 +189,8 @@ body.demo-replica .replica-module[data-local-background] { min-height: 480px; pa
 }
 body.demo-replica main { margin: 0; }
 body.demo-replica main .section { margin: 0; position: relative; isolation: isolate; }
-body.demo-replica main .section > [class$="-wrapper"] { max-width: none; padding: 0; margin: 0; }
+body.demo-replica main .section > :is([class$="-wrapper"], .demo-section-art) { max-width: none; padding: 0; margin: 0; }
+body.demo-replica .footer > .demo-footer-container { max-width: none; padding: 0; margin: 0; }
 body.demo-replica > header { height: auto; }
 body.demo-replica header.replica-header { height: auto; }
 body.demo-replica .replica-demo p { margin: 0; }
@@ -200,6 +205,7 @@ body.demo-replica .demo-h1 { font-size: 60px; line-height: 1.1; font-weight: 900
 body.demo-replica .demo-h2 { font-size: 48px; line-height: 1.21; font-weight: 900; }
 body.demo-replica .demo-h3, body.demo-replica .demo-h4 { font-size: 32px; line-height: 1.19; }
 body.demo-replica .demo-h5, body.demo-replica .demo-h6 { font-size: 24px; line-height: 1.33; }
+body.demo-replica .replica-footer .demo-h2 { font-size: 24px; line-height: 32px; }
 body.demo-replica .demo-plain p, body.demo-replica .demo-link p, body.demo-replica .demo-cta p { margin: 0; }
 body.demo-replica .demo-media p { margin: 0; line-height: 0; }
 body.demo-replica .demo-media picture { display: block; }
@@ -237,9 +243,15 @@ body.demo-replica .replica-hero .demo-cta a, body.demo-replica .replica-photo-ba
 body.demo-replica .replica-hero .replica-cta-outline a { color: #fff; background: transparent; }
 body.demo-replica .replica-footer-layout > .demo-media { width: 155px; filter: brightness(0) invert(1); }
 
+@media (width > 1440px) {
+  body.demo-replica .replica-hero-copy { width: calc(1440px / 2 - 32px); margin-left: calc((100% - 1440px) / 2 + 32px); }
+  body.demo-replica .replica-hero .replica-brand { left: calc((100% - 1440px) / 2 + 64px); }
+}
+
 @media (width <= 767px) {
   body.demo-replica .demo-h1 { font-size: 40px; line-height: 44px; }
   body.demo-replica .demo-h2 { font-size: 36px; line-height: 43.92px; }
+  body.demo-replica .replica-footer .demo-h2 { font-size: 20px; line-height: 26px; }
   body.demo-replica .demo-h3, body.demo-replica .demo-h4 { font-size: 28px; line-height: 33.88px; }
   body.demo-replica .demo-h5, body.demo-replica .demo-h6 { font-size: 20px; line-height: 26px; }
   body.demo-replica .demo-hero-media { position: relative; height: 320px; }
