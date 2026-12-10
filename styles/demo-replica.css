@@ -229,6 +229,18 @@ body.demo-replica .demo-background img { object-fit: cover; object-position: cen
 body.demo-replica .demo-section-art { position: absolute; inset: 0; z-index: -1; }
 body.demo-replica .demo-section-art .demo-media, body.demo-replica .demo-section-art :is(p, picture, img) { width: 100%; height: 100%; }
 body.demo-replica .demo-section-art img { object-fit: cover; object-position: center; }
+body.demo-replica .sleep-apnea-breathe-better-during-sleep .replica-container { max-width: 1216px; }
+body.demo-replica .sleep-apnea-breathe-better-during-sleep .replica-treatment-grid { grid-template-columns: minmax(0, 55fr) minmax(0, 63fr); gap: clamp(40px, 10vw, 144px); padding-block: 64px; }
+body.demo-replica .sleep-apnea-breathe-better-during-sleep .replica-image { margin: 0; overflow: hidden; }
+body.demo-replica .replica-treatment-description p { margin-bottom: 40px; }
+body.demo-replica .replica-treatment-footnote { color: #6a6a6a; }
+body.demo-replica .replica-treatment-footnote p { margin-bottom: 0; }
+
+@media (width >= 768px) {
+  body.demo-replica main .section.sleep-apnea-checkyourcoverage { display: grid; grid-template-columns: minmax(0, 1fr); min-height: 622px; padding-block: 0; }
+  body.demo-replica .sleep-apnea-checkyourcoverage::before { content: ""; grid-area: 1 / 1; aspect-ratio: 1920 / 814; }
+  body.demo-replica main .sleep-apnea-checkyourcoverage .demo-columns-wrapper { grid-area: 1 / 1; align-self: center; padding-block: 40px; }
+}
 body.demo-replica .demo-empty-paragraph { height: 24px; }
 body.demo-replica .demo-text :is(h1,h2,h3,h4,h5,h6) { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; }
 body.demo-replica .demo-text :is(p,ul,ol) { font: inherit; color: inherit; letter-spacing: inherit; }
@@ -249,6 +261,7 @@ body.demo-replica .replica-footer-layout > .demo-media { width: 155px; filter: b
 }
 
 @media (width <= 767px) {
+  body.demo-replica .sleep-apnea-breathe-better-during-sleep .replica-treatment-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 32px; }
   body.demo-replica .demo-h1 { font-size: 40px; line-height: 44px; }
   body.demo-replica .demo-h2 { font-size: 36px; line-height: 43.92px; }
   body.demo-replica .replica-footer .demo-h2 { font-size: 20px; line-height: 26px; }

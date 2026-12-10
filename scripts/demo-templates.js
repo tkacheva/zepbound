@@ -1104,19 +1104,19 @@ export default {
   'sleep-apnea-breathe-better-during-sleep': {
     frame:
       '<div class="replica-container"><div class="re'
-      + 'plica-module replica-module-wide">\n        \n '
-      + '       \n        \n      <div class="replica-mo'
-      + 'dule replica-module-wide"><div class="replica'
-      + '-module replica-module-wide"><div class="repl'
-      + 'ica-module replica-module-wide"><div class="d'
-      + 'emo-media replica-image" data-demo-slot="medi'
-      + 'a"></div><div class="demo-text demo-h2 demo-c'
-      + 'opy-600 heading-2 measured-81" data-demo-slot'
-      + '="heading"></div><div class="demo-text demo-p'
+      + 'plica-grid replica-grid-2 replica-treatment-g'
+      + 'rid"><article class="replica-column"><div cla'
+      + 'ss="demo-media replica-image" data-demo-slot='
+      + '"media"></div></article><article class="repli'
+      + 'ca-column"><div class="demo-text demo-h2 demo'
+      + '-copy-600 heading-2 measured-81" data-demo-sl'
+      + 'ot="heading"></div><div class="replica-treatm'
+      + 'ent-description"><div class="demo-text demo-p'
       + ' demo-copy-601 heading-6" data-demo-slot="p">'
-      + '</div><div class="demo-text demo-p demo-copy-'
-      + '602 body-medium" data-demo-slot="p"></div></d'
-      + 'iv></div></div></div></div>',
+      + '</div></div><div class="replica-treatment-foo'
+      + 'tnote"><div class="demo-text demo-p demo-copy'
+      + '-602 body-medium" data-demo-slot="p"></div></'
+      + 'div></article></div></div>',
     units: [],
     section: {},
     name: 'demo-feature',
