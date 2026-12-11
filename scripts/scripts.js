@@ -10,7 +10,10 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
 } from './aem.js';
+import cohortRules from './cohort-rules.js';
+import { runCohorts } from './cohorts.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -182,6 +185,9 @@ async function loadEager(doc) {
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    // cohort pages only (`Cohorts: on` metadata): keep the sections for this visitor's cohort,
+    // after decoration (sections carry their metadata) and before anything is visible
+    runCohorts(main, cohortRules, { getMetadata });
     if (document.body.classList.contains('demo-replica')) {
       const { decorateDemoDefaults } = await import('./demo-layout.js');
       const { bindDemoInteractions } = await import('./demo-interactions.js');

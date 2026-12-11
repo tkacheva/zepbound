@@ -1,0 +1,211 @@
+/* Same composition as the site's hero: full-bleed picture, navy copy card on the left. */
+.section.ad-hero-section {
+  padding: 0;
+  background: var(--replica-navy, #263f5a);
+}
+
+.ad-hero {
+  position: relative;
+  min-height: 768px;
+  overflow: hidden;
+  background: var(--replica-navy, #263f5a);
+  color: #fff;
+}
+
+.ad-hero .ad-hero-media {
+  position: absolute;
+  inset: 0;
+}
+
+.ad-hero .ad-hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ad-hero .ad-hero-caption {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  margin: 0;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 45%);
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.ad-hero .ad-hero-copy {
+  position: relative;
+  width: calc(50% - 32px);
+  margin: 32px;
+  padding: 112px 32px 40px;
+  border-radius: 40px;
+  background: var(--replica-navy, #263f5a);
+  color: #fff;
+}
+
+.ad-hero .ad-hero-copy h1 {
+  margin: 0 0 24px;
+  color: #fff;
+  font-size: clamp(32px, 3.4vw, 52px);
+  line-height: 1.1;
+}
+
+.ad-hero.label .ad-hero-copy h1 {
+  font-size: clamp(28px, 2.7vw, 40px);
+}
+
+.ad-hero .ad-hero-copy p {
+  margin: 0 0 20px;
+  color: #fff;
+}
+
+.ad-hero .ad-hero-copy a:not(.button) {
+  color: #fff;
+}
+
+.ad-hero .ad-hero-brand {
+  position: absolute;
+  top: 28px;
+  left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 8px 16px;
+  border-radius: 40px;
+  background: #001b33;
+}
+
+.ad-hero .ad-hero-brand img:first-child {
+  width: 64px;
+  filter: brightness(0) invert(1);
+}
+
+.ad-hero .ad-hero-brand img:last-child {
+  width: 132px;
+}
+
+.ad-hero .ad-hero-eyebrow {
+  display: inline-block;
+  padding: 4px 16px;
+  border-radius: 4px;
+  background: var(--replica-lime, #79de00);
+  color: #001b33;
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+.ad-hero .ad-hero-copy .ad-hero-eyebrow {
+  color: #001b33;
+}
+
+/* variant "label": the first line is a plain label, not a tag */
+.ad-hero.label .ad-hero-eyebrow,
+.ad-hero.label .ad-hero-copy .ad-hero-eyebrow {
+  padding: 0;
+  background: none;
+  color: #fff;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  text-transform: none;
+}
+
+.ad-hero .ad-hero-copy .ad-hero-footnote {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.ad-hero .button-wrapper {
+  margin-bottom: 24px;
+}
+
+.ad-hero .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: 32px;
+  background: var(--replica-lime, #79de00);
+  color: #001b33;
+  font-size: 20px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.ad-hero .ad-hero-copy .button {
+  color: #001b33;
+}
+
+.ad-hero .ad-hero-disclaimer {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+@media (width > 1440px) {
+  .ad-hero .ad-hero-copy {
+    width: calc(1440px / 2 - 32px);
+    margin-left: calc((100% - 1440px) / 2 + 32px);
+  }
+}
+
+/* phone: picture on top, copy card below, as on the site's hero */
+@media (width < 900px) {
+  .ad-hero {
+    min-height: 0;
+  }
+
+  .ad-hero .ad-hero-media {
+    position: relative;
+    height: 320px;
+  }
+
+  .ad-hero .ad-hero-media img {
+    object-position: 80% center;
+  }
+
+  /* the phone-width picture is already framed on the face */
+  .ad-hero .ad-hero-media picture img {
+    object-position: center 25%;
+  }
+
+  .ad-hero .ad-hero-caption {
+    top: 12px;
+    right: 12px;
+    font-size: 14px;
+  }
+
+  .ad-hero .ad-hero-copy {
+    width: 100%;
+    margin: 0;
+    padding: 96px 24px 40px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .ad-hero .ad-hero-brand {
+    left: 24px;
+  }
+
+  .ad-hero .button {
+    font-size: 16px;
+  }
+}
+
+/* variant subject-right: the person stands mid-picture, so keep the left edge of the
+   photo (hidden behind the card) cropped first and the subject clear of the card */
+.ad-hero.subject-right .ad-hero-media img {
+  object-position: 0% center;
+}
+
+@media (width < 900px) {
+  .ad-hero.subject-right .ad-hero-media img {
+    object-position: 50% center;
+  }
+}
