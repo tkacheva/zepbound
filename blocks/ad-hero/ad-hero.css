@@ -17,6 +17,22 @@
   inset: 0;
 }
 
+.ad-hero .ad-hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.ad-hero .ad-hero-image :is(p, picture, img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.ad-hero .ad-hero-mobile-image {
+  display: none;
+}
+
 .ad-hero .ad-hero-media img {
   display: block;
   width: 100%;
@@ -55,10 +71,6 @@
   line-height: 1.1;
 }
 
-.ad-hero.label .ad-hero-copy h1 {
-  font-size: clamp(28px, 2.7vw, 40px);
-}
-
 .ad-hero .ad-hero-copy p {
   margin: 0 0 20px;
   color: #fff;
@@ -81,17 +93,34 @@
   background: #001b33;
 }
 
-.ad-hero .ad-hero-brand img:first-child {
+.ad-hero .ad-hero-logo {
+  flex: 0 0 auto;
+}
+
+.ad-hero .ad-hero-logo:first-child {
   width: 64px;
   filter: brightness(0) invert(1);
 }
 
-.ad-hero .ad-hero-brand img:last-child {
+.ad-hero .ad-hero-logo:last-child {
   width: 132px;
+}
+
+.ad-hero .ad-hero-brand :is(p, picture) {
+  display: block;
+  margin: 0;
+  line-height: 0;
+}
+
+.ad-hero .ad-hero-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .ad-hero .ad-hero-eyebrow {
   display: inline-block;
+  margin: 0 0 20px;
   padding: 4px 16px;
   border-radius: 4px;
   background: var(--replica-lime, #79de00);
@@ -105,16 +134,15 @@
   color: #001b33;
 }
 
-/* variant "label": the first line is a plain label, not a tag */
-.ad-hero.label .ad-hero-eyebrow,
-.ad-hero.label .ad-hero-copy .ad-hero-eyebrow {
-  padding: 0;
-  background: none;
-  color: #fff;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  text-transform: none;
+.ad-hero .ad-hero-caption p,
+.ad-hero .ad-hero-copy :is(.ad-hero-eyebrow, .ad-hero-description, .ad-hero-disclaimer, .ad-hero-cta) p {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.ad-hero .ad-hero-description {
+  margin: 0 0 20px;
 }
 
 .ad-hero .ad-hero-copy .ad-hero-footnote {
@@ -122,31 +150,85 @@
   line-height: 1.4;
 }
 
-.ad-hero .button-wrapper {
-  margin-bottom: 24px;
+.ad-hero .ad-hero-cta {
+  font-size: 20px;
+  line-height: 30px;
 }
 
-.ad-hero .button {
+.ad-hero .ad-hero-copy .ad-hero-cta a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 12px;
+  max-width: 100%;
+  margin: 0 16px 16px 0;
   padding: 12px 24px;
   border: 1px solid transparent;
   border-radius: 32px;
   background: var(--replica-lime, #79de00);
   color: #001b33;
   font-size: 20px;
+  font-weight: 400;
   line-height: 24px;
   text-decoration: none;
-}
-
-.ad-hero .ad-hero-copy .button {
-  color: #001b33;
+  white-space: normal;
 }
 
 .ad-hero .ad-hero-disclaimer {
+  margin: 0 0 20px;
   font-size: 16px;
   line-height: 1.4;
+}
+
+.ad-hero.label .ad-hero-copy h1 {
+  margin-bottom: 40px;
+  font-family: Arial, sans-serif;
+  font-size: 60px;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+}
+
+.ad-hero.label .ad-hero-copy u {
+  color: var(--replica-lime, #79de00);
+  text-decoration: none;
+}
+
+.ad-hero.label .ad-hero-brand {
+  z-index: 2;
+  top: 60px;
+  left: 64px;
+}
+
+.ad-hero.label .ad-hero-copy .ad-hero-eyebrow {
+  display: block;
+  margin-bottom: 24px;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.43;
+  text-transform: none;
+}
+
+.ad-hero.label .ad-hero-description {
+  margin-bottom: 24px;
+  font-size: 24px;
+  line-height: 1.33;
+}
+
+.ad-hero.label .ad-hero-copy .ad-hero-disclaimer {
+  margin-bottom: 24px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.ad-hero.label .ad-hero-cta a::after {
+  flex: 0 0 auto;
+  margin-inline: 4px;
+  content: "\2192";
 }
 
 @media (width > 1440px) {
@@ -154,10 +236,14 @@
     width: calc(1440px / 2 - 32px);
     margin-left: calc((100% - 1440px) / 2 + 32px);
   }
+
+  .ad-hero.label .ad-hero-brand {
+    left: calc((100% - 1440px) / 2 + 64px);
+  }
 }
 
 /* phone: picture on top, copy card below, as on the site's hero */
-@media (width < 900px) {
+@media (width <= 767px) {
   .ad-hero {
     min-height: 0;
   }
@@ -165,6 +251,14 @@
   .ad-hero .ad-hero-media {
     position: relative;
     height: 320px;
+  }
+
+  .ad-hero .ad-hero-responsive .ad-hero-desktop-image {
+    display: none;
+  }
+
+  .ad-hero .ad-hero-responsive .ad-hero-mobile-image {
+    display: block;
   }
 
   .ad-hero .ad-hero-media img {
@@ -193,8 +287,42 @@
     left: 24px;
   }
 
-  .ad-hero .button {
+  .ad-hero .ad-hero-copy .ad-hero-cta a {
     font-size: 16px;
+  }
+
+  .ad-hero.label .ad-hero-copy {
+    padding: 40px 24px;
+  }
+
+  .ad-hero.label .ad-hero-copy h1 {
+    margin-bottom: 24px;
+    font-size: 40px;
+    letter-spacing: -1px;
+  }
+
+  .ad-hero.label .ad-hero-brand {
+    top: 28px;
+    left: 40px;
+    padding: 6px 12px;
+  }
+
+  .ad-hero.label .ad-hero-logo:first-child {
+    width: 44px;
+  }
+
+  .ad-hero.label .ad-hero-logo:last-child {
+    width: 112px;
+  }
+
+  .ad-hero.label .ad-hero-copy .ad-hero-eyebrow {
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .ad-hero.label .ad-hero-description {
+    font-size: 20px;
+    line-height: 26px;
   }
 }
 
@@ -204,7 +332,7 @@
   object-position: 0% center;
 }
 
-@media (width < 900px) {
+@media (width <= 767px) {
   .ad-hero.subject-right .ad-hero-media img {
     object-position: 50% center;
   }

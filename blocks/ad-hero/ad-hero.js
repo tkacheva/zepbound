@@ -9,46 +9,65 @@
  */
 export default function decorate(block) {
   const [mediaRow, copyRow] = [...block.children];
+  const plainLabel = block.classList.contains('label');
+  const wrapParagraph = (paragraph, className) => {
+    const wrapper = document.createElement('div');
+    wrapper.className = className;
+    paragraph.replaceWith(wrapper);
+    wrapper.append(paragraph);
+    return wrapper;
+  };
+  const moveImage = (image, className) => {
+    const picture = image.closest('picture') || image;
+    const paragraph = picture.closest('p');
+    const content = paragraph?.querySelectorAll('img').length === 1 ? paragraph : picture;
+    const wrapper = document.createElement('div');
+    wrapper.className = className;
+    wrapper.append(content);
+    return wrapper;
+  };
 
   const media = document.createElement('div');
   media.className = 'ad-hero-media';
   const [img, mobileImg] = [...(mediaRow?.querySelectorAll('img') || [])];
   if (img) {
     img.loading = 'eager';
+    media.append(moveImage(img, 'ad-hero-image ad-hero-desktop-image'));
     if (mobileImg) {
-      // a second picture is the phone-width version (swapped in below 900px)
-      const picture = document.createElement('picture');
-      const source = document.createElement('source');
-      source.media = '(width < 900px)';
-      source.srcset = mobileImg.currentSrc || mobileImg.src;
-      picture.append(source, img);
-      media.append(picture);
-    } else {
-      media.append(img);
+      mobileImg.loading = 'eager';
+      media.classList.add('ad-hero-responsive');
+      media.append(moveImage(mobileImg, 'ad-hero-image ad-hero-mobile-image'));
     }
   }
-  const caption = [...(mediaRow?.querySelectorAll('p') || [])].find((p) => !p.querySelector('img') && p.textContent.trim());
-  if (caption) {
-    caption.className = 'ad-hero-caption';
-    media.append(caption);
-  }
+  [...(mediaRow?.querySelectorAll('p') || [])].forEach((paragraph) => {
+    if (paragraph.textContent.trim()) media.append(wrapParagraph(paragraph, 'ad-hero-caption'));
+  });
 
   const copy = document.createElement('div');
   copy.className = 'ad-hero-copy';
   const cell = copyRow?.firstElementChild;
   if (cell) copy.append(...cell.children);
 
-  const brand = [...copy.querySelectorAll(':scope > p')].find((p) => p.querySelector('img') && !p.textContent.trim());
-  if (brand) brand.classList.add('ad-hero-brand');
+  const logos = [...copy.querySelectorAll(':scope > p')]
+    .filter((p) => p.querySelector('img') && !p.textContent.trim())
+    .flatMap((p) => [...p.querySelectorAll('img')]);
+  const brand = document.createElement('div');
+  brand.className = 'ad-hero-brand';
+  logos.forEach((logo) => brand.append(moveImage(logo, 'ad-hero-logo')));
+  if (logos.length && !plainLabel) copy.prepend(brand);
 
-  const paragraphs = [...copy.querySelectorAll(':scope > p')].filter((p) => p !== brand);
-  if (paragraphs.length) paragraphs[0].classList.add('ad-hero-eyebrow');
+  const paragraphs = [...copy.querySelectorAll(':scope > p')];
+  if (paragraphs.length) wrapParagraph(paragraphs[0], 'ad-hero-eyebrow');
+  if (paragraphs[1] && !paragraphs[1].querySelector('a.button')) {
+    wrapParagraph(paragraphs[1], 'ad-hero-description');
+  }
+  paragraphs.filter((paragraph) => paragraph.querySelector('a.button'))
+    .forEach((paragraph) => wrapParagraph(paragraph, 'ad-hero-cta'));
   if (paragraphs.length > 1) {
     const last = paragraphs[paragraphs.length - 1];
-    last.classList.add('ad-hero-disclaimer');
-    // a footnote with line breaks reads as small print
-    if (last.querySelector('br')) last.classList.add('ad-hero-footnote');
+    const footnote = wrapParagraph(last, 'ad-hero-disclaimer');
+    if (last.querySelector('br')) footnote.classList.add('ad-hero-footnote');
   }
 
-  block.replaceChildren(media, copy);
+  block.replaceChildren(media, ...(logos.length && plainLabel ? [brand] : []), copy);
 }
