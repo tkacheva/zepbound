@@ -270,12 +270,6 @@
     object-position: center 25%;
   }
 
-  .ad-hero .ad-hero-caption {
-    bottom: 12px;
-    right: 12px;
-    font-size: 14px;
-  }
-
   .ad-hero .ad-hero-copy {
     width: 100%;
     margin: 0;
@@ -323,6 +317,14 @@
   .ad-hero.label .ad-hero-description {
     font-size: 20px;
     line-height: 26px;
+  }
+}
+
+@media (width < 900px) {
+  .ad-hero .ad-hero-caption {
+    bottom: 12px;
+    right: 12px;
+    font-size: 14px;
   }
 }
 
