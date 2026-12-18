@@ -400,7 +400,7 @@ body[data-experience="shaq-osa"]:has(.ad-hero.shaq-osa) .replica-announcement {
   }
 
   .ad-hero.label.shaq-osa .ad-hero-media {
-    height: 244px;
+    height: 300px;
   }
 
   .ad-hero.label.shaq-osa .ad-hero-media img {
@@ -410,6 +410,19 @@ body[data-experience="shaq-osa"]:has(.ad-hero.shaq-osa) .replica-announcement {
   .ad-hero.label.shaq-osa .ad-hero-copy {
     display: flex;
     flex-direction: column;
+    padding-top: 16px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-copy h1 {
+    margin-bottom: 12px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-description {
+    margin-bottom: 16px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-copy .ad-hero-eyebrow {
+    margin-bottom: 12px;
   }
 
   .ad-hero.label.shaq-osa .ad-hero-brand {
@@ -433,6 +446,27 @@ body[data-experience="shaq-osa"]:has(.ad-hero.shaq-osa) .replica-announcement {
 
   .ad-hero.label.shaq-osa .ad-hero-cta:has(a.secondary) {
     order: 1;
+  }
+
+  .ad-hero.label.shaq-osa.compact .ad-hero-copy {
+    padding: 16px 16px 0;
+  }
+
+  .ad-hero.label.shaq-osa.compact .ad-hero-cta a.primary {
+    margin-bottom: 12px;
+  }
+
+  .ad-hero.label.shaq-osa.compact .ad-hero-safety p {
+    margin-bottom: 12px;
+  }
+
+  .ad-hero.label.shaq-osa.compact .ad-hero-copy .ad-hero-footnote {
+    margin-bottom: 32px;
+  }
+
+  .ad-hero.label.shaq-osa.compact .ad-hero-cta a.secondary {
+    margin-bottom: 4px;
+    padding-block: 7px;
   }
 }
 
