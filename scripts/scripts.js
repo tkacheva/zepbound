@@ -189,6 +189,9 @@ async function loadEager(doc) {
     // after decoration (sections carry their metadata) and before anything is visible
     runCohorts(main, cohortRules, { getMetadata });
     if (document.body.classList.contains('demo-replica')) {
+      if (getMetadata('demo-page') === 'what-is-zepbound-osa') {
+        await loadCSS(`${window.hlx.codeBasePath}/styles/osa-treatment.css`);
+      }
       const { decorateDemoDefaults } = await import('./demo-layout.js');
       const { bindDemoInteractions } = await import('./demo-interactions.js');
       decorateDemoDefaults(main);

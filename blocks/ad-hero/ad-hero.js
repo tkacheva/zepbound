@@ -63,8 +63,12 @@ export default function decorate(block) {
   }
   paragraphs.filter((paragraph) => paragraph.querySelector('a.button'))
     .forEach((paragraph) => wrapParagraph(paragraph, 'ad-hero-cta'));
-  if (paragraphs.length > 1) {
-    const last = paragraphs[paragraphs.length - 1];
+  if (block.classList.contains('shaq-osa')) {
+    paragraphs.filter((paragraph) => paragraph.querySelector('a[href$="/risk"]'))
+      .forEach((paragraph) => wrapParagraph(paragraph, 'ad-hero-safety'));
+  }
+  const last = paragraphs[paragraphs.length - 1];
+  if (paragraphs.length > 1 && !last.querySelector('a.button')) {
     const footnote = wrapParagraph(last, 'ad-hero-disclaimer');
     if (last.querySelector('br')) footnote.classList.add('ad-hero-footnote');
   }

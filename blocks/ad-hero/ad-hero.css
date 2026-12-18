@@ -231,6 +231,82 @@
   content: "\2192";
 }
 
+.ad-hero.label.shaq-osa {
+  isolation: isolate;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-media {
+  z-index: -1;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-copy {
+  position: static;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-copy h1 {
+  margin-bottom: 24px;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-brand {
+  pointer-events: none;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta {
+  display: inline-block;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta:has(a.primary) {
+  display: block;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta a {
+  position: static;
+  margin-right: 12px;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta a::before {
+  order: 1;
+  flex: 0 0 auto;
+  margin-inline: 4px;
+  content: "\2192";
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta a::after {
+  content: none;
+}
+
+/* The block is the containing box so the primary link also covers the picture. */
+.ad-hero.label.shaq-osa .ad-hero-cta a.primary::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  margin: 0;
+  content: "";
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta a.secondary {
+  position: relative;
+  z-index: 2;
+  border: 3px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-safety a {
+  position: relative;
+  z-index: 2;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-copy a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+
+.ad-hero.label.shaq-osa .ad-hero-cta a.primary:focus-visible::after {
+  outline: 3px solid var(--replica-lime, #79de00);
+  outline-offset: -6px;
+}
+
 @media (width > 1440px) {
   .ad-hero .ad-hero-copy {
     width: calc(1440px / 2 - 32px);
@@ -317,6 +393,33 @@
   .ad-hero.label .ad-hero-description {
     font-size: 20px;
     line-height: 26px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-media {
+    height: 128px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-media img {
+    object-position: center 20%;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-brand {
+    top: 8px;
+    left: 8px;
+    gap: 8px;
+    padding: 6px 8px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-logo:first-child {
+    width: 24px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-logo:last-child {
+    width: 72px;
+  }
+
+  .ad-hero.label.shaq-osa .ad-hero-cta {
+    display: block;
   }
 }
 

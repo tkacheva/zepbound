@@ -1,4 +1,6 @@
-export default {
+import treatmentLayouts from './demo-treatment-templates.js';
+
+const layouts = {
   'home-start-your-journey-with-zepbound-tirzepatide-injection': {
     frame:
       '<div class="replica-container">\n        \n    '
@@ -2328,3 +2330,5 @@ export default {
     name: 'demo-safety',
   },
 };
+
+export default { ...layouts, ...treatmentLayouts(layouts) };

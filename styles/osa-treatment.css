@@ -1,0 +1,616 @@
+body.demo-replica .osa-treatment-hero .replica-hero {
+  min-height: 711px;
+}
+
+body.demo-replica .osa-treatment-hero .demo-hero-media {
+  height: 1000px;
+}
+
+body.demo-replica .osa-treatment-hero .replica-brand {
+  top: 64px;
+  width: 328px;
+  height: 72px;
+  gap: 32px;
+  padding: 16px 24px;
+}
+
+body.demo-replica .osa-treatment-lilly {
+  position: relative;
+  flex: none;
+  width: 72px;
+}
+
+body.demo-replica .osa-treatment-lilly::after {
+  position: absolute;
+  top: 0;
+  right: -16px;
+  height: 100%;
+  border-right: 1px solid #a8b2bd;
+  content: "";
+}
+
+body.demo-replica .osa-treatment-logo {
+  width: 132px;
+}
+
+body.demo-replica .osa-treatment-hero .replica-hero-copy {
+  width: calc(50% - 34px);
+  margin: 32px;
+  padding: 160px 40px 40px;
+}
+
+body.demo-replica .osa-treatment-title h1 {
+  margin-bottom: 72px;
+  letter-spacing: -1.5px;
+}
+
+body.demo-replica .osa-treatment-hero .demo-hero-media img {
+  object-position: center top;
+}
+
+body.demo-replica .osa-treatment-description p {
+  margin-bottom: 32px;
+  font-size: 24px;
+  line-height: 31.92px;
+}
+
+body.demo-replica .osa-treatment-page-nav {
+  padding-top: 24px;
+  border-top: 1px solid #a8b2bd;
+}
+
+body.demo-replica .osa-treatment-eyebrow,
+body.demo-replica .osa-treatment-eyebrow p {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+body.demo-replica .osa-treatment-page-nav .demo-cta {
+  font-size: 16px;
+}
+
+body.demo-replica .osa-treatment-page-nav a {
+  display: inline-block;
+  margin: 0 8px 0 0;
+  padding: 12px 24px;
+  line-height: 19.2px;
+  color: #e2e2e2;
+}
+
+body.demo-replica .osa-treatment-ad-hero .ad-hero-cta {
+  display: inline-flex;
+  margin-right: 8px;
+}
+
+body.demo-replica .osa-treatment-ad-hero .ad-hero-cta a {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid #a8b2bd;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  line-height: 19.2px;
+}
+
+body.demo-replica .osa-treatment-ad-hero .ad-hero-cta a::after {
+  content: none;
+}
+
+body.demo-replica .osa-treatment-intro.section {
+  margin-block: 64px;
+  padding-block: 32px 128px;
+  text-align: center;
+}
+
+body.demo-replica .osa-treatment-display h2 {
+  margin: 0;
+  font-size: 100px;
+  line-height: 100px;
+  letter-spacing: -5px;
+}
+
+body.demo-replica .osa-treatment-display u {
+  color: var(--replica-green);
+  text-decoration: none;
+}
+
+body.demo-replica :is(.osa-treatment-overview, .osa-treatment-claim,
+  .osa-treatment-remission, .osa-treatment-safety-first, .osa-treatment-safety-second,
+  .osa-treatment-results, .osa-treatment-resources, .osa-treatment-app,
+  .osa-treatment-savings) .replica-container {
+  max-width: 1216px;
+}
+
+body.demo-replica .osa-treatment-overview .osa-treatment-overlap {
+  position: absolute;
+  top: -80px;
+  right: 64px;
+  left: 64px;
+  max-width: 1312px;
+  height: 80px;
+  margin-inline: auto;
+  border-radius: 48px 48px 0 0;
+  background: #f4fceb;
+}
+
+body.demo-replica .osa-treatment-small-heading h2 {
+  margin-bottom: 24px;
+  font-size: 28px;
+  line-height: 36.12px;
+}
+
+body.demo-replica .osa-treatment-claim.section {
+  padding-block: 0;
+}
+
+body.demo-replica .osa-treatment-claim .replica-treatment-grid {
+  grid-template-columns: minmax(0, 55fr) minmax(0, 63fr);
+  gap: clamp(40px, 10vw, 144px);
+  padding-block: 64px;
+}
+
+body.demo-replica :where(.osa-treatment-claim) .demo-h2 h2 {
+  margin-bottom: 24px;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 43.92px;
+  letter-spacing: -0.72px;
+}
+
+body.demo-replica :where(.osa-treatment-claim) .replica-treatment-description p {
+  margin-bottom: 40px;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 58.08px;
+  letter-spacing: -0.96px;
+}
+
+body.demo-replica .osa-treatment-quote .replica-photo-banner {
+  min-height: 1021px;
+  align-items: end;
+}
+
+body.demo-replica .osa-treatment-quote .replica-photo-banner::before,
+body.demo-replica .osa-treatment-signup-banner .replica-photo-banner::before {
+  display: none;
+}
+
+body.demo-replica .osa-treatment-quote .replica-photo-banner-content {
+  margin: 0;
+  padding-bottom: 80px;
+}
+
+body.demo-replica :is(.osa-treatment-quote-mark, .osa-treatment-quote-copy) p {
+  max-width: 640px;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 58.08px;
+  letter-spacing: -0.96px;
+}
+
+body.demo-replica .osa-treatment-quote-mark p {
+  margin-bottom: 0;
+}
+
+body.demo-replica .osa-treatment-quote-author p {
+  width: fit-content;
+  margin-bottom: 0;
+  font-weight: 900;
+}
+
+body.demo-replica .osa-treatment-remission {
+  padding-block: 120px;
+  background: var(--replica-navy);
+  color: #fff;
+}
+
+body.demo-replica .osa-treatment-remission h2 {
+  max-width: 662px;
+  margin: 0 auto 96px;
+  color: #fff;
+  text-align: center;
+  letter-spacing: -0.96px;
+}
+
+body.demo-replica .osa-treatment-remission p {
+  margin: 0;
+}
+
+body.demo-replica .osa-treatment-remission u {
+  color: var(--replica-lime);
+  text-decoration: none;
+}
+
+body.demo-replica .osa-treatment-warning-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+}
+
+body.demo-replica .osa-treatment-safety-label p {
+  font-weight: 900;
+}
+
+body.demo-replica .osa-treatment-last p {
+  margin-bottom: 0;
+}
+
+body.demo-replica :where(.osa-treatment-results) .osa-treatment-eyebrow h2 {
+  margin-bottom: 48px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18.06px;
+  text-align: center;
+}
+
+body.demo-replica .osa-treatment-results-title p {
+  margin-bottom: 80px;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 58.08px;
+  letter-spacing: -0.96px;
+  text-align: center;
+}
+
+body.demo-replica .osa-treatment-results-subtitle p {
+  margin-block: 40px;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 43.92px;
+}
+
+body.demo-replica .osa-treatment-muted {
+  color: #6a6a6a;
+}
+
+body.demo-replica .osa-treatment-weight-result {
+  grid-template-columns: minmax(0, 63fr) minmax(0, 55fr);
+  align-items: center;
+  gap: clamp(40px, 10vw, 144px);
+  margin-top: 40px;
+}
+
+body.demo-replica .osa-treatment-weight-claim h3 {
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 38.08px;
+}
+
+body.demo-replica .osa-treatment-signup-banner .replica-photo-banner {
+  min-height: 615px;
+}
+
+body.demo-replica .osa-treatment-signup-banner h2 {
+  margin: 0;
+  font-size: 60px;
+  line-height: 66px;
+}
+
+body.demo-replica .osa-treatment-signup-title {
+  margin-bottom: 24px;
+}
+
+body.demo-replica .osa-treatment-signup-banner .replica-photo-banner-content {
+  max-width: 1440px;
+}
+
+body.demo-replica .osa-treatment-signup-banner .replica-photo-banner-media img {
+  object-position: right center;
+}
+
+body.demo-replica .osa-treatment-signup-banner .replica-photo-banner-content p {
+  max-width: 480px;
+}
+
+body.demo-replica .osa-treatment-banner-icon {
+  width: 37px;
+  margin-bottom: 24px;
+}
+
+body.demo-replica .osa-treatment-savings .replica-grid {
+  align-items: center;
+}
+
+body.demo-replica .osa-treatment-savings .osa-treatment-savings-art img {
+  border-radius: 0;
+}
+
+body.demo-replica .osa-treatment-savings .body-small p {
+  margin-bottom: 48px;
+  font-size: 14px;
+  line-height: 18.06px;
+}
+
+body.demo-replica .osa-treatment-resources h2 {
+  font-size: 48px;
+  line-height: 58.08px;
+  letter-spacing: -0.96px;
+}
+
+body.demo-replica .osa-treatment-copyright {
+  padding-block: 0;
+}
+
+body.demo-replica .osa-treatment-signup.section,
+body.demo-replica .osa-treatment-safety.section {
+  padding-block: 0;
+}
+
+body.demo-replica .osa-treatment-app h2 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 31.92px;
+}
+
+body.demo-replica :is(.osa-treatment-claim, .osa-treatment-results,
+  .osa-treatment-app) .replica-image {
+  overflow: hidden;
+  margin: 0;
+  border-radius: 24px;
+}
+
+body.demo-replica :is(.osa-treatment-claim, .osa-treatment-results,
+  .osa-treatment-app) .replica-image img {
+  object-fit: contain;
+}
+
+body.demo-replica .osa-treatment-overview,
+body.demo-replica .osa-treatment-claim.section {
+  background: #f4fceb;
+}
+
+body.demo-replica :is(.osa-treatment-overview, .osa-treatment-app) li {
+  margin-bottom: 28px;
+}
+
+body.demo-replica .osa-treatment-app.section {
+  padding-block: 0;
+}
+
+body.demo-replica .osa-treatment-app .replica-grid,
+body.demo-replica .osa-treatment-savings .replica-grid {
+  gap: 32px;
+}
+
+body.demo-replica .osa-treatment-app .osa-treatment-eyebrow p {
+  margin-bottom: 50px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+body.demo-replica .osa-treatment-resources {
+  padding-block: 96px;
+}
+
+body.demo-replica .osa-treatment-resources .osa-treatment-eyebrow p {
+  margin-bottom: 48px;
+  font-size: 14px;
+  line-height: 18.06px;
+}
+
+body.demo-replica .osa-treatment-resources .demo-cta a {
+  margin-bottom: 0;
+}
+
+body.demo-replica .osa-treatment-savings.section {
+  position: relative;
+  display: grid;
+  min-height: 622px;
+  align-items: center;
+  padding-block: 104px;
+  isolation: isolate;
+}
+
+body.demo-replica:has(.osa-treatment-intro) .replica-announcement {
+  display: none;
+}
+
+body.demo-replica:has(.osa-treatment-hero) .replica-menu-toggle {
+  top: 80px;
+  right: auto;
+  left: calc(max(0px, (100% - 1440px) / 2) + 328px);
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  font-size: 24px;
+}
+
+@media (width <= 767px) {
+  body.demo-replica .osa-treatment-hero .replica-hero {
+    padding-bottom: 0;
+  }
+
+  body.demo-replica .osa-treatment-hero .demo-hero-media {
+    position: relative;
+    height: 320px;
+  }
+
+  body.demo-replica .osa-treatment-hero .replica-brand {
+    top: 16px;
+    left: 16px;
+    width: calc(100% - 32px);
+    height: 56px;
+    padding: 12px 24px;
+  }
+
+  body.demo-replica .osa-treatment-lilly {
+    display: none;
+  }
+
+  body.demo-replica .osa-treatment-hero .replica-hero-copy {
+    width: auto;
+    margin: -40px 16px 0;
+    padding: 40px 24px 32px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  body.demo-replica .osa-treatment-title h1 {
+    margin-bottom: 48px;
+    letter-spacing: -1px;
+  }
+
+  body.demo-replica .osa-treatment-description p {
+    margin-bottom: 24px;
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  body.demo-replica .osa-treatment-eyebrow p {
+    font-size: 12px;
+    line-height: 17.16px;
+  }
+
+  body.demo-replica .osa-treatment-page-nav .demo-cta,
+  body.demo-replica .osa-treatment-ad-hero .ad-hero-cta {
+    display: block;
+    margin: 0 0 12px;
+  }
+
+  body.demo-replica .osa-treatment-page-nav a {
+    margin: 0;
+    padding-inline: 20px;
+  }
+
+  body.demo-replica .osa-treatment-page-nav .osa-treatment-last-cta {
+    margin-bottom: 0;
+  }
+
+  body.demo-replica .osa-treatment-intro.section {
+    margin-block: 16px;
+    padding-block: 32px 96px;
+  }
+
+  body.demo-replica .osa-treatment-display h2 {
+    margin: 0 16px;
+    font-size: 40px;
+    line-height: 44px;
+    letter-spacing: -0.8px;
+  }
+
+  body.demo-replica .osa-treatment-small-heading h2 {
+    font-size: 24px;
+    line-height: 31.92px;
+  }
+
+  body.demo-replica .osa-treatment-overview .osa-treatment-overlap {
+    right: 16px;
+    left: 16px;
+    border-radius: 24px 24px 0 0;
+  }
+
+  body.demo-replica :is(.osa-treatment-overview, .osa-treatment-claim,
+    .osa-treatment-remission, .osa-treatment-safety-first, .osa-treatment-safety-second,
+    .osa-treatment-results, .osa-treatment-resources, .osa-treatment-app,
+    .osa-treatment-savings) .replica-container {
+    padding-inline: 16px;
+  }
+
+  body.demo-replica .osa-treatment-claim .replica-treatment-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-block: 40px;
+  }
+
+  body.demo-replica :where(.osa-treatment-claim) .demo-h2 h2 {
+    font-size: 28px;
+    line-height: 33.88px;
+  }
+
+  body.demo-replica :where(.osa-treatment-claim) .replica-treatment-description p {
+    font-size: 36px;
+    line-height: 43.92px;
+  }
+
+  body.demo-replica .osa-treatment-quote .replica-photo-banner {
+    min-height: 983px;
+  }
+
+  body.demo-replica .osa-treatment-quote .replica-photo-banner-content {
+    padding-bottom: 64px;
+  }
+
+  body.demo-replica :is(.osa-treatment-quote-mark, .osa-treatment-quote-copy) p {
+    font-size: 36px;
+    line-height: 43.92px;
+    letter-spacing: -0.72px;
+  }
+
+  body.demo-replica .osa-treatment-remission {
+    padding-block: 104px;
+  }
+
+  body.demo-replica .osa-treatment-remission h2,
+  body.demo-replica .osa-treatment-results-title p {
+    font-size: 36px;
+    line-height: 43.92px;
+    letter-spacing: -0.72px;
+  }
+
+  body.demo-replica .osa-treatment-results-title p {
+    margin-bottom: 64px;
+  }
+
+  body.demo-replica .osa-treatment-results-subtitle p {
+    margin-block: 32px;
+    font-size: 32px;
+    line-height: 38.08px;
+  }
+
+  body.demo-replica .osa-treatment-weight-result {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    margin-top: 32px;
+  }
+
+  body.demo-replica .osa-treatment-weight-claim {
+    order: 2;
+  }
+
+  body.demo-replica .osa-treatment-weight-claim h3 {
+    font-size: 28px;
+    line-height: 33.88px;
+  }
+
+  body.demo-replica .osa-treatment-signup-banner .replica-photo-banner {
+    min-height: 720px;
+    align-items: end;
+  }
+
+  body.demo-replica .osa-treatment-signup-banner h2 {
+    font-size: 36px;
+    line-height: 43.92px;
+  }
+
+  body.demo-replica .osa-treatment-signup-banner .replica-photo-banner-media img {
+    object-position: center;
+  }
+
+  body.demo-replica .osa-treatment-app h2 {
+    font-size: 20px;
+    line-height: 26px;
+  }
+
+  body.demo-replica .osa-treatment-resources h2 {
+    font-size: 36px;
+    line-height: 43.92px;
+  }
+
+  body.demo-replica .osa-treatment-savings.section {
+    min-height: 895px;
+    padding-block: 40px;
+  }
+
+  body.demo-replica .osa-treatment-savings-spacer {
+    min-height: 360px;
+  }
+
+  body.demo-replica:has(.osa-treatment-hero) .replica-menu-toggle {
+    top: 24px;
+    right: 32px;
+    left: auto;
+  }
+
+  body.demo-replica:has(.osa-treatment-hero) .replica-menu {
+    top: 80px;
+  }
+}
