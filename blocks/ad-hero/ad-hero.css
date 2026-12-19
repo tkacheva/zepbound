@@ -1,8 +1,4 @@
 /* Same composition as the site's hero: full-bleed picture, navy copy card on the left. */
-body[data-experience="shaq-osa"]:has(.ad-hero.shaq-osa) .replica-announcement {
-  display: none;
-}
-
 .section.ad-hero-section {
   padding: 0;
   background: var(--replica-navy, #263f5a);
@@ -446,6 +442,10 @@ body[data-experience="shaq-osa"]:has(.ad-hero.shaq-osa) .replica-announcement {
 
   .ad-hero.label.shaq-osa .ad-hero-cta:has(a.secondary) {
     order: 1;
+  }
+
+  .ad-hero.label.shaq-osa:not(.compact) .ad-hero-cta:has(a.primary) + .ad-hero-cta {
+    margin-top: 192px;
   }
 
   .ad-hero.label.shaq-osa.compact .ad-hero-copy {

@@ -37,11 +37,6 @@ body.demo-replica .replica-inverse { color: #fff; }
 body.demo-replica .replica-demo { padding: 8px 16px; background: #001b33; color: #fff; text-align: center; font-size: 14px; line-height: 20px; }
 body.demo-replica .replica-skip { position: absolute; left: 16px; top: -100px; z-index: 100; }
 body.demo-replica .replica-skip:focus { top: 8px; background: #fff; padding: 12px; }
-body.demo-replica .replica-header { position: relative; z-index: 5; }
-body.demo-replica .replica-announcement { min-height: 56px; padding: 14px 64px; background: #f5f5f5; font-size: 14px; line-height: 20px; }
-body.demo-replica .replica-menu-toggle { position: absolute; right: 32px; top: 88px; border: 0; border-radius: 32px; width: 52px; height: 44px; color: #fff; background: #001b33; }
-body.demo-replica .replica-menu { position: absolute; top: 140px; right: 32px; width: min(440px, calc(100vw - 32px)); padding: 24px; background: #fff; border: 1px solid #a8b2bd; border-radius: 24px; }
-body.demo-replica .replica-menu a { display: block; margin: 12px 0; }
 body.demo-replica .replica-container { max-width: 1440px; padding: 0 var(--replica-gutter); margin-inline: auto; min-width: 0; }
 body.demo-replica .replica-section { padding-block: 64px; }
 body.demo-replica .replica-section-narrow { padding-block: 40px; }
@@ -151,9 +146,6 @@ body.demo-replica .replica-module[data-local-background] { min-height: 480px; pa
   body.demo-replica h5, body.demo-replica h6, body.demo-replica .heading-5, body.demo-replica .heading-6 { font-size: 20px; line-height: 26px; }
   body.demo-replica .display-extra { font-size: 36px; line-height: 43.92px; letter-spacing: -1.44px; }
   body.demo-replica .body-large { font-size: 18px; line-height: 28.08px; }
-  body.demo-replica .replica-announcement { min-height: 72px; padding: 16px; padding-right: 48px; }
-  body.demo-replica .replica-menu-toggle { top: 108px; right: 40px; }
-  body.demo-replica .replica-menu { top: 160px; right: 16px; }
   body.demo-replica .replica-section { padding-block: 40px; }
   body.demo-replica .replica-section-narrow { padding-block: 24px; }
   body.demo-replica .replica-hero { min-height: 0; }
@@ -192,10 +184,7 @@ body.demo-replica main .section { margin: 0; position: relative; isolation: isol
 body.demo-replica main .section > :is([class$="-wrapper"], .demo-section-art) { max-width: none; padding: 0; margin: 0; }
 body.demo-replica .footer > .demo-footer-container { max-width: none; padding: 0; margin: 0; }
 body.demo-replica > header { height: auto; }
-body.demo-replica header.replica-header { height: auto; }
 body.demo-replica .replica-demo p { margin: 0; }
-body.demo-replica .replica-announcement p { display: inline; }
-body.demo-replica .replica-announcement .demo-link::before { content: " "; white-space: pre; }
 body.demo-replica .replica-dialog :where(label) p { display: inline; }
 body.demo-replica .replica-accordion summary :is(h1,h2,h3,h4,h5,h6,p) { margin-bottom: 0; }
 body.demo-replica .demo-text:where(:not(.demo-boxed-text)) { display: contents; }

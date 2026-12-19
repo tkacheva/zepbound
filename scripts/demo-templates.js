@@ -204,31 +204,6 @@ const layouts = {
     section: {},
     name: 'demo-safety',
   },
-  'demo-nav': {
-    frame:
-      '<header class="replica-header"><div class="re'
-      + 'plica-announcement"><span class="demo-text de'
-      + 'mo-plain" data-demo-slot="p"></span><span cla'
-      + 'ss="demo-text demo-link " data-demo-slot="p">'
-      + '</span></div><button type="button" class="rep'
-      + 'lica-menu-toggle" aria-label="Open menu" aria'
-      + '-controls="replica-menu" aria-expanded="false'
-      + '"><span aria-hidden="true"><span class="demo-'
-      + 'text demo-plain" data-demo-slot="p"></span></'
-      + 'span></button><nav id="replica-menu" class="r'
-      + 'eplica-menu" aria-label="Site navigation" hid'
-      + 'den=""><span class="demo-text demo-link " dat'
-      + 'a-demo-slot="p"></span><span class="demo-text'
-      + ' demo-link " data-demo-slot="p"></span><span '
-      + 'class="demo-text demo-link " data-demo-slot="'
-      + 'p"></span><span class="demo-text demo-link " '
-      + 'data-demo-slot="p"></span><span class="demo-t'
-      + 'ext demo-link " data-demo-slot="p"></span><sp'
-      + 'an class="demo-text demo-link " data-demo-slo'
-      + 't="p"></span></nav></header>',
-    units: [],
-    name: 'demo-nav',
-  },
   'demo-footer': {
     frame:
       '<footer class="replica-footer" data-evidence-'

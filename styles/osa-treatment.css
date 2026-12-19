@@ -401,20 +401,6 @@ body.demo-replica .osa-treatment-savings.section {
   isolation: isolate;
 }
 
-body.demo-replica:has(.osa-treatment-intro) .replica-announcement {
-  display: none;
-}
-
-body.demo-replica:has(.osa-treatment-hero) .replica-menu-toggle {
-  top: 80px;
-  right: auto;
-  left: calc(max(0px, (100% - 1440px) / 2) + 328px);
-  width: 40px;
-  height: 40px;
-  background: transparent;
-  font-size: 24px;
-}
-
 @media (width <= 767px) {
   body.demo-replica .osa-treatment-hero .replica-hero {
     padding-bottom: 0;
@@ -604,13 +590,4 @@ body.demo-replica:has(.osa-treatment-hero) .replica-menu-toggle {
     min-height: 360px;
   }
 
-  body.demo-replica:has(.osa-treatment-hero) .replica-menu-toggle {
-    top: 24px;
-    right: 32px;
-    left: auto;
-  }
-
-  body.demo-replica:has(.osa-treatment-hero) .replica-menu {
-    top: 80px;
-  }
 }
